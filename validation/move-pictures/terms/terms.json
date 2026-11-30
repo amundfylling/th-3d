@@ -13,7 +13,22 @@
     -20.0,
     -0.75
    ],
-   "status": "user rule 2026-11-27"
+   "status": "user rule 2026-11-27",
+   "pivot_mm": [
+    141.33982293589693,
+    -9.786056211156154
+   ],
+   "puck_mm": [
+    121.33982293589693,
+    -10.536056211156154
+   ],
+   "view_centre_mm": [
+    131.33982293589693,
+    -10.161056211156154
+   ],
+   "arrows": [],
+   "world_arrows": [],
+   "turn": null
   },
   {
    "id": "heel-groove-carry",
@@ -27,7 +42,27 @@
     -20.0,
     -0.75
    ],
-   "status": "user rule 2026-11-27"
+   "status": "user rule 2026-11-27",
+   "pivot_mm": [
+    78.5850143719047,
+    -184.11057496296831
+   ],
+   "puck_mm": [
+    93.42381252701936,
+    -170.6802894368983
+   ],
+   "view_centre_mm": [
+    86.00441344946204,
+    -177.3954321999333
+   ],
+   "arrows": [],
+   "world_arrows": [
+    {
+     "dir_deg": 0.0,
+     "len": 28.0
+    }
+   ],
+   "turn": null
   },
   {
    "id": "stick-groove",
@@ -41,21 +76,51 @@
     17.7,
     18.0
    ],
-   "status": "assumed, please check"
+   "status": "user ok 2026-11-30",
+   "pivot_mm": [
+    141.33982293589693,
+    -9.786056211156154
+   ],
+   "puck_mm": [
+    159.03982293589692,
+    8.213943788843846
+   ],
+   "view_centre_mm": [
+    150.18982293589693,
+    -0.7860562111561542
+   ],
+   "arrows": [],
+   "world_arrows": [],
+   "turn": null
   },
   {
    "id": "toe-groove",
    "title": "Tågrop / toe groove",
-   "line": "Pucken rett foran skøytetuppen",
+   "line": "Pucken foran, mot skøyta og tåa på bakre fot; figuren litt vridd",
    "pid": "W-C",
    "arc_mm": 200.0,
-   "theta_deg": 0.0,
+   "theta_deg": 66.0,
    "grip": "toe",
    "puck_local_mm": [
-    21.2,
-    0.0
+    8.7,
+    -19.5
    ],
-   "status": "assumed, please check"
+   "status": "user rule 2026-11-30",
+   "pivot_mm": [
+    141.33982293589693,
+    -9.786056211156154
+   ],
+   "puck_mm": [
+    162.6925681546871,
+    -9.769575269643632
+   ],
+   "view_centre_mm": [
+    152.01619554529202,
+    -9.777815740399893
+   ],
+   "arrows": [],
+   "world_arrows": [],
+   "turn": null
   },
   {
    "id": "back-catch",
@@ -69,7 +134,278 @@
     -19.9,
     0.0
    ],
-   "status": "user rule 2026-11-27"
+   "status": "user rule 2026-11-27",
+   "pivot_mm": [
+    166.15343747170073,
+    -6.7397771014642425
+   ],
+   "puck_mm": [
+    169.60903620727265,
+    -26.33745138640718
+   ],
+   "view_centre_mm": [
+    167.8812368394867,
+    -16.53861424393571
+   ],
+   "arrows": [
+    {
+     "from": [
+      -75.0,
+      0.0
+     ],
+     "to": [
+      0.0,
+      0.0
+     ],
+     "cut_end": true
+    }
+   ],
+   "world_arrows": [],
+   "turn": null
+  },
+  {
+   "id": "carry-forward",
+   "title": "Føre pucken framover",
+   "line": "Pucken i køllegropa, figuren skøyter framover i sporet",
+   "pid": "W-RW",
+   "arc_mm": 150.0,
+   "theta_deg": 0.0,
+   "grip": "stick",
+   "puck_local_mm": [
+    17.7,
+    18.0
+   ],
+   "status": "UTKAST",
+   "pivot_mm": [
+    78.5850143719047,
+    -184.11057496296831
+   ],
+   "puck_mm": [
+    96.28501437190471,
+    -166.11057496296831
+   ],
+   "view_centre_mm": [
+    87.43501437190471,
+    -175.11057496296831
+   ],
+   "arrows": [],
+   "world_arrows": [
+    {
+     "dir_deg": 0.0,
+     "len": 28.0
+    }
+   ],
+   "turn": null
+  },
+  {
+   "id": "drag-back",
+   "title": "Dra pucken bakover",
+   "line": "Med foten: pucken i hælgropa, figuren skyver den bakover",
+   "pid": "W-RW",
+   "arc_mm": 200.0,
+   "theta_deg": 0.0,
+   "grip": "heel",
+   "puck_local_mm": [
+    -20.0,
+    -0.75
+   ],
+   "status": "UTKAST",
+   "pivot_mm": [
+    128.58353716003796,
+    -184.14
+   ],
+   "puck_mm": [
+    108.58353716003796,
+    -184.89
+   ],
+   "view_centre_mm": [
+    118.58353716003796,
+    -184.515
+   ],
+   "arrows": [],
+   "world_arrows": [
+    {
+     "dir_deg": 180.0,
+     "len": 28.0
+    }
+   ],
+   "turn": null
+  },
+  {
+   "id": "heel-pass",
+   "title": "Pasning med hælen",
+   "line": "Fra hælgropa: figuren vris med klokka, hælen skyver pucken ut",
+   "pid": "W-C",
+   "arc_mm": 200.0,
+   "theta_deg": 0.0,
+   "grip": "heel",
+   "puck_local_mm": [
+    -20.0,
+    -0.75
+   ],
+   "status": "UTKAST",
+   "pivot_mm": [
+    141.33982293589693,
+    -9.786056211156154
+   ],
+   "puck_mm": [
+    121.33982293589693,
+    -10.536056211156154
+   ],
+   "view_centre_mm": [
+    131.33982293589693,
+    -10.161056211156154
+   ],
+   "arrows": [
+    {
+     "dir_deg": 120.0,
+     "len": 28.0
+    }
+   ],
+   "world_arrows": [],
+   "turn": "cw"
+  },
+  {
+   "id": "toe-pass",
+   "title": "Pasning med tåa",
+   "line": "Fra tågropa: figuren vris mot klokka, tåa skyver pucken ut",
+   "pid": "W-C",
+   "arc_mm": 200.0,
+   "theta_deg": 66.0,
+   "grip": "toe",
+   "puck_local_mm": [
+    8.7,
+    -19.5
+   ],
+   "status": "UTKAST",
+   "pivot_mm": [
+    141.33982293589693,
+    -9.786056211156154
+   ],
+   "puck_mm": [
+    162.6925681546871,
+    -9.769575269643632
+   ],
+   "view_centre_mm": [
+    152.01619554529202,
+    -9.777815740399893
+   ],
+   "arrows": [
+    {
+     "dir_deg": -28.0,
+     "len": 28.0
+    }
+   ],
+   "world_arrows": [],
+   "turn": "ccw"
+  },
+  {
+   "id": "blade-pass",
+   "title": "Pasning / skudd med bladet",
+   "line": "Pucken foran bladet, figuren vris med klokka og skyver den fram",
+   "pid": "W-C",
+   "arc_mm": 200.0,
+   "theta_deg": 0.0,
+   "grip": "blade",
+   "puck_local_mm": [
+    15.8,
+    33.1
+   ],
+   "status": "UTKAST",
+   "pivot_mm": [
+    141.33982293589693,
+    -9.786056211156154
+   ],
+   "puck_mm": [
+    157.13982293589694,
+    23.313943788843847
+   ],
+   "view_centre_mm": [
+    149.23982293589694,
+    6.7639437888438465
+   ],
+   "arrows": [
+    {
+     "dir_deg": 0.0,
+     "len": 28.0
+    }
+   ],
+   "world_arrows": [],
+   "turn": "cw"
+  },
+  {
+   "id": "spin",
+   "title": "Snurr rundt",
+   "line": "Figuren snurrer en hel runde rundt sin egen akse, pucken ligger",
+   "pid": "W-C",
+   "arc_mm": 200.0,
+   "theta_deg": 0.0,
+   "grip": "blade",
+   "puck_local_mm": [
+    15.8,
+    33.1
+   ],
+   "status": "UTKAST",
+   "pivot_mm": [
+    141.33982293589693,
+    -9.786056211156154
+   ],
+   "puck_mm": [
+    157.13982293589694,
+    23.313943788843847
+   ],
+   "view_centre_mm": [
+    149.23982293589694,
+    6.7639437888438465
+   ],
+   "arrows": [],
+   "world_arrows": [],
+   "turn": "full"
+  },
+  {
+   "id": "direct-shot",
+   "title": "Direkte skudd",
+   "line": "Bladet gir etter for pucken som kommer, og skyver den videre",
+   "pid": "W-C",
+   "arc_mm": 200.0,
+   "theta_deg": 0.0,
+   "grip": "blade",
+   "puck_local_mm": [
+    15.8,
+    33.1
+   ],
+   "status": "UTKAST",
+   "pivot_mm": [
+    141.33982293589693,
+    -9.786056211156154
+   ],
+   "puck_mm": [
+    157.13982293589694,
+    23.313943788843847
+   ],
+   "view_centre_mm": [
+    149.23982293589694,
+    6.7639437888438465
+   ],
+   "arrows": [
+    {
+     "from": [
+      -10.0,
+      85.0
+     ],
+     "to": [
+      0.0,
+      0.0
+     ],
+     "cut_end": true
+    },
+    {
+     "dir_deg": 0.0,
+     "len": 28.0
+    }
+   ],
+   "world_arrows": [],
+   "turn": null
   }
  ]
 }

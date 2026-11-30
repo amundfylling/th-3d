@@ -36,11 +36,15 @@ BLADE_MID = np.array([2.8, 33.1])  # skater blade middle, local mm (scripts/ikv-
 GRIPS = {
     "heel": [-20.0, -0.75],  # heel groove: touches the left boot and the heel of the right foot
     "stick": [17.7, 18.0],  # stick groove: in front of the stick, next to the skate (ASSUMED)
-    "toe": [21.2, 0.0],     # toe groove: straight in front of the skate (ASSUMED)
+    "toe": [8.7, -19.5],    # toe groove: in front, touching the skate and the toe of the right foot (user rule 2026-11-30)
+    "blade": [15.8, 33.1],  # in front of the blade middle (ASSUMED)
     "back": [-19.9, 0.0],   # back catch: straight behind the figure, touching the back of the skate
 }
 # Heel-groove carry (user review 2026-11-27): the figure is turned so the stick points about 45 deg forward toward the
 # right boards (theta -135 for the white end), the puck in front of it in the heel groove.
+# The toe groove lies 66 deg to the right of straight ahead; turning the figure 66 deg puts the puck straight ahead on the
+# slot (user 2026-11-30: "almost like the draft, but the player slightly rotated").
+TOE_THETA = 66.0
 HEEL_CARRY_THETA = -140.0  # puck centre 13.4 mm left of the slot line: about 2.5 mm of it over a ~7 mm wide slot
 HOME = {"W": 0.0, "E": 180.0}
 GX, GY = HW["goal"]["placement_mm"]["E"]

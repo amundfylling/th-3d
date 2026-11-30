@@ -5,7 +5,7 @@
   "view": "half",
   "source": "designed from the NTHF text (no puck.no picture); PROPOSED, for the user's review",
   "text": "Center starts with the puck in the toe groove, quickly shifts to having the puck in the heel groove, and performs a Spjass",
-  "note": "User review 2026-10-14: the puck starts centred on the centre's slot line (same start as the normal move); the ghost is the centre at that start, behind the puck. User review 2026-11-11: the start is right; the trick is played the opposite way: the centre turned backwards as in Fakie Näcka (puck on the back of the blade), shooting to the left corner. User review 2026-11-27: the move is exactly the normal Spjass (figure, puck points and arrows copied from the redrawn puck.no Spjass picture), after the toe-groove start.",
+  "note": "User review 2026-10-14: the puck starts centred on the centre's slot line (same start as the normal move); the ghost is the centre at that start, behind the puck. User review 2026-11-11: the start is right; the trick is played the opposite way: the centre turned backwards as in Fakie Näcka (puck on the back of the blade), shooting to the left corner. User review 2026-11-27: the move is exactly the normal Spjass (figure, puck points and arrows copied from the redrawn puck.no Spjass picture), after the toe-groove start. User review 2026-11-30: the toe groove is the pocket in front where the puck touches the skate and the toe of the back foot, with the figure turned about 66 deg so the puck lies straight ahead (GRIPS toe, TOE_THETA).",
   "contacts": [
     {
       "n": 1,
@@ -56,10 +56,7 @@
       307,
       367
     ],
-    "theta_deg": 0.0,
-    "puck_local_mm": [
-      24.0,
-      0.0
-    ]
+    "theta_deg": 66.0,
+    "grip": "toe"
   }
 }

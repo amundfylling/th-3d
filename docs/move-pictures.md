@@ -212,3 +212,18 @@ Second round the same day (user's comments on the review page):
 - **Fakie Spjass:** exactly the normal Spjass (pose, points and arrows copied from the redrawn puck.no Spjass picture)
   after the toe-groove start.
 - Lindahl-innspill and Fakie Lillstøvel are marked good.
+
+### Toe groove and pattern drafts, 2026-11-30
+
+User: the toe groove is where the puck touches the skate and the foot ("almost like the draft, but the player slightly
+rotated"); the other term pictures look good; make drafts for all similar repeating patterns.
+
+- `GRIPS["toe"]` is now (8.7, -19.5) mm: in front, touching the toe of the right foot (0.26 mm) and the front of the
+  skate/stick root (0.22 mm). It lies 66 deg right of straight ahead, so `TOE_THETA` 66 turns the figure until the puck
+  is straight ahead on the slot. Used by the start bubbles of Fakie Näcka and Fakie Spjass and the trick of Fakie
+  Omvendspjass (before: (24, 0) facing forward, 3 mm clear of the skate).
+- New drafts (UTKAST) in `scripts/move-pictures/terms.py`, picked from the most repeated phrases of the 121 NTHF texts:
+  carry forward (stick groove), drag back with the foot (heel groove, figure moving back), pass with the heel (turn
+  clockwise, push along the heel's contact normal), pass with the toe (turn counter-clockwise), pass/shot with the blade
+  (`GRIPS["blade"]` (15.8, 33.1), ASSUMED), spin all the way around, direct shot (blade gives way, then pushes on).
+  The pass directions are the contact normals of the footprint, not measured.
