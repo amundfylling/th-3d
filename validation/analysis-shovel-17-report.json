@@ -2,14 +2,14 @@
  "analysis": "#17 The Shovel - sports-analysis video",
  "composition": "analysis-shovel-17",
  "versions": {
-  "node": "v22.23.4",
+  "node": "v22.24.0",
   "remotion": "4.0.531",
   "@remotion/three": "4.0.531",
   "three": "0.186.1",
   "@react-three/fiber": "9.4.0",
   "react": "19.2.0",
-  "browser": "Chromium 149.0.7790.0",
-  "gl": "--gl=swangle; WebGL renderer reported: ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver) (Google Inc. (Google); WebGL 2.0 (OpenGL ES 3.0 Chromium))"
+  "browser": "Google Chrome for Testing 159.0.8154.112",
+  "gl": "--gl=llvmpipe; WebGL renderer reported: ANGLE (Mesa, llvmpipe (LLVM 20.1.2 256 bits), OpenGL ES 3.2) (Google Inc. (Mesa); WebGL 2.0 (OpenGL ES 3.0 Chromium))"
  },
  "model": {
   "geometry_version": "0.6.0",
@@ -29,9 +29,10 @@
    "remotion/SceneLayer.tsx",
    "remotion/ShotScene.tsx",
    "remotion/scene-render.ts",
+   "remotion/figure-detail.ts",
    "remotion/theme.ts"
   ],
-  "composition_sha256": "d41d0a3a603fb55bd36559270b2037ca84b453ed9cd7cf4a8c054e3cc155fa8d"
+  "composition_sha256": "267003553aee5917ce22a17a9d3fbebec6f17f8cfbfa4b996b11dbdf3a502b41"
  },
  "output": {
   "path": "validation/analysis-shovel-17.mp4",
@@ -63,10 +64,10 @@
     "duration": "24.933333"
    }
   },
-  "bytes": 12099926,
-  "megabytes": 12.1,
+  "bytes": 11212290,
+  "megabytes": 11.21,
   "below_25_mb": true,
-  "sha256": "270291f70fa3e8f1542d00c852f9963e9647c2d0e48c42205bbe1abfe469b371"
+  "sha256": "6eed0bc7ffa70e45005aedb6624fd9e8be778a4b56dd6b3e3a96900a42eae2f6"
  },
  "checks": {
   "frames_logged": 0,
@@ -76,37 +77,40 @@
   "camera_max_diff_vs_track": null,
   "scene_cache": {
    "checked": 748,
+   "composited": 524,
    "entries_used": 405,
    "errors": [],
    "entries_max_readback_diff": 2.84e-14,
    "entries_camera_max_diff_mm": 0.005,
    "stats": {
-    "namespace": "dd1dadde738afce275c5bf68",
+    "namespace": "c49ccdc2625402e49d7f523e",
     "frames": 748,
     "unique_scene_states": 405,
     "cache_hits": 0,
     "scene_renders": 405,
-    "scene_render_seconds": 1167.9,
+    "scene_render_seconds": 232.6,
     "scene_draws": {
      "reuse": 405
     },
     "frames_without_a_new_render": 343,
-    "entries_in_namespace": 718
+    "entries_in_namespace": 1108
    }
   }
  },
  "render": {
   "mode": "cached",
   "scene_render": "reuse",
+  "figure_meshes": "simplified within 0.02 mm (remotion/figure-detail.ts)",
   "concurrency": {
    "live": 1,
    "composite": 4
   },
   "scale": 1,
-  "browser": "/home/user/th-3d/node_modules/.remotion/chrome-headless-shell/linux64/chrome-headless-shell-linux64/chrome-headless-shell",
-  "gl_flag": "swangle",
+  "browser": "/opt/pw-browsers/chromium-1243/chrome-linux64/chrome",
+  "gl_flag": "llvmpipe",
+  "composite_browser": "Chromium 149.0.7790.0",
   "webgl_renderers": [],
-  "probe_renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver) (Google Inc. (Google); WebGL 2.0 (OpenGL ES 3.0 Chromium))"
+  "probe_renderer": "ANGLE (Mesa, llvmpipe (LLVM 20.1.2 256 bits), OpenGL ES 3.2) (Google Inc. (Mesa); WebGL 2.0 (OpenGL ES 3.0 Chromium))"
  },
- "render_seconds": 84
+ "render_seconds": 34
 }

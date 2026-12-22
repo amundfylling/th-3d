@@ -51,5 +51,5 @@ A tune (`tunes`) sets the pass turn's duration (0.139 s nominal) so the pass rea
 ```sh
 python3 scripts/build-move.py shovel-17-v3 --robustness --video-spec
 npm run video:stills -- move:shovel-17-v3
-npm run video:final  -- move:shovel-17-v3 --cache
+npm run video:final  -- move:shovel-17-v3
 ```

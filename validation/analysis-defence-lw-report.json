@@ -2,14 +2,14 @@
  "analysis": "Defending the left wing - concept video",
  "composition": "analysis-defence-lw",
  "versions": {
-  "node": "v22.23.4",
+  "node": "v22.24.0",
   "remotion": "4.0.531",
   "@remotion/three": "4.0.531",
   "three": "0.186.1",
   "@react-three/fiber": "9.4.0",
   "react": "19.2.0",
-  "browser": "Chromium 149.0.7790.0",
-  "gl": "--gl=swangle; WebGL renderer reported: ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver) (Google Inc. (Google); WebGL 2.0 (OpenGL ES 3.0 Chromium))"
+  "browser": "Google Chrome for Testing 159.0.8154.112",
+  "gl": "--gl=llvmpipe; WebGL renderer reported: ANGLE (Mesa, llvmpipe (LLVM 20.1.2 256 bits), OpenGL ES 3.2) (Google Inc. (Mesa); WebGL 2.0 (OpenGL ES 3.0 Chromium))"
  },
  "model": {
   "geometry_version": "0.6.0",
@@ -29,9 +29,10 @@
    "remotion/SceneLayer.tsx",
    "remotion/ShotScene.tsx",
    "remotion/scene-render.ts",
+   "remotion/figure-detail.ts",
    "remotion/theme.ts"
   ],
-  "composition_sha256": "0a9d7ea727b00dfe1d50030c0fd0b6c226dd3e4241e34994cc8fee5cb6127180"
+  "composition_sha256": "787d808b356ca25ddde9d1955b008597ff3c117af99f5ea651df465e1132766b"
  },
  "output": {
   "path": "validation/analysis-defence-lw.mp4",
@@ -63,10 +64,10 @@
     "duration": "35.366667"
    }
   },
-  "bytes": 3561787,
-  "megabytes": 3.56,
+  "bytes": 3449470,
+  "megabytes": 3.45,
   "below_25_mb": true,
-  "sha256": "b2dab390ee14424fe23d61b7da864447179594e55775665fad8ff5b1a636da4f"
+  "sha256": "f0fdff4906efe9ba447be8ab1b5fb32bdca91e6ecf69b7437c6060459318bfe9"
  },
  "checks": {
   "frames_logged": 0,
@@ -76,37 +77,40 @@
   "camera_max_diff_vs_track": null,
   "scene_cache": {
    "checked": 1061,
+   "composited": 494,
    "entries_used": 154,
    "errors": [],
    "entries_max_readback_diff": 5.68e-14,
    "entries_camera_max_diff_mm": 0.0049,
    "stats": {
-    "namespace": "dd1dadde738afce275c5bf68",
+    "namespace": "c49ccdc2625402e49d7f523e",
     "frames": 1061,
     "unique_scene_states": 154,
     "cache_hits": 0,
     "scene_renders": 154,
-    "scene_render_seconds": 328.7,
+    "scene_render_seconds": 76.5,
     "scene_draws": {
      "reuse": 154
     },
     "frames_without_a_new_render": 907,
-    "entries_in_namespace": 1716
+    "entries_in_namespace": 2106
    }
   }
  },
  "render": {
   "mode": "cached",
   "scene_render": "reuse",
+  "figure_meshes": "simplified within 0.02 mm (remotion/figure-detail.ts)",
   "concurrency": {
    "live": 1,
    "composite": 4
   },
   "scale": 1,
-  "browser": "/home/user/th-3d/node_modules/.remotion/chrome-headless-shell/linux64/chrome-headless-shell-linux64/chrome-headless-shell",
-  "gl_flag": "swangle",
+  "browser": "/opt/pw-browsers/chromium-1243/chrome-linux64/chrome",
+  "gl_flag": "llvmpipe",
+  "composite_browser": "Chromium 149.0.7790.0",
   "webgl_renderers": [],
-  "probe_renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver) (Google Inc. (Google); WebGL 2.0 (OpenGL ES 3.0 Chromium))"
+  "probe_renderer": "ANGLE (Mesa, llvmpipe (LLVM 20.1.2 256 bits), OpenGL ES 3.2) (Google Inc. (Mesa); WebGL 2.0 (OpenGL ES 3.0 Chromium))"
  },
- "render_seconds": 95
+ "render_seconds": 29
 }

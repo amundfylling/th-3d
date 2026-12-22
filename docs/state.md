@@ -20,6 +20,15 @@
   replace. `--plain-render` keeps the old draw as the reference. `npm test` 171/171. Not done (needs a decision): a
   lower-detail figure copy for rendering, GPU rendering (unverified, no GPU here), reuse of the still background.
   Details and numbers: docs/video-workflow.md section 8, `validation/video-workflow/render-speed.json`.
+- **Render speed, round 2 (user request, 2026-12-22, PROPOSED, branch `claude/project-thread-ukn2k1`):** a full 1080p
+  Hjerpefinte export from an empty cache takes 208 s instead of 874 s on the same machine (review stills 20 s instead of 37 s).
+  `scripts/video.ts` now draws with Mesa's llvmpipe (`npm run video:setup` once per machine; without it SwiftShader as
+  before), in two browsers, with about half the figure triangles (within 0.02 mm, only in the page: no asset, contact or trace
+  changes), limits the end screens' extra pass to the screens, composites each different picture once and uses the scene cache
+  by default (`--direct` opts out). All seven videos re-exported in 25 min 29 s; pictures differ from the old ones on single
+  edge pixels only (`validation/video-workflow/render-speed-2-before-after.jpg`). `npm test` 187/187. Not verified: a GPU.
+  Seen, not touched: `build-move.py invers-kryssar-velodrom-v3 --scratch` stopped with a MeetError in this container.
+  Details: docs/video-workflow.md section 9, `validation/video-workflow/render-speed-2.json`.
 - **Goalie bent toward the photos (user request, 2026-11-11, `docs/goalie-warp.md`, PROPOSED, not in use):** no goalie 3D
   model exists online; the parametric goalie is warped by a smooth displacement field fitted to the user's photo outlines
   (`data/figures/goalie-warp.json`, `assets/figures/goalie_warp_*`). Silhouette IoU 0.858 -> 0.915 (8 fitting views),

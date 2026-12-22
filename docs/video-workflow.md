@@ -13,6 +13,7 @@ work; the scene cache keys on it, so a model change simply starts a new cache na
 
 ```sh
 npm run remotion:assets                                  # once per checkout (copies the scene GLB to public/)
+npm run video:setup                                      # once per machine (Linux without a GPU): the fast CPU renderer, section 9
 npm run video:list                                       # every target and its composition
 
 # review
@@ -22,9 +23,9 @@ npm run video:draft  -- move:hjerpefinte --segment shot_in,shot_freeze   # low-r
 npm run video:draft  -- move:hjerpefinte --frames 250-420 --scale 0.25
 
 # export
-npm run video:final  -- move:hjerpefinte --cache         # 1920x1080, every check, report next to the mp4
+npm run video:final  -- move:hjerpefinte                 # 1920x1080, every check, report next to the mp4
 npm run video:final  -- ikv nacka                        # several targets: one bundle, one browser
-node scripts/analysis-render.ts move:hjerpefinte         # old command, now a wrapper (direct renderer)
+node scripts/analysis-render.ts move:hjerpefinte         # old command, now a wrapper of the same
 
 # presentation only (moves)
 python3 scripts/build-move.py hjerpefinte --check        # is the saved motion still valid? (JSON, exit 1 if not)
@@ -39,10 +40,11 @@ a generated video. Options (all commands):
 | `--frames 100-160,200` | output frames, inclusive ranges |
 | `--segment shot_in,shot_freeze` | named presentation segments (exactly the frames f with f0 <= f < f1; adjacent ones merge into one clip) |
 | `--scale 0.5` | resolution factor (stills and draft default 0.5, final 1) |
-| `--cache` | scene layer from the scene cache (section 4); default is the direct WebGL renderer |
+| `--direct` | draw every frame's scene live. Default since 2026-12-22: the scene cache (section 4), which draws each distinct scene once; `--cache` is still accepted |
+| `--full-detail` | draw the original figure meshes instead of the lighter ones (section 9) |
 | `--browser <path>`, `--gl <backend>` | section 3 |
-| `--concurrency n` | browser tabs rendering in parallel. Default: 1 for WebGL on a software renderer (it already uses every core), 2 on a GPU, one per core (at most 8) for cached composites (section 8) |
-| `--plain-render` | draw the scene with the plain single three.js call, the reference of the faster scene renderer (section 8); its cached images get their own namespace |
+| `--concurrency n` | browser tabs rendering in parallel. Default: 1 for WebGL on a software renderer (it already uses every core; with llvmpipe a longer run uses two browsers, section 9), 2 on a GPU, one per core (at most 8) for cached composites (section 8) |
+| `--plain-render` | draw the scene with the plain single three.js call and the original figure meshes, the reference of the faster scene renderer (section 8); its cached images get their own namespace |
 | `--out <dir>` | output directory for stills, draft and partial finals |
 | `--report <file>`, `--cold` | timings as JSON; `--cold` deletes the bundler cache first (benchmarks) |
 
@@ -85,9 +87,9 @@ Frames closer than 3 apart merge, keeping all reasons.
 3. `python3 scripts/build-move.py <id> --robustness --video-spec` (motion + checks + presentation + registry entry).
 4. `npm run video:stills -- move:<id>`, then `npm run video:draft -- move:<id> --segment ...`.
 5. Text, pauses, rates, camera or theme to change: edit `story.json`, then `python3 scripts/build-move.py <id>
-   --presentation` (about a second, no simulation), and back to 4. With `--cache`, only scene states whose camera or
-   timing changed render again.
-6. `npm run video:final -- move:<id> --cache`, then `npm test`.
+   --presentation` (about a second, no simulation), and back to 4. Only scene states whose camera or timing changed
+   render again.
+6. `npm run video:final -- move:<id>`, then `npm test`.
 
 Generated files stay generated: `data/presentations/<id>.analysis.json` (with `generated_from`: the story and trace
 SHA-256 and the generator) and `remotion/encyclopedia-registry.ts` are written by `build-move.py`; edit `story.json`.
@@ -109,7 +111,8 @@ shot23/24/25, IKV sketch, defence goalie and Edwall scripts) the same browser an
   (`ensureBrowser`, downloaded once into `node_modules/.remotion`); a Playwright chrome-headless-shell found by search
   under `$PLAYWRIGHT_BROWSERS_PATH` or `~/.cache/ms-playwright`. No fixed path. In the cloud container the download is
   blocked (DNS / proxy 403), so the search finds `/opt/pw-browsers/chromium_headless_shell-1194` (Chromium 141.0.7390.37).
-- GL: `--gl <backend>` or `REMOTION_GL`, default `swangle`. On a desktop with a GPU try `--gl angle` (macOS, Windows)
+- GL: `--gl <backend>` or `REMOTION_GL`. `scripts/video.ts` defaults to `auto`: llvmpipe if it is installed and the page
+  reports it, else `swangle` (section 9); every other script defaults to `swangle`. On a desktop with a GPU try `--gl angle` (macOS, Windows)
   or `--gl angle-egl` / `egl` / `vulkan` (Linux).
 - What drew the frames is measured, not assumed: every run probes the page's WebGL renderer string (composition
   `gl-probe`) and every scene render logs `[gl-renderer]`; reports carry `render.gl_flag`, `render.probe_renderer` and
@@ -139,11 +142,13 @@ How it works (`scripts/video/scene-cache.ts`, `remotion/SceneLayer.tsx`):
    claimed: `frames_logged` counts live scene renders, `scene_cache.checked` the frames checked against an entry.
 
 The namespace (anything that changes pixels without changing the state) is: `SceneLayer.tsx`, `ShotScene.tsx`,
-`scene-render.ts`, `cameras.ts`, `coordinates.ts`, `asset-manifest.json`, the served scene GLB, `geometry.json`, the three / r3f /
+`scene-render.ts`, `figure-detail.ts`, `cameras.ts`, `coordinates.ts`, `asset-manifest.json`, the served scene GLB, `geometry.json`, the three / r3f /
 remotion / react versions, the browser version, the `--gl` flag and the reported WebGL renderer, width, height, scale,
-PNG, the theme background and the scene draw mode (`reuse` or `plain`, section 8). Overlay text, graphics and chapter timing are not in it.
+PNG, the theme background, the scene draw mode (`reuse` or `plain`, section 8) and the figure meshes (`light` or `full`,
+section 9). Overlay text, graphics and chapter timing are not in it.
 
-Kept as the reference and fallback: without `--cache` every frame renders the scene live, exactly as before.
+Kept as the reference and fallback: with `--direct` every frame renders the scene live. (The cache was optional, `--cache`,
+until 2026-12-22.)
 
 ## 5. Scene isolation fix (ShotScene)
 
@@ -272,10 +277,78 @@ The review sheets and occlusion reports next to the hand-made videos (`validatio
 
 **What is left, and what would be the next step**: a frame is now about 1.9 s of opaque scene (half of it the 4x
 multisampling) plus 0.6 s for the screens. At half size the figures' triangles dominate (1.7 s per frame), which is why a
-draft is 1.6x and not 4x faster than a final. Not done, each needs a decision:
+draft is 1.6x and not 4x faster than a final. Not done in this round (the first one was done in section 9):
 - a lower-detail copy of the figures for rendering (80 k triangles per skater, 160 k per goalie, drawn at 100-300 pixels
   height): an estimated further 0.5-0.7 s per frame; changes the drawn model slightly;
 - a GPU: `--gl angle` (or `angle-egl`, `vulkan`) on a machine with one draws a frame in a small fraction of this; still
   unverified because the container has none;
 - reusing the unchanged background while the camera stands still (131 of Hjerpefinte's 313 states): about a quarter of
   the scene time, a larger change to the renderer.
+
+## 9. Render speed, second round (2026-12-22)
+
+Status: PROPOSED (branch `claude/project-thread-ukn2k1`). Same kind of container as section 8 (4 cores, no GPU). Raw numbers:
+`validation/video-workflow/render-speed-2.json`.
+
+The motion build is not the bottleneck: `build-move.py hjerpefinte` takes 2.6 s (4.4 s with `--robustness`), shovel-17-v3 14 s.
+The time is in the pictures, so that is where the five changes are:
+
+1. **Mesa llvmpipe instead of SwiftShader** (`--gl auto`, the default of `scripts/video.ts`). Same CPU, another software
+   renderer: about 0.75 s per 1080p picture instead of 2.3 s, nothing else changed. It needs Mesa's EGL library, which a new
+   machine does not have: `npm run video:setup` once (apt, a few seconds; in the cloud it can go into the environment's setup
+   script). It also needs a full Chromium in its own headless mode, because the headless shell cannot load the system's GL.
+   Without them the command says so and uses swangle as before.
+2. **Lighter figure meshes** (`remotion/figure-detail.ts`): the page simplifies the figures it has loaded to within 0.02 mm of
+   the original surface and its shading normals, 1 116 592 -> 583 946 triangles (47 pictures in 29.7 s instead of 35.7 s). No
+   asset changes; contacts, traces, checks and the hash of the served scene still use the original. `--full-detail` draws
+   the originals. A new figure model is simplified the same way by itself. (A first version ignored the normals and put a
+   faint streak on a glove; `tests/figure-detail.test.ts` guards that.)
+3. **The end screens' extra pass covers only the screens** (`remotion/scene-render.ts`), not the whole picture.
+4. **Two browsers draw scene pictures at once** (llvmpipe, 24 pictures or more). Two tabs of one browser do not help: they
+   share one GPU process.
+5. **Each different picture is composited once.** The page numbers the overlay markup of every frame; frames with the same
+   scene picture and the same markup are one picture (Hjerpefinte: 442 of 807), given to the encoder as often as it is shown.
+   Composites run in a headless shell without a GL flag, which is faster and gave the same pictures with 1, 2 and 4 tabs
+   (through llvmpipe's GPU process, fading text differed by up to 18/255 between two runs).
+
+The scene cache is now on by default; before, a `final` without `--cache` drew every frame live.
+
+**Time.** "Before" is main at ffdc003 on the same machine, the same evening, with its own best options (`--cache`). Its export
+gave the committed mp4 byte for byte.
+
+| workload (Hjerpefinte, empty scene cache) | before | now |
+|---|---|---|
+| full 1080p export, 807 frames, 313 scene pictures | **874 s** (791 s scenes + 70 s composite + set-up) | **208 s** (172 s scenes + 28 s composite + set-up) |
+| one scene picture, 1080p | 2.5 s | 0.55 s (1.9 s without llvmpipe) |
+| 19 review stills, half size | 37 s | 20 s |
+| draft of `shot_in,shot_freeze`, 115 frames, half size | 44 s | 20 s |
+
+All seven committed videos were re-exported in one command with an empty cache, 25 min 29 s in total. "2026-11-10" is the time
+recorded for the previous code in section 8 (same kind of container, another day):
+
+| video | frames | scene pictures | different output pictures | 2026-11-10 | now |
+|---|---|---|---|---|---|
+| move:hjerpefinte | 807 | 313 | 442 | 938 s | **203 s** |
+| move:shovel-17-v3 | 880 | 390 | 564 | - | **256 s** |
+| shovel-17 | 748 | 405 | 524 | 1255 s | **270 s** |
+| spjass | 742 | 335 | 464 | 958 s | **204 s** |
+| ikv | 900 | 509 | 665 | 1309 s | **286 s** |
+| defence-lw | 1061 | 154 | 494 | 427 s | **109 s** |
+| nacka | 744 | 316 | 464 | 826 s | **196 s** |
+| the six timed both times | | | | 5712 s | **1268 s** |
+
+Every frame was checked against a verified cache entry and frame accounting passed for all seven.
+
+**Picture.** All 313 Hjerpefinte scene pictures, before against now (two renderers place the samples inside a pixel differently,
+so edges differ): mean difference 0.19-0.29 of 255, 0.6-1.0 % of the pixels differ by more than 3/255, 0.3-0.5 % by more than
+16/255, 37-307 pixels by more than 64/255. They are single pixels along edges, mostly the goal cage. The pictures that differ
+most are side by side in `validation/video-workflow/render-speed-2-before-after.jpg`, with the two closest cameras of Shovel
+#17; frames of three of the seven new videos were looked at next to the old ones. The lighter figures alone (same renderer,
+Shovel #17 frames 380 and 426): about 1500 pixels differ by more than 3/255 and 150 by more than 16/255.
+One browser and two gave byte-identical scene pictures (checked before the last change to the figure meshes).
+
+**Not used:** `LP_NATIVE_VECTOR_WIDTH=512` (WebGL does not start), 128 (slower), backface culling (about 1000 pixels change
+strongly: some surfaces are open), another draw order (no gain), a third browser (0.42 s instead of 0.43 s per picture).
+
+**What is left:** the rink is now the largest part of a picture (about 0.25 s of 0.6 s in one browser). A machine with a GPU
+(`--gl angle-egl` or `angle`) should be faster still; the container has none, so that is unverified.
