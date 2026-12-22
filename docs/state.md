@@ -26,6 +26,9 @@
   0.815 -> 0.833 on 10 unused frames (6 better, 4 worse). Height 54 mm, socket and blade size unchanged. Current goalie
   assets, contacts and traces untouched; a switch needs the user's go and a recheck of every trace. Details inside the
   outline (mask face, chest, pad fronts) are still hand-built: a real 3D scan of the goalie would beat this.
+- **Goalie resculpted from the photos (user's 3D Builds artifact, 2026-12-22, `docs/goalie-resculpt.md`, PROPOSED, not in use):** four STLs in
+  `assets/figures/goalie_resculpt/`. Silhouette IoU 0.929 on the 8 fitting views (warped 0.915, current 0.858); about equal to the
+  warped goalie on the held-out and regression frames (0.849 / 0.841 vs 0.854 / 0.834). Contacts, footprints, traces unchanged.
 - **Pipeline audit, refactor 1 (user request, 2026-11-11, `docs/trace-verification.md`):** one contact check for saved
   traces that needs no generator (`scripts/shotlib/verify.py`, `python3 scripts/verify-trace.py`): all 12 figures, boards,
   posts and cages every 0.25 ms from the trace file alone. All nine saved traces pass; the only overlap is the Shovel's

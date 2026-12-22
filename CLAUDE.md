@@ -40,6 +40,8 @@ Shovel #17 is also rebuilt on the move engine with the STL skater (PROPOSED, DES
 validation/moves/shovel-17-v3.mp4; no overlap exception, slide check passed); see docs/shovel-17-v3.md.
 A PROPOSED goalie bent toward the user's photo outlines (data/figures/goalie-warp.json, assets/figures/goalie_warp_*; no goalie 3D model exists online)
 sits beside the current goalie and is NOT in use; see docs/goalie-warp.md.
+A second PROPOSED goalie, resculpted from the photos by the user (assets/figures/goalie_resculpt/*.stl, not in use), scores about the
+same as the warped one; see docs/goalie-resculpt.md.
 All analysis videos share remotion/AnalysisVideo.tsx; preview, draft and export them with `scripts/video.ts` (docs/video-workflow.md;
 move text in `moves/<id>/story.json`, `build-move.py <id> --presentation`). The scene is drawn by `remotion/scene-render.ts`
 (the end screens reuse the drawn frame, about 1.7x faster per frame; `--plain-render` is the reference; docs/video-workflow.md section 8).
