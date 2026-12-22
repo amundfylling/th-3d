@@ -1,5 +1,5 @@
 // Kept for the existing npm scripts: renders the full analysis video and its export report with the shared command
-// (scripts/video.ts final, direct WebGL renderer, the same checks as before).
+// (scripts/video.ts final: scene cache, the same checks; add --direct for a live WebGL render of every frame).
 //
 //   node scripts/analysis-render.ts [shovel-17|spjass|ikv|nacka|defence-lw|move:<id>] [video.ts options]
 import { spawnSync } from "node:child_process";

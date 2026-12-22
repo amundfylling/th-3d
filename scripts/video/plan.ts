@@ -114,3 +114,19 @@ export function reviewStills(a: Analysis, events: EventLike[], gap = 8): Still[]
   }
   return out;
 }
+
+/**
+ * Which output frames are one and the same picture: the same scene image (its cache key) under the same overlays (the number
+ * the page gave their markup). Returns, for every frame, the first frame with its picture; those are the ones to composite.
+ */
+export function samePictures(frames: readonly number[], sceneKey: (frame: number) => string, overlay: readonly number[]): Map<number, number> {
+  const first = new Map<string, number>();
+  const shownAs = new Map<number, number>();
+  for (const f of frames) {
+    if (overlay[f] === undefined) throw new Error(`frame ${f}: no overlay number`);
+    const picture = `${sceneKey(f)}|${overlay[f]}`;
+    if (!first.has(picture)) first.set(picture, f);
+    shownAs.set(f, first.get(picture)!);
+  }
+  return shownAs;
+}

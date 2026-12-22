@@ -1,7 +1,7 @@
 // Shared shot scene (iterations 23-24): the Blender-exported rink with the trace-driven nodes posed from a pure state.
 import { useLoader, useThree } from "@react-three/fiber";
 import { useLayoutEffect, useMemo, useState } from "react";
-import { cancelRender, staticFile, useDelayRender } from "remotion";
+import { cancelRender, getInputProps, staticFile, useDelayRender } from "remotion";
 import * as THREE from "three";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
@@ -10,6 +10,7 @@ import type { ShotFrameState } from "../src/model/shot-pose.ts";
 import geometry from "../data/geometry.json" with { type: "json" };
 import manifest from "./asset-manifest.json" with { type: "json" };
 import { toThree } from "./cameras.ts";
+import { LightFigureLoader } from "./figure-detail.ts";
 import { useSceneDraw } from "./scene-render.ts";
 
 /** Every node a shot may move: the twelve figures (geometry fixture paths) and the puck. */
@@ -34,7 +35,9 @@ export const r4 = (v: number): number => Math.round(v * 1e4) / 1e4;
  * rest transforms, so no pose can leak from another composition or from an earlier frame.
  */
 export const ShotScene: React.FC<{ state: ShotFrameState; logTag: string }> = ({ state, logTag }) => {
-  const gltf = useLoader(GLTFLoader, staticFile("full_static_appearance.glb"));
+  // input prop `lightFigures` (scripts/video.ts): figure meshes with about half the triangles (remotion/figure-detail.ts)
+  const [Loader] = useState(() => ((getInputProps() as { lightFigures?: boolean }).lightFigures === true ? LightFigureLoader : GLTFLoader));
+  const gltf = useLoader(Loader, staticFile("full_static_appearance.glb"));
   const { gl } = useThree();
   useMemo(() => {
     const pm = new THREE.PMREMGenerator(gl);

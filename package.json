@@ -46,6 +46,7 @@
     "remotion:studio": "npm run remotion:assets && remotion studio remotion/index.ts",
     "remotion:stills": "npm run remotion:assets && B=$(node scripts/video/render-env.ts) && for c in oblique overhead side checks; do remotion still remotion/index.ts static-$c out/19-$c.png --frame=0 --browser-executable=\"$B\" --gl=${REMOTION_GL:-swangle}; done",
     "video": "node scripts/video.ts",
+    "video:setup": "sh scripts/video/setup-fast-gl.sh",
     "video:list": "node scripts/video.ts list",
     "video:stills": "node scripts/video.ts stills",
     "video:draft": "node scripts/video.ts draft",
