@@ -2,6 +2,15 @@
 
 ## Current position
 
+- **Two figures, and only two (user request, 2026-12-23, `docs/players.md`):** "Use the latest players and the resculpted
+  goalie. Delete the old players from the repo to dont confuse the agents in the future", "But also the players look off".
+  The skater was already the latest (Thingiverse STL); its ragged colour borders and lumps are now cleaned up without
+  touching anything the puck can reach (footprint identical). The goalie is the user's resculpt (`docs/goalie-resculpt.md`,
+  54.04 mm, blade 26 x 5.5). Every older figure was deleted: proxies, parametric molds, photo-warped goalie, comparison
+  copies, their scripts, sheets and docs (git history up to 1a05c4d has them; the review rounds 1-13 are in that version
+  of docs/players.md). Rest poses are fixed in `data/figures/rest-poses.json`. All ten traces rebuilt and passing
+  `verify-trace.py`; Edwall goal 2 needed a refit (the shot clipped the new goalie by 0.45 mm). geometry_version 0.6.0.
+  Not redone: the NM26 pass analysis (reads the figures' reach) and the broadcast trackers (trained on older renders).
 - **POV videos (2026-10-15, PROPOSED):** steps 1-8 of the plan on one Swedish Masters game (docs/pov-videos.md;
   outputs in /mnt/project-files/pov-videos/game-0002/). The broadcast models do not transfer (step 5); a POV figure
   model trained on synthetic POV frames finds 83-99% of figures on real frames (step 6, rotation not yet scored). The
@@ -29,30 +38,11 @@
   edge pixels only (`validation/video-workflow/render-speed-2-before-after.jpg`). `npm test` 187/187. Not verified: a GPU.
   Seen, not touched: `build-move.py invers-kryssar-velodrom-v3 --scratch` stopped with a MeetError in this container.
   Details: docs/video-workflow.md section 9, `validation/video-workflow/render-speed-2.json`.
-- **Goalie bent toward the photos (user request, 2026-11-11, `docs/goalie-warp.md`, PROPOSED, not in use):** no goalie 3D
-  model exists online; the parametric goalie is warped by a smooth displacement field fitted to the user's photo outlines
-  (`data/figures/goalie-warp.json`, `assets/figures/goalie_warp_*`). Silhouette IoU 0.858 -> 0.915 (8 fitting views),
-  0.815 -> 0.833 on 10 unused frames (6 better, 4 worse). Height 54 mm, socket and blade size unchanged. Current goalie
-  assets, contacts and traces untouched; a switch needs the user's go and a recheck of every trace. Details inside the
-  outline (mask face, chest, pad fronts) are still hand-built: a real 3D scan of the goalie would beat this.
-- **Goalie resculpted from the photos (user's 3D Builds artifact, 2026-12-22, `docs/goalie-resculpt.md`, PROPOSED, not in use):** four STLs in
-  `assets/figures/goalie_resculpt/`. Silhouette IoU 0.929 on the 8 fitting views (warped 0.915, current 0.858); about equal to the
-  warped goalie on the held-out and regression frames (0.849 / 0.841 vs 0.854 / 0.834). Contacts, footprints, traces unchanged.
 - **Pipeline audit, refactor 1 (user request, 2026-11-11, `docs/trace-verification.md`):** one contact check for saved
   traces that needs no generator (`scripts/shotlib/verify.py`, `python3 scripts/verify-trace.py`): all 12 figures, boards,
   posts and cages every 0.25 ms from the trace file alone. All nine saved traces pass; the only overlap is the Shovel's
   user-approved skate brush (2.051 mm). `npm test` runs it (`tests/trace-verify.test.ts`, 20 Python tests). No trace,
   checks file, engine hash or video changed. The slide rule is not covered (it needs a simulation's contact events).
-- **Player figures (user request, done before 21, 2026-09-30):** the skater and goalie proxies and the ten
-  placeholders are replaced by two rigid STIGA molds (skater shared by all ten skaters, goalie by both goalies)
-  in Sweden/Finland kits, fitted to the user's photos/videos (`references/players_images`) and the official
-  overhead: mount socket (fixture axis) under the left skate (skater) / right skate (goalie), stick, blade,
-  skates, uniform and back prints. geometry_version **0.6.0**. Details, results and open questions:
-  `docs/players.md`. AI review only; no user approval recorded.
-- **Figure refinement round 2 (user request, 2026-10-01):** visible-fidelity pass on the skater (arms/torso,
-  helmet, face, collar, gloves) and goalie (mask with painted skin gaps, pads, blocker, catcher), block-number
-  lettering traced from the photos, calibrated plastic colours; matched-camera close-up sheets including
-  held-out views (`validation/players/closeups-{skater,goalie}.png`). Still before iteration 21.
 - **One Python launcher (2026-11-11):** every Python `npm run` script starts through `node scripts/py.ts`, which picks
   `$PYTHON`, else `$NM26_PY`, else the Blender venv if it exists, else `python3`; the rebuild runner uses the same order.
   Before, 34 scripts named `/root/venvs/blender/bin/python` and failed outright where that venv is absent. `npm test`
@@ -62,63 +52,6 @@
 - **Track fix (user, 2026-10-01):** E-RW and W-RW followed a stick lying on the slot in the official
   overhead; operator occlusion boxes in the tracer straighten them (docs/tracks.md); rink, scene, renders and
   Remotion stills regenerated.
-- **Figure refinement round 3 (user request, 2026-10-01):** moulded contours - skater gloves (fists), lathe
-  gauntlet cuffs, helmet, face, collar; goalie mask (eye hollows, ridge), skin crescents, pads, catcher (pocket,
-  thumb ridge); blue albedo desaturated. Cameras frozen; before/after sheet
-  `validation/players/closeups-before-after.png` (held-out views in red). Goalie 54 mm / 26 x 5.5 mm kept.
-  Remaining mismatches and next inputs: `docs/players.md`. AI review only. Still before iteration 21.
-- **Figure refinement round 4 (user request, 2026-10-01):** skater upper cuff as a broad lofted cuff across the
-  chest, moulded gloves with shallow ridges; goalie pads rebuilt as moulded volumes (rounded upper, knee,
-  tapered lower), smooth refined skin borders, wider crescents, real neck below the back plate. New view policy:
-  inspected views are fitting references; 8 fresh frames scored as INDEPENDENT checks. Silhouette regressions
-  reported in `docs/players.md`. AI review only. Still before iteration 21.
-- **Figure refinement round 5 (user request, 2026-10-01):** goalie blocker refitted from four front views
-  (larger board turned to the front-right, hand holds the paddle behind it, stick heel moved to the photographed
-  bend); smooth tapered lower pads; softened skater cuff rim; `finish` data (roughness/clear coat) and new
-  close-up lighting (studio HDRI); Remotion figure environment map for the metal sticks. Skater scale frozen.
-  Neutral-shape and final-material before/after sheets; silhouette results in `docs/players.md`. AI review only.
-- **Figure refinement round 6 (user request, 2026-10-01, skater only):** boxy helmet without knobs, face moved
-  forward with a tapered jaw, rolled collar band lying on the jersey with a front V, flat upper gauntlet over the
-  hand. Goalie unchanged; skater scale frozen (height 51.32 mm from the shape change). Clay, material,
-  full-figure and Remotion before/after sheets; IoU and remaining mismatches in `docs/players.md`. AI review only.
-- **Figure refinement round 7 (user request, 2026-10-02, skater only):** thin collar band projected onto the
-  real jersey surface (front V, shoulders, no back-left arc), neck strip visible below the helmet at the back,
-  softened helmet corners and crown. Slight silhouette regressions reported in `docs/players.md`. Goalie and
-  skater scale unchanged. AI review only.
-- **Figure refinement round 8 (user request, 2026-10-02, skater only):** broad but thin collar footprint (three
-  conforming strips, measured asymmetric path), level rear helmet edge without the notch, neck column kept below
-  it, crown fill removed (top at the profile reading; skater 51.24 mm at the frozen scale). Round 6/7/8 sheets and
-  contour overlays; IoU between rounds 6 and 7. AI review only.
-- **Figure refinement round 9 (user request, 2026-10-02, skater face only):** wedge-shaped face turned with the
-  head (broad under the helmet, narrow chin, level jaw), small nose and mouth line; traced against the front,
-  profile and elevated frames. Nothing else changed. AI review only.
-- **Figure refinement round 10 (user request, 2026-10-02, skater upper/right cuff only, from 388df23):** cuff
-  opening levelled (inner corner lowered ~1.2), elbow tip lengthened, saddle removed from the rim, wrist end
-  widened slightly around the stick; boundary/rim overlays and hand-marked rim lines; exposure frozen between
-  before and after; former INDEPENDENT frames relabelled regression references. AI review only. No animation.
-- **Figure refinement round 11 (user request, 2026-10-02, shared skater face only, from 0227dc6):** the five
-  face ellipsoids and the carved mouth are replaced by one continuous lofted face surface
-  (`assets/blender/face_loft.py`; `skater.parts.face.face_lofts.envelope`): envelope fitted first without
-  features through the frozen cameras, then a shallow nose ridge, faint mouth crease and slight chin relief.
-  Demonstrated conflict (not resolved, helmet frozen): the frozen helmet's front edge ends ~1.3-1.8 units higher
-  than the photographed skin top, so a forehead band that is helmet in the photos is skin in the model. Helmet,
-  neck, collar, body, cuff, pose, scale, axis, stick, materials, lighting and goalie unchanged. AI review only.
-  No animation.
-- **Figure refinement round 12 (user request, 2026-10-02, shared skater face only, from c54ff1c):** the face
-  is now a stack of horizontal cross-sections (`assets/blender/face_sections.py`; `face_loft.py` removed). It has
-  a pointed front with a centreline, relief only on the centreline, a rigid jaw tilt, and a face-neck fillet.
-  Placement uses landmarks triangulated in the frozen helmet's frame (the whole-figure cameras misplace the head
-  by 0.6-3.1 units in several frames): turned 28 deg about the neck axis, nose under the helmet front edge.
-  Unresolved: left/right height disagreement and the right-side helmet edge (1.0-1.7 units high; no helmet
-  change). AI review only. No animation.
-- **Figure refinement round 13 (user request, 2026-10-03, skater head):** root cause of the "weird face" in
-  rounds 9-12: the face was turned 28-38 deg under a helmet facing straight ahead, and was fitted through cameras
-  that shifted with the head. The helmet and face are now one rigid head (`skater.head_pose`: turned 20 deg left,
-  tipped 5 deg forward, no side tilt), with the face centred in a wider front opening. The upper torso and
-  collar are raised 1 unit. Cameras were refitted on the body only, then on the final figure. Evidence:
-  `data/head-pose-r13.json`. Unresolved: a ~1.5-unit left/right side-view disagreement, and a side tilt known only
-  to about +/-10 deg. Silhouette IoU 0.8191 / 0.8071 / 0.8054 (fitted / held-out / regression refs). Skater height 51.09 mm
-  (head tip; scale unchanged). Goalie unchanged. AI review only. No animation.
 - **Iteration 21 (2026-10-04): observations from one real shot.** Recording "#17 Shovel" (user upload; screen
   recording of a third-party video, full speed then replay; different STIGA table edition and pack). Content
   24.9 fps; segment-1 homography RMS 6.1 px (leave-one-out 13.5 px). Shooter W-C (shovel from the near slot end),
@@ -448,21 +381,6 @@
   18/63, median 10 vs 34 mm where a position exists, last 2 s before goals 7/10 vs 1/10. Both tracks still report a puck
   the user could not see in about 2/3 of the "none" frames (next: the detector's false alarms). Taps mark the visible
   puck centre, scored after moving them up the documented 8.8 px. Edwall videos not re-rendered.
-- **Skater from a Thingiverse STL (2026-10-12, `docs/skater-stl.md`, PROPOSED):** the user supplied "STIGA HOCKEY
-  PLAYER" by MAVRIS (thing:6898521, CC BY-SA; `references/models/thingiverse-6898521/`). It is the same mold as the user's
-  skater and fits the turntable frames much better than the parametric mold (mean IoU 0.932 / 0.922 / 0.904 vs
-  0.819 / 0.807 / 0.805, fitting / former held-out / regression views). New assets `assets/figures/skater_stl_{SWE,FIN}.glb`
-  beside the parametric ones (body = STL, colours voted from the turntable frames, traced wire stick and blade kept in
-  mm). Size: the STL file's own **56.85 mm** (user decision 2026-10-12; overhead fit with this shape 57.4 mm, parametric
-  51.1 mm, catalog approx. 57 mm). `npm run players:stl`.
-- **Switched to the STL skater (user: "Switch now", 2026-10-12, docs/skater-stl.md "Switch"):** `data/figure-molds.json`
-  skater `mesh_source` = `data/figures/skater-stl.json`; `skater_{SWE,FIN}.glb`, `out/figures/skater.npz`, geometry
-  contacts, contact footprints, the scene GLBs and the Remotion manifest rebuilt. Every saved trace re-run: Shovel, spjass,
-  defence, Hjerpefinte, Edwall goal 2 pass unchanged; Näcka (shot re-aimed), IKV v2 (reception and shot re-timed, window
-  2.45 s, wide cameras raised) and Edwall goals 3 and 4 (refitted) changed to pass again. All analysis videos, the Shovel
-  final, Hjerpefinte and the Edwall videos re-rendered in the NBHF theme (branch claude/puck-no-theme-4m6mqy merged in).
-  Not rechecked: IKV v3 (PR #9) and Hjerpefinte v2 (PR #12) on other branches; the NM26 analysis (reads skater.npz reach,
-  not rebuilt).
 - **Combination video workflow (2026-10-12, branch `claude/combo-video-workflow-j0piia`, not merged, PROPOSED;
   `docs/video-workflow.md`):** one command `scripts/video.ts` (list / stills / draft / final / scene-cache / probe-scenes)
   for all analysis videos, with automatic review stills, segment and frame ranges, low-res drafts, several targets per
@@ -487,7 +405,7 @@
   2026-10-12 user revision (#14), with #12's goalie-timing robustness variants ported to it (18/18), and is rebuilt on the
   STL skater (checks pass, puck within 0.06 mm of the parametric build); its video is re-rendered in the nbhf theme.
   The overlay default theme is `nbhf` (every STL re-render uses it). IKV v3 does not build on the STL skater (meet
-  `lw_push` fails); its parametric-skater outputs are in `validation/moves/invers-kryssar-velodrom-v3-parametric-skater/`
+  `lw_push` fails); its outputs on the old skater were deleted on 2026-12-23
   and it needs its meets redone.
 - **Moves that meet the puck where it really is (2026-10-11, branch `claude/robust-moves-5yergg`, PROPOSED,
   `docs/shot-encyclopedia.md` section 4b):** the move engine gains meets (a figure's keys are solved from where the
@@ -573,9 +491,8 @@ Iteration 20 closed without repair cycles:
 ## Key decisions
 
 - Figures (2026-09-30): one skater mold and one goalie mold (user statement: every skater identical; teams
-  differ only in kit colour and country name). Team W = Finland kit, E = Sweden kit (D4). Figure scale from the
-  official overhead at the assumed preview scale, shared by both molds (`assume.figure_mold_scale`); the
-  iteration 13-15 proxies, debug contacts and their scripts were removed (git history keeps them).
+  differ only in kit colour and country name). Team W = Finland kit, E = Sweden kit (D4). Sizes: skater = its STL file
+  (56.85 mm, user 2026-10-12), goalie = the user's ruler (54 mm). Older figures were deleted (git history keeps them).
 
 - Sponsors dropped (user, D6, 2026-09-30): the ice carries hockey markings only; the reference print is kept as `assets/rink/textures/ice_basecolor_reference.png`.
 
@@ -633,8 +550,8 @@ Iteration 20 closed without repair cycles:
 
 ## Review artifacts
 
-- **Skater from the STL (2026-10-12, PROPOSED):** `validation/players/stl/figures-vs-photos.png`, `figures-views.png`,
-  `paint-check.png`, `skater-fit.png`, `overhead-fit.png`; report `validation/players/stl/figures-report.json`.
+- **Figures in use (2026-12-23):** `validation/players/figures-vs-photos.png`, `figures-views.png`, `goalie-dimensions.png`, the
+  `*-fit.png` sheets; report `validation/players/figures-report.json`.
 - **Move pictures without a puck.no picture, 70 redrawn with puck.no bystander poses (2026-11-11, PROPOSED):** review page https://claude.ai/artifact/W8i2bf6ZSrKrE8bHZtAMSb (verdicts in its `reviews` collection); docs/move-pictures.md. Review comments of 2026-11-11 (Fakie Lillstøvel, Omvendspjass, Spjass) redrawn, see docs/move-pictures.md.
 - **Move pictures, the 51 puck.no pictures redrawn with every figure as puck.no draws it (2026-11-10, PROPOSED):** `validation/move-pictures/<id>.png`, side by side with puck.no in `validation/move-pictures/comparison/page01-13.jpg` (all 13 pages AI-reviewed); figure poses read by `scripts/move-pictures/detect.py` into `data/move-pictures/detected/`; method in docs/move-pictures.md ("Figures as puck.no draws them"). Waiting for the user's review. The 70 designed pictures are unchanged.
 - **Move pictures, all 121 (2026-10-13, PROPOSED):** review page https://claude.ai/artifact/P1sVBnjbTc6QZ7ktskAbDE; `validation/move-pictures/comparison/page1-8.jpg` (the 51 redrawn); docs/move-pictures.md.
@@ -664,12 +581,8 @@ Iteration 20 closed without repair cycles:
 - **`validation/18-oblique-1080p.png`** and `18-*` close-ups - iteration 18 (assets/scene/full_static_appearance).
 - **`validation/17-overhead-vs-reference.png`**, `17-oblique.png` - iteration 17 (assets/scene/full_static_materials, ice texture). Docs: `docs/materials.md`.
 - **`validation/16-overhead-labelled.png`**, `16-oblique.png` - iteration 16 (assets/scene/full_static).
-- **`validation/15-goalie-oblique.png`**, `15-goalie-side.png`, `15-goalie-top.png` - iteration 15 (assets/figures/goalie_W-G).
-- **`validation/14-view-sheet.png`**, `14-silhouette-top.png` - iteration 14 (assets/figures/skater_W-RD). Docs: `docs/figures.md`.
-- **`validation/13-contacts-top.png`**, `13-contacts-side.png` - iteration 13 (assets/figures/skater_W-RD_lower).
 - **`validation/12-goal-oblique.png`**, `12-puck-side.png`, `12-overview.png` - iteration 12 (assets/goal, screen, puck, scene/static_hardware).
 - **`validation/11-rink-overhead.png`**, `11-rink-side.png` - iteration 11 clay rink (assets/rink/rink.blend, rink.glb). Docs: `docs/blender.md`.
-- **`validation/10-skater-contacts.svg`** - iteration 10 (critical checkpoint; provisional contacts). Docs: `docs/contacts.md`.
 - **`validation/09-pose-debug.svg`** - iteration 09 (static sample poses). Docs: `docs/pose.md`.
 - **`validation/08-goals-and-goalies.svg`** - iteration 08 (12-route inventory, goal regions, unresolved dimensions). Docs: `docs/goals.md`.
 - **`validation/07-winger-tracks.svg`** - iteration 07 (4 wingers, sample points, end insets).

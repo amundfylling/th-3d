@@ -169,11 +169,11 @@
   "method": "two stages (scripts/edwall-trace.py --fit pass|shot), each a differential-evolution search inside fit.bounds and a Nelder-Mead polish: pass = the passer's rest rotation, lunge and turn against the puck readings (streak weight 0.15) and the slide-rule limits; shot = the shooter's lunge and turns against the goal window, the goal-line target and the slide-rule limits",
   "objective": {
    "pass": 1995.63,
-   "shot": 2005.53
+   "shot": 2000.6
   },
   "evaluations": {
    "pass": 1174,
-   "shot": 1174
+   "shot": 1379
   },
   "values": {
    "rw_theta0": 236.41084,
@@ -184,17 +184,18 @@
    "rw_d_turn": 0.14632,
    "rw_turn_deg": 141.57365,
    "rw_t_release": 0.75871,
-   "wc_t_lunge": 0.79331,
-   "wc_d_lunge": 0.15643,
-   "wc_theta0": 342.65835,
-   "wc_t_turn0": 0.82675,
-   "wc_d_turn0": 0.05468,
-   "wc_turn0_deg": -29.07477,
-   "wc_d_shot": 0.0678,
-   "wc_shot_deg": -7.13013,
-   "wc_t_release": 0.91687,
-   "wc_arc1": 246.29894
-  }
+   "wc_t_lunge": 0.79103,
+   "wc_d_lunge": 0.15377,
+   "wc_theta0": 341.33278,
+   "wc_t_turn0": 0.82795,
+   "wc_d_turn0": 0.0542,
+   "wc_turn0_deg": -12.60916,
+   "wc_d_shot": 0.06703,
+   "wc_shot_deg": -8.44865,
+   "wc_t_release": 0.91863,
+   "wc_arc1": 246.3624
+  },
+  "refit_2026_12_23": "shot refitted from these values by a local random search on the same objective and bounds (seed 3, 205 evaluations), because the old shot line clipped the user's resculpted goalie (-0.45 mm); the pass is unchanged"
  },
  "rw_return": {
   "duration_s": 0.12,

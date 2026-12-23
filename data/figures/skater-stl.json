@@ -1,6 +1,6 @@
 {
  "schema": "skater-stl/1",
- "description": "Skater body from a third-party STL in the mold frame (scripts/stl-skater.py): origin = fixture axis at the socket underside, +x facing, +y the figure's left; mold units x scale.k_mm_per_mold_unit = mm. PROPOSED: the assets assets/figures/skater_stl_*.glb sit beside the parametric skater; contacts, footprints and traces still use the parametric mold.",
+ "description": "Skater body from a third-party STL in the mold frame (scripts/stl-skater.py): origin = fixture axis at the socket underside, +x facing, +y the figure's left; mold units x scale.k_mm_per_mold_unit = mm. In use for every skater since 2026-10-12.",
  "source": {
   "reference_id": "thingiverse_6898521_stiga_hockey_player",
   "file": "references/models/thingiverse-6898521/STIGA HOCKEY PLAYER - 6898521.zip",
@@ -18,7 +18,7 @@
   ],
   "yaw_deg": 29.972,
   "scale_mold_units_per_file_mm": 0.83925,
-  "method": "axis = centre of the base disc (file z < min + 0.2 mm), underside -> z = 0; scale and yaw fitted to the parametric mold (symmetric nearest-point distance clipped at 3 units, stick excluded), so mold units and the fitted photo cameras keep their meaning",
+  "method": "axis = centre of the base disc (file z < min + 0.2 mm), underside -> z = 0; scale and yaw fitted once to the first hand-built skater, since removed (symmetric nearest-point distance clipped at 3 units, stick excluded), so mold units and the fitted photo cameras keep their meaning",
   "residual_mold_units": {
    "stl_to_mold_median": 0.852,
    "stl_to_mold_p90": 2.229,

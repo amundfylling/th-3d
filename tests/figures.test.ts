@@ -1,7 +1,7 @@
-// Figure molds (2026-09-30): rigid skater and goalie assets fitted to the user's photos/videos and the
-// official overhead; contacts derived from the molds; handedness and rigidity under the pose functions.
+// The two figures in use (the Thingiverse STL skater, the user's resculpted goalie): rigid assets checked against the
+// user's photos/videos and the official overhead; contacts derived from them; handedness and rigidity under the pose functions.
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { test } from "node:test";
 import type { GeometryFile } from "../src/model/geometry.ts";
 import { linearDeterminant, pathSampler, skaterPose, toWorld, type Pose, type Vec3 } from "../src/model/pose.ts";
@@ -135,7 +135,7 @@ test("handedness preserved for both teams (proper rotation, blade on the figure'
   }
 });
 
-test("refinement round 2: held-out views fitted after the shape, close-up sheets and block lettering present", () => {
+test("held-out views were not fitting views and still match; block lettering present", () => {
   for (const kind of ["skater", "goalie"]) {
     const h = JSON.parse(readFileSync(`validation/players/${kind}-heldout-fit.json`, "utf8"));
     assert.equal(h.held_out, true);
@@ -144,7 +144,6 @@ test("refinement round 2: held-out views fitted after the shape, close-up sheets
       assert.ok(!fitted.includes(v), `${v} must not be a fitting view`);
       assert.ok(r.iou >= 0.65, `held-out ${v} IoU ${r.iou}`);
     }
-    assert.ok(readFileSync(`validation/players/closeups-${kind}.png`).length > 100000);
   }
   for (const k of ["blue", "kit_SWE", "kit_FIN", "skin"]) assert.equal(molds.albedo_srgb[k].length, 3);
   const glyphs = readFileSync("assets/blender/print_glyphs.py", "utf8");
@@ -165,7 +164,8 @@ test("goalie matches the user's ruler measurements; the skater has the STL file'
   const stl = JSON.parse(readFileSync("data/figures/skater-stl.json", "utf8"));
   assert.equal(rep.scales.skater, stl.scale.k_mm_per_mold_unit, "skater scale = the Thingiverse STL's own size (user, 2026-10-12)");
   assert.ok(Math.abs(rep.assets.skater_SWE.height_mm - 56.85) < 0.1, `skater height ${rep.assets.skater_SWE.height_mm}`);
-  assert.ok(Math.abs(rep.scales.goalie - molds.goalie.scale.k_mm_per_mold_unit) < 1e-4);
+  const goalie = JSON.parse(readFileSync("data/figures/goalie-resculpt.json", "utf8"));
+  assert.ok(Math.abs(rep.scales.goalie - goalie.scale.k_mm_per_mold_unit) < 1e-4);
   assert.notEqual(rep.scales.goalie, rep.scales.skater);
   const src = g.sources.find((s) => s.id === "user_measurement_2026_10_01_goalie")!;
   assert.equal(src.kind, "user_measurement");
@@ -173,7 +173,7 @@ test("goalie matches the user's ruler measurements; the skater has the STL file'
   assert.ok(idx && idx.sha256.length === 64);
 });
 
-test("refinement round 4: independent fresh frames scored at frozen cameras; lofted cuffs, moulded pads, smooth skin edges", () => {
+test("regression frames scored at frozen cameras, none of them used for fitting", () => {
   for (const kind of ["skater", "goalie"]) {
     const ind = JSON.parse(readFileSync(`validation/players/${kind}-independent-fit.json`, "utf8"));
     assert.equal(ind.role, "regression_reference", "formerly independent frames, inspected since");
@@ -187,139 +187,14 @@ test("refinement round 4: independent fresh frames scored at frozen cameras; lof
       assert.ok(r.iou >= 0.65, `independent ${v} IoU ${r.iou}`);
     }
   }
-  const sk = molds.skater.parts;
-  assert.ok(sk.sleeves.lofts.gauntlet_r && sk.sleeves.lofts.gauntlet_l, "both gauntlets are lofted cuffs");
-  assert.ok(Object.keys(sk.gloves.mboxes).length === 2, "one moulded hand block per glove");
-  const go = molds.goalie;
-  assert.deepEqual(Object.keys(go.boxes), [], "pads are moulded parts, not boxes");
-  for (const n of ["pad_l", "pad_r"]) {
-    const mb = go.parts[n].mboxes;
-    const lows = Object.keys(mb).filter((k) => /^lo\d+$/.test(k)).sort((a, b) => Number(a.slice(2)) - Number(b.slice(2)));
-    assert.ok(mb.upper && mb.knee && lows.length >= 2);
-    assert.ok(mb[lows.at(-1)!].half_size[1] < mb.upper.half_size[1], "lower pad tapers toward the boot");
-    assert.ok(go.pad_footprint[n].half_size.length === 3);
-  }
-  assert.ok(go.paint[0].refine >= 2, "skin borders refined");
 });
 
-test("refinement round 5: blocker board faces front-right and covers the pad; stick heel moved; finish data; skater scale frozen", () => {
-  const go = molds.goalie;
-  const board = go.parts.blocker.rboxes.board;
-  const [, hw, hh] = board.half_size;
-  assert.ok(hw >= 3.5 && hh >= 5.0, `board ${2 * hw} x ${2 * hh} mold units (photos ~8 x 12)`);
-  const rz = board.rot_deg[2];
-  assert.ok(rz <= -10 && rz >= -40, `board face azimuth ${rz} deg (front-right)`);
-  assert.ok(Math.abs(board.centre[1] - -3.5) < 2, "board in front of the right pad");
-  const [top, bottom] = go.stick.paddle;
-  const hand = go.parts.blocker.rboxes.hand.centre;
-  assert.ok(Math.hypot(top[0] - hand[0], top[1] - hand[1], top[2] - hand[2]) < 2.5, "paddle top held in the blocker hand");
-  assert.ok(bottom[2] < top[2]);
-  const [heel, toe] = go.stick.blade;
-  assert.ok(Math.abs(toe[1] - heel[1] - 26 / go.scale.k_mm_per_mold_unit) < 0.05, "measured blade length kept");
-  for (const k of ["plastic_roughness", "coat_weight", "coat_roughness", "metal_roughness"]) assert.equal(typeof molds.finish[k], "number");
-  assert.equal(molds.finish.status, "assumed");
-  assert.equal(over.scale_k_mm_per_mold_unit, 1.0814, "skater scale frozen for round 5");
-  const cuff = molds.skater.parts.sleeves.lofts.gauntlet_r;
-  assert.ok(cuff.subsurf >= 1 && cuff.lip >= 0.75, "softened upper cuff rim");
-});
-
-test("refinement round 6 (skater): boxy helmet without side knobs, forward face, collar band, flat gauntlet over the hand", () => {
-  const P = molds.skater.parts;
-  assert.ok(P.helmet.mboxes.dome, "helmet dome is one rounded box");
-  assert.equal(P.helmet.ellipsoids.brim, undefined, "no brim roll (it formed side knobs)");
-  const env = P.face.face_sections.envelope; // round 12: front measured in the helmet's frame (nose x ~13.4)
-  const front = env.pivot[0] + Math.max(...env.levels.map((q: any) => q.front)) * Math.cos((env.yaw_deg * Math.PI) / 180);
-  assert.ok(front > 13 && front < 14.6, `face front under the helmet front edge (${front.toFixed(2)})`);
-  const band = Object.keys(P.collar.ellipsoids).filter((k) => k.startsWith("band"));
-  assert.ok(band.length >= 20, "collar is a continuous band");
-  const cuff = P.sleeves.lofts.gauntlet_r;
-  assert.ok(cuff.mouth_r[1] <= 2.2 && cuff.mouth_r[0] >= 6, "flattened gauntlet: long rim, thin across");
-  assert.equal(Object.keys(P.gloves.capsules).filter((k) => k.startsWith("u_")).length, 0, "upper hand hidden in the gauntlet");
-  const sk = rep.assets.skater_SWE, fi = rep.assets.skater_FIN;
-  assert.deepEqual([sk.height_mm, sk.blade_length_mm], [fi.height_mm, fi.blade_length_mm], "one shared mold");
-});
-
-test("refinement round 7 (skater): thin collar lying on the jersey, neck strip below the helmet, softened helmet", () => {
-  const P = molds.skater.parts;
-  const band = Object.entries(P.collar.ellipsoids).filter(([k]) => k.startsWith("band")).map(([, v]) => v as any);
-  assert.ok(band.length >= 40, "continuous band");
-  for (const e of band) assert.ok(e.semi_axes[2] <= 0.4, "thin band (flat across)");
-  assert.ok(P.helmet.mboxes.dome.round >= 2.6, "rounded helmet corners");
-  assert.ok(P.face.capsules.neck_back, "neck shows between the collar and the helmet at the back");
-});
-
-test("refinement round 8 (skater): broad thin collar footprint, level rear helmet edge, flatter crown", () => {
-  const P = molds.skater.parts;
-  const band = Object.values(P.collar.ellipsoids).filter((e: any) => e.semi_axes[2] <= 0.4) as any[];
-  assert.equal(band.length, Object.keys(P.collar.ellipsoids).length, "every collar element is thin");
-  const widest = Math.max(...band.map((e) => e.semi_axes[1]));
-  assert.ok(widest >= 1.0, "broad strips at the back");
-  assert.equal(P.helmet.ellipsoids.crown, undefined, "no crown fill (it raised the top above the profile)");
-  assert.equal((P.helmet.negative_ellipsoids ?? {}).nape_cut, undefined, "no central notch in the rear helmet edge");
-  const nb = P.face.capsules.neck_back;
-  assert.ok(nb.b[2] <= 40.2, "back neck column stays below the helmet edge");
-  // helmet top: 51.24 mm with the parametric mold at the overhead scale; since 2026-10-12 the skater body is the
-  // Thingiverse STL at its own size (56.85 mm, tested above), so the parametric helmet is no longer the asset
-});
-
-test("refinement round 9 (skater face), carried into round 12: taper, small nose, turned with the head", () => {
-  const env = molds.skater.parts.face.face_sections.envelope;
-  const W = env.levels.map((q: any) => q.half_width);
-  assert.ok(Math.max(...W) > Math.min(...W) * 2.5, "broad under the helmet, tapering to a narrow chin");
-  assert.ok(env.relief.nose.h <= 0.5, "small moulded nose");
-  // round 13: the face is turned WITH the head (rigid head_pose), not under a straight helmet
-  assert.ok(molds.skater.head_pose.yaw_deg + env.yaw_deg > 10, "face turned toward the figure's left with the head");
-});
-
-test("refinement round 11/12 (skater face only): one face surface, no lobes, shallow central relief", () => {
-  const F = molds.skater.parts.face;
-  assert.equal(Object.keys(F.ellipsoids ?? {}).length, 0, "no face ellipsoid lobes (nose/chin/cheeks)");
-  assert.equal(Object.keys(F.negative_ellipsoids ?? {}).length, 0, "no carved mouth ellipsoid");
-  assert.equal(F.face_lofts, undefined, "round-11 side-profile extrusion removed (it spread the nose height across the face)");
-  assert.ok(F.capsules.neck && F.capsules.neck_back, "neck capsules unchanged");
-  const sk = rep.assets.skater_SWE, fi = rep.assets.skater_FIN;
-  assert.deepEqual([sk.height_mm, sk.blade_length_mm], [fi.height_mm, fi.blade_length_mm], "one shared mold for both kits");
-});
-
-test("refinement round 10 (skater upper cuff only): level opening, longer elbow tip, rim marks recorded", () => {
-  const c = molds.skater.parts.sleeves.lofts.gauntlet_r;
-  assert.ok(Math.abs(c.mouth_n[1]) < 0.1, "opening plane level across the figure (inner corner not raised)");
-  assert.ok(c.mouth_c[1] - c.mouth_r[0] < -17, "elbow tip reaches the photographed outer point");
-  assert.equal(c.warp, 0, "no saddle on the rim (front frame shows a rim that rises from the tip, then runs level)");
-  const marks = JSON.parse(readFileSync("data/cuff-marks-r10.json", "utf8"));
-  for (const v of ["skater-video-t00.00", "skater-video-t13.25", "skater-video-t14.50"]) assert.ok(marks.views[v].rim.length >= 1, v);
-});
-
-test("refinement round 12 (skater face only): horizontal cross-sections, depth falls off across the width", () => {
-  const F = molds.skater.parts.face;
-  const env = F.face_sections.envelope;
-  assert.ok(env.levels.length >= 6, "stack of horizontal sections");
-  assert.ok(env.n_front < 2, "pointed front section: a distinct centreline, cheeks recede from it");
-  for (const q of env.levels) assert.ok(q.front > 0 && q.half_width > 0, `level z ${q.z}`);
-  // nose relief stays on the centreline: its lateral falloff is narrower than the narrowest face section
-  const minW = Math.min(...env.levels.map((q: any) => q.half_width));
-  assert.ok(env.relief.nose.sigma < minW * 0.5, "nose projection vanishes before the cheeks");
-  assert.ok(env.relief.nose.h <= 0.5 && env.relief.mouth.h <= 0.2, "restrained relief");
-  assert.equal(env.jaw_slope, undefined, "no sheared jaw (it folded the cheek into a diagonal seam)");
-  assert.ok(F.face_blend && F.face_blend.radius > 0, "face and neck blended into one skin surface");
-  assert.equal(molds.skater.parts.helmet.mboxes.edge_r, undefined, "no strap-like helmet edge extension (tested and rejected in round 12)");
-});
-
-test("refinement round 13 (skater head): helmet and face are one rigid head, turned as a unit; face centred in the opening", () => {
-  const sk = molds.skater;
-  const hp = sk.head_pose;
-  assert.deepEqual([...hp.parts].sort(), ["face", "helmet"], "helmet and face (with the neck capsules) posed together");
-  // helmet-only orientation search at body-only cameras: best turn ~20 deg left, tipped forward; tilt weakly determined
-  assert.ok(hp.yaw_deg >= 15 && hp.yaw_deg <= 25, `head turn ${hp.yaw_deg}`);
-  assert.ok(hp.pitch_deg >= 0 && hp.pitch_deg <= 10, `head forward tip ${hp.pitch_deg}`);
-  assert.ok(Math.abs(hp.roll_deg) <= 10, `head side tilt ${hp.roll_deg} (weakly determined; positive tilts made the face lean the wrong way in 13.25 s)`);
-  const env = sk.parts.face.face_sections.envelope;
-  assert.ok(Math.abs(env.yaw_deg) < 5, "face not turned relative to the helmet (round 12's 28 deg face under a straight helmet was the root cause)");
-  assert.ok(Math.abs(env.pivot[1] + 1.7) < 0.5, "face centreline on the helmet's centreline");
-  assert.ok(sk.parts.helmet.negative_ellipsoids.brow_arch.semi_axes[1] >= 3, "wider front opening (photographed edge rises toward the front)");
-  assert.ok(sk.parts.torso.ellipsoids.traps.centre[2] > 36.5, "upper torso raised under the head");
-  const neck = sk.parts.face.capsules.neck;
-  assert.ok(neck.radius <= 1.6 && neck.b[0] <= 7.5, "front neck capsule stays inside the narrower face (no knob beside the chin)");
-  const s = rep.assets.skater_SWE, f = rep.assets.skater_FIN;
-  assert.deepEqual([s.height_mm, s.blade_length_mm], [f.height_mm, f.blade_length_mm], "one shared mold for both kits");
+test("only the figures in use are in the repository: one skater mold, one goalie mold, both from their mesh source", () => {
+  assert.equal(molds.skater.mesh_source, "data/figures/skater-stl.json");
+  assert.equal(molds.goalie.mesh_source, "data/figures/goalie-resculpt.json");
+  for (const k of ["skater", "goalie"]) assert.equal(molds[k].parts, undefined, `${k}: no second, hand-built shape`);
+  const models = readdirSync("assets/figures").filter((f) => /\.(glb|blend)$/.test(f)).sort();
+  assert.deepEqual(models, ["goalie", "skater"].flatMap((k) => ["FIN", "SWE"].flatMap((t) => [`${k}_${t}.blend`, `${k}_${t}.glb`])));
+  assert.match(readFileSync("assets/figures/skater_LICENSE.txt", "utf8"), /MAVRIS[\s\S]*CC BY-SA/, "the skater keeps its attribution");
+  assert.ok(existsSync("assets/figures/goalie_resculpt/goalie_blue.stl"), "the goalie's source meshes");
 });

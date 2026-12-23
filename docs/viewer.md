@@ -8,8 +8,7 @@ presets (oblique, overhead, side, behind W, follow puck), puck trail and full-pa
   with esbuild). Serve locally with brotli: `npm run viewer:serve` (http://localhost:8123/#nacka).
 - Rule 7 holds: the page only interpolates samples written by the same pure evaluator as the videos (`shotTimeEvaluator`); no physics.
 - Scene: `viewer/public/scene.glb` is `assets/scene/full_static_appearance.glb` after `scripts/viewer-optimize-scene.sh`
-  (17.1 MB -> 0.87 MB; meshopt, WebP, meshes simplified to 15 %). The skater drops from 79.5k to 12.4k triangles; compared in
-  `validation/viewer/skater-simplified-vs-original.png`. The clear end screens use plain translucency instead of KHR transmission
+  (15.8 MB -> 0.75 MB; meshopt, WebP, meshes simplified to 15 %). The clear end screens use plain translucency instead of KHR transmission
   (`?transmission=1` restores it). It is a viewing copy: contact checks always run on the original geometry.
 - Moves without `moves/<id>/story.json` or `shots/<id>/checks.json` simply show less text (the exporter tolerates both).
 - Measurements and verdict: `/mnt/project-files/hypotheses/live-3d-viewer/report.md` (the copy in `validation/viewer/report.md`).

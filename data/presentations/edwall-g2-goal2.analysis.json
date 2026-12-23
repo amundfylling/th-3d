@@ -17,19 +17,19 @@
    "id": "full",
    "kind": "play",
    "from": 0.26,
-   "to": 1.217,
+   "to": 1.235,
    "rate": 1
   },
   {
    "id": "goal_hold",
    "kind": "hold",
-   "at": 1.217,
+   "at": 1.235,
    "frames": 25
   },
   {
    "id": "rewind",
    "kind": "rewind",
-   "from": 1.217,
+   "from": 1.235,
    "to": 0.5902,
    "rate": 1.5
   },
@@ -106,13 +106,13 @@
    "id": "replay",
    "kind": "play",
    "from": 0.26,
-   "to": 1.217,
+   "to": 1.235,
    "rate": 0.5
   },
   {
    "id": "outro",
    "kind": "hold",
-   "at": 1.217,
+   "at": 1.235,
    "frames": 45
   }
  ],

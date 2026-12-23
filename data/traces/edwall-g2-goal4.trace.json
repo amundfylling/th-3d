@@ -5,12 +5,12 @@
  "shot": "Edwallskyffel lang (Nygård, NM26 semi-final game 2, g2-goal4): right wing pass from the board, long centre shovel",
  "geometry_version": "0.6.0",
  "asset_refs": {
-  "figure_molds_sha256": "9ee1f7bf4c0ae689d9a9102b987b581e0b8d4b641ac4ce4cb8d6a2fef3b8d4e3",
-  "skater_glb_sha256": "ae8f98b51123c8680b4d3ff1eeeb5e9eea5f195234a4320ed68408f2a8b49e30",
-  "goalie_glb_sha256": "76312ad5760356e66e8481855f07c6c3b2555a0a348dbe018c5137384c65d929",
+  "figure_molds_sha256": "04fb71886852a9f429740ca578e2f35b2245cb606a437252631d82355a1fece7",
+  "skater_glb_sha256": "bb4b51c11545122bd56e64a2c3e2c5c684e819c33e66813e14992cba1785ced5",
+  "goalie_glb_sha256": "1d4e74ca12d60961542f431ec9056dfc925bbdd8a8baddec60109d46d6b0e279",
   "skater_scale_k": 1.19154,
-  "goalie_scale_k": 1.1421889791935147,
-  "git_commit": "41eae37635fdcfd45e9c51ce59c571666a0b7ae2"
+  "goalie_scale_k": 1.14219,
+  "git_commit": "1a05c4d94be2494de021733ba85d02b21ca7165c"
  },
  "source": {
   "description": "NM26 broadcast (data/games/nm26-semifinal/config.json video), game 2; user goal label g2-goal4",

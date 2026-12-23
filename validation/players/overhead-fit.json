@@ -1,144 +1,144 @@
 {
   "note": "Pinhole overhead camera above the ice (relief model); socket constrained to the slot centreline; preview scale ASSUMED (0.1796 mm/px).",
-  "scale_k_mm_per_mold_unit": 1.0814,
+  "scale_k_mm_per_mold_unit": 1.183,
   "camera_mm": {
-    "cx": 30.4,
-    "cy": -43.1,
-    "height": 1075.7
+    "cx": -31.8,
+    "cy": -22.8,
+    "height": 983.1
   },
   "k_profile_mean_iou": {
-    "0.9732": 0.6963,
-    "1.0003": 0.7244,
-    "1.0273": 0.7485,
-    "1.0543": 0.7652,
-    "1.0814": 0.7734,
-    "1.1084": 0.7656,
-    "1.1354": 0.7542,
-    "1.1625": 0.7338,
-    "1.1895": 0.7064
+    "1.0647": 0.6903,
+    "1.0943": 0.7182,
+    "1.1239": 0.7455,
+    "1.1535": 0.7678,
+    "1.183": 0.7836,
+    "1.2126": 0.7798,
+    "1.2422": 0.766,
+    "1.2718": 0.7443,
+    "1.3013": 0.7202
   },
   "figures": {
     "E-LD": {
-      "iou": 0.7987,
+      "iou": 0.822,
       "pivot_mm": [
-        -36.42,
-        -76.41
+        -39.14,
+        -74.32
       ],
-      "s_mm": 8.22,
-      "heading_deg": 181.95,
+      "s_mm": 4.79,
+      "heading_deg": 173.41,
       "observation": "colour segmentation (Sweden)"
     },
     "E-RD": {
-      "iou": 0.7677,
+      "iou": 0.682,
       "pivot_mm": [
-        74.81,
-        88.64
+        70.65,
+        88.47
       ],
-      "s_mm": 9.82,
-      "heading_deg": 203.95,
+      "s_mm": 5.65,
+      "heading_deg": 198.24,
       "observation": "colour segmentation (Sweden)"
     },
     "E-C": {
-      "iou": 0.7976,
+      "iou": 0.8629,
       "pivot_mm": [
-        -187.92,
-        4.47
+        -186.9,
+        4.59
       ],
-      "s_mm": 6.11,
-      "heading_deg": 10.84,
+      "s_mm": 7.14,
+      "heading_deg": 9.35,
       "observation": "colour segmentation (Sweden)"
     },
     "E-LW": {
-      "iou": 0.7297,
+      "iou": 0.7675,
       "pivot_mm": [
-        -381.44,
-        22.35
+        -381.49,
+        23.21
       ],
-      "s_mm": 13.69,
-      "heading_deg": 256.13,
+      "s_mm": 12.84,
+      "heading_deg": 253.13,
       "observation": "colour segmentation (Sweden)"
     },
     "W-RD": {
-      "iou": 0.7211,
+      "iou": 0.6991,
       "pivot_mm": [
-        -77.7,
-        -88.25
+        -77.91,
+        -88.26
       ],
-      "s_mm": 227.18,
-      "heading_deg": 357.33,
+      "s_mm": 226.97,
+      "heading_deg": 350.94,
       "observation": "traced silhouette (Finland), check only"
     },
     "W-G": {
-      "iou": 0.7387,
+      "iou": 0.6853,
       "pivot_mm": [
         -254.61,
         -33.38
       ],
       "s_mm": 103.12,
-      "heading_deg": 15.77,
+      "heading_deg": 12.13,
       "observation": "traced silhouette (Finland goalie), posed at the MEASURED goalie scale; goalie-only best scale reported as a check of the preview scale"
     }
   },
-  "goalie_only_best_scale_k": 1.1895,
-  "goalie_only_best_iou": 0.7478,
-  "goalie_scale_used_k": 1.1422,
-  "goalie_scale_used_status": "measured",
-  "goalie_measured_over_overhead_best": 0.9602,
+  "goalie_only_best_scale_k": 1.0647,
+  "goalie_only_best_iou": 0.7308,
+  "goalie_scale_used_k": 1.183,
+  "goalie_scale_used_status": "shared skater scale",
+  "goalie_measured_over_overhead_best": null,
   "stick_check": {
     "local_mm": {
       "E-RD": {
         "heel": [
-          1.94,
-          20.77
+          -4.14,
+          22.0
         ],
         "toe": [
-          2.0,
-          40.96
+          -6.09,
+          42.1
         ],
         "blade_length_mm": 20.19
       },
       "W-RD": {
         "heel": [
-          -0.35,
-          21.9
+          -2.57,
+          21.77
         ],
         "toe": [
-          -0.82,
-          42.19
+          -5.31,
+          41.88
         ],
         "blade_length_mm": 20.3
       },
       "E-C": {
         "heel": [
-          -7.16,
-          23.01
+          -8.78,
+          22.86
         ],
         "toe": [
-          -8.0,
-          40.89
+          -10.09,
+          40.72
         ],
-        "blade_length_mm": 17.9
+        "blade_length_mm": 17.91
       },
       "E-LW": {
         "heel": [
-          0.34,
-          18.29
+          0.19,
+          18.58
         ],
         "toe": [
-          1.86,
-          31.45
+          1.02,
+          31.8
         ],
         "blade_length_mm": 13.25
       },
       "E-LD": {
         "heel": [
-          3.35,
-          22.05
+          -2.9,
+          24.07
         ]
       }
     },
-    "mean_heel_lateral_mm": 21.93,
-    "mean_blade_length_mm": 19.46,
+    "mean_heel_lateral_mm": 22.67,
+    "mean_blade_length_mm": 19.47,
     "note": "Figure frame from the fitted pivot (socket on the slot centreline) and heading; heading error rotates the heel along x."
   }
 }
