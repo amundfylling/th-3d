@@ -37778,7 +37778,7 @@
         {
           "item": "shape",
           "status": "traced",
-          "evidence": "The user's sculpt from the photos (docs/goalie-resculpt.md). Camera-matched silhouette fit to the user's photos and video frames: mean IoU 0.9291 (8 views); overhead top-view IoU 0.6853."
+          "evidence": "The user's sculpt from the photos (docs/goalie-resculpt.md). Camera-matched silhouette fit to the user's photos and video frames: mean IoU 0.9291 (8 views); overhead top-view IoU 0.7017."
         },
         {
           "item": "absolute scale",
@@ -39571,7 +39571,7 @@
         {
           "item": "shape",
           "status": "traced",
-          "evidence": "The user's sculpt from the photos (docs/goalie-resculpt.md). Camera-matched silhouette fit to the user's photos and video frames: mean IoU 0.9291 (8 views); overhead top-view IoU 0.6853."
+          "evidence": "The user's sculpt from the photos (docs/goalie-resculpt.md). Camera-matched silhouette fit to the user's photos and video frames: mean IoU 0.9291 (8 views); overhead top-view IoU 0.7017."
         },
         {
           "item": "absolute scale",

@@ -454,7 +454,7 @@
   "story": "moves/shovel-17-v3/story.json",
   "story_sha256": "5637b7afc974a7b3e029500c36b9884337ddd2d7f46f8631462e0c44951dd2a6",
   "trace": "data/traces/shovel-17-v3.trace.json",
-  "trace_sha256": "dc02c450280c6f61ff16770e4740343660b95658d225c5a15ef738c20f23f16c",
+  "trace_sha256": "7cef101bb65e1c7aef1461414ad63182719c384a483a0431c23692d313e6381d",
   "generator": "scripts/shotlib/presentation.py"
  }
 }

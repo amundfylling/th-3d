@@ -18,11 +18,11 @@
  "trace": {
   "trace_id": "trace.shovel-17-v3.v1",
   "status": "proposed",
-  "sha256": "dc02c450280c6f61ff16770e4740343660b95658d225c5a15ef738c20f23f16c"
+  "sha256": "7cef101bb65e1c7aef1461414ad63182719c384a483a0431c23692d313e6381d"
  },
  "analysis_spec": {
   "analysis_id": "analysis.shovel-17-v3.v1",
-  "sha256": "96989d70d2366693b1213048f9159955a23e5c33137952b674c0ae89a697ac37",
+  "sha256": "b2012084b28d7ccad17c7492420162e92761e8f52d71e26056a8da2c0817f1aa",
   "composition_files": [
    "remotion/EncyclopediaAnalysis.tsx",
    "remotion/encyclopedia-registry.ts",
@@ -84,17 +84,17 @@
    "entries_max_readback_diff": 2.84e-14,
    "entries_camera_max_diff_mm": 0.005,
    "stats": {
-    "namespace": "30dddc8248406e36d6c28627",
+    "namespace": "6d56009a4bb00cf6ab2b03c7",
     "frames": 880,
     "unique_scene_states": 390,
     "cache_hits": 0,
     "scene_renders": 390,
-    "scene_render_seconds": 287.5,
+    "scene_render_seconds": 283.9,
     "scene_draws": {
      "reuse": 390
     },
     "frames_without_a_new_render": 490,
-    "entries_in_namespace": 2422
+    "entries_in_namespace": 703
    }
   }
  },
@@ -113,5 +113,5 @@
   "webgl_renderers": [],
   "probe_renderer": "ANGLE (Mesa, llvmpipe (LLVM 20.1.2 256 bits), OpenGL ES 3.2) (Google Inc. (Mesa); WebGL 2.0 (OpenGL ES 3.0 Chromium))"
  },
- "render_seconds": 44
+ "render_seconds": 48
 }

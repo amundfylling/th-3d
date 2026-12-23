@@ -18,11 +18,11 @@
  "trace": {
   "trace_id": "trace.hjerpefinte.v2",
   "status": "proposed",
-  "sha256": "ed3b61721dd25561f2b519658b9c7950fc21b394f46895e32a8e1cc327364966"
+  "sha256": "d58c4ec5ac48d959e47df76677e22cf708eb67ed74acccee6307238439a287f8"
  },
  "analysis_spec": {
   "analysis_id": "analysis.hjerpefinte.v1",
-  "sha256": "2e54a60f9f108daee7b8c15d802a35cdba4aa166aa7c0e96a50377f29a1447e1",
+  "sha256": "feb08ea84cdcc5f91838d1cb27b35cf61906a8b310167834afcb7a5a2d8665a8",
   "composition_files": [
    "remotion/EncyclopediaAnalysis.tsx",
    "remotion/encyclopedia-registry.ts",
@@ -84,17 +84,17 @@
    "entries_max_readback_diff": 2.84e-14,
    "entries_camera_max_diff_mm": 0.005,
    "stats": {
-    "namespace": "30dddc8248406e36d6c28627",
+    "namespace": "6d56009a4bb00cf6ab2b03c7",
     "frames": 807,
     "unique_scene_states": 313,
     "cache_hits": 0,
     "scene_renders": 313,
-    "scene_render_seconds": 197.1,
+    "scene_render_seconds": 200.1,
     "scene_draws": {
      "reuse": 313
     },
     "frames_without_a_new_render": 494,
-    "entries_in_namespace": 2032
+    "entries_in_namespace": 313
    }
   }
  },
@@ -113,5 +113,5 @@
   "webgl_renderers": [],
   "probe_renderer": "ANGLE (Mesa, llvmpipe (LLVM 20.1.2 256 bits), OpenGL ES 3.2) (Google Inc. (Mesa); WebGL 2.0 (OpenGL ES 3.0 Chromium))"
  },
- "render_seconds": 41
+ "render_seconds": 35
 }

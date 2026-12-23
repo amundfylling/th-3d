@@ -10,7 +10,7 @@
   "goalie_glb_sha256": "1d4e74ca12d60961542f431ec9056dfc925bbdd8a8baddec60109d46d6b0e279",
   "skater_scale_k": 1.19154,
   "goalie_scale_k": 1.14219,
-  "git_commit": "1a05c4d94be2494de021733ba85d02b21ca7165c"
+  "git_commit": "1c3bc847cb324aa92f62e5c63e324ad879dc1c03"
  },
  "source": {
   "move_file": "moves/shovel-17-v3/move.json",
@@ -32,7 +32,7 @@
   "contact_footprints_sha256": "aded39d04d99adcec167597ebf2b2d96b098fd2447745f23daa87b4ccb1c140c",
   "code_sha256": "a82f74464865004d92b84047dd6925dbf3a53370120cb62d25a143e6beb02f30",
   "inputs_sha256": {
-   "data/geometry.json": "3505093e408a2faa174aa15c33128444f5fef4956adc5090bd0059094006db44",
+   "data/geometry.json": "7342804b3fa38779826f0b0508207214aeefd23713c7c80659bd13452bb34b4f",
    "validation/12-hardware-report.json": "9922135cf1f8eef92db99d858ed75cf240642e6f9be60fc708c9dff77138602c",
    "validation/16-assembly-poses.json": "e554dab779c7771692c63b6815beaef2868681e774cbdb3c69d382638d5a3908",
    "data/figures/contact-footprints.json": "aded39d04d99adcec167597ebf2b2d96b098fd2447745f23daa87b4ccb1c140c",

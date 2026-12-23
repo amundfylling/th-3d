@@ -69,21 +69,21 @@
       "observation": "traced silhouette (Finland), check only"
     },
     "W-G": {
-      "iou": 0.6853,
+      "iou": 0.7017,
       "pivot_mm": [
         -254.61,
         -33.38
       ],
       "s_mm": 103.12,
-      "heading_deg": 12.13,
+      "heading_deg": 25.62,
       "observation": "traced silhouette (Finland goalie), posed at the MEASURED goalie scale; goalie-only best scale reported as a check of the preview scale"
     }
   },
   "goalie_only_best_scale_k": 1.0647,
   "goalie_only_best_iou": 0.7308,
-  "goalie_scale_used_k": 1.183,
-  "goalie_scale_used_status": "shared skater scale",
-  "goalie_measured_over_overhead_best": null,
+  "goalie_scale_used_k": 1.1422,
+  "goalie_scale_used_status": "measured",
+  "goalie_measured_over_overhead_best": 1.0727,
   "stick_check": {
     "local_mm": {
       "E-RD": {
