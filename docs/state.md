@@ -10,7 +10,8 @@
   copies, their scripts, sheets and docs (git history up to 1a05c4d has them; the review rounds 1-13 are in that version
   of docs/players.md). Rest poses are fixed in `data/figures/rest-poses.json`. All ten traces rebuilt and passing
   `verify-trace.py`; Edwall goal 2 needed a refit (the shot clipped the new goalie by 0.45 mm). geometry_version 0.6.0.
-  Not redone: the NM26 pass analysis (reads the figures' reach) and the broadcast trackers (trained on older renders).
+  All eleven videos and the 121 move pictures re-rendered; `npm test` 179/179. Not redone: the NM26 pass analysis (reads the
+  figures' reach), the broadcast trackers (trained on older renders) and the review pages published as artifacts.
 - **POV videos (2026-10-15, PROPOSED):** steps 1-8 of the plan on one Swedish Masters game (docs/pov-videos.md;
   outputs in /mnt/project-files/pov-videos/game-0002/). The broadcast models do not transfer (step 5); a POV figure
   model trained on synthetic POV frames finds 83-99% of figures on real frames (step 6, rotation not yet scored). The
