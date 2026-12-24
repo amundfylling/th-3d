@@ -1,0 +1,621 @@
+{
+ "trace_id": "trace.pn-hjerpefinte.v1",
+ "passed": true,
+ "sampling_s": 0.00025,
+ "max_puck_step_mm": 0.174,
+ "penetration_tolerance_mm": 0.1,
+ "contact_rule": "CLAUDE.md 'Contact physics': the puck may touch figures, boards and goal but never overlap them (every 0.25 ms, whole trace, all 12 figures, boards, posts, cages; no phase exemptions)",
+ "min_clearance_by_obstacle_and_phase": [
+  {
+   "obstacle": "E-G",
+   "phase": "after_shot",
+   "min_clearance_mm": 4.667,
+   "t_at_min": 0.442
+  },
+  {
+   "obstacle": "W-C",
+   "phase": "after_shot",
+   "min_clearance_mm": 0.058,
+   "t_at_min": 0.288
+  },
+  {
+   "obstacle": "W-C",
+   "phase": "at_rest",
+   "min_clearance_mm": 0.05,
+   "t_at_min": 0.0
+  },
+  {
+   "obstacle": "W-C",
+   "phase": "shot",
+   "min_clearance_mm": 0.05,
+   "t_at_min": 0.2805
+  },
+  {
+   "obstacle": "goal_E_cage",
+   "phase": "after_shot",
+   "min_clearance_mm": 12.35,
+   "t_at_min": 0.5155
+  },
+  {
+   "obstacle": "goal_E_post_neg_y",
+   "phase": "after_shot",
+   "min_clearance_mm": 10.85,
+   "t_at_min": 0.5155
+  }
+ ],
+ "unexpected_penetrations": [],
+ "approved_exceptions": [],
+ "slide_check": {
+  "rule": "CLAUDE.md 'Slide or bounce': every contact must leave the puck flat on the ice; the net catching the puck is exempt",
+  "figure_impact_max_mm_s": 500.0,
+  "wall_impact_max_mm_s": 300.0,
+  "limits_status": "assumed (CLAUDE.md 'Slide or bounce', user rule 2026-10-06)",
+  "per_contact": [
+   {
+    "contact": "other (W-C)",
+    "figure": "W-C",
+    "t": [
+     0.002,
+     0.0895
+    ],
+    "touches": 29,
+    "peak_impact_mm_s": 0.0
+   },
+   {
+    "contact": "shot",
+    "figure": "W-C",
+    "t": [
+     0.25025,
+     0.284
+    ],
+    "touches": 39,
+    "peak_impact_mm_s": 44.3
+   }
+  ],
+  "peak_board_impact_mm_s": 0.0,
+  "peak_post_impact_mm_s": 0.0,
+  "peak_cage_impact_mm_s": 0.0,
+  "figure_violations": [],
+  "wall_violations": [],
+  "passed": true
+ },
+ "unexplained_velocity_changes": [],
+ "unexplained_count": 0,
+ "contact_sequence": [
+  "W-C:stick/blade",
+  "W-C:stick/blade",
+  "goal_net"
+ ],
+ "contact_sequence_merged": [
+  "W-C:stick/blade",
+  "goal_net"
+ ],
+ "contact_episodes": [
+  {
+   "obstacle": "W-C:stick/blade",
+   "t": [
+    0.00025,
+    0.0895
+   ]
+  },
+  {
+   "obstacle": "W-C:stick/blade",
+   "t": [
+    0.25025,
+    0.284
+   ]
+  },
+  {
+   "obstacle": "goal_net",
+   "t": [
+    0.61275,
+    0.61275
+   ]
+  }
+ ],
+ "expectations": [
+  {
+   "what": "goal",
+   "expected": "E",
+   "got": "E",
+   "passed": true
+  },
+  {
+   "what": "goal_y_mm",
+   "expected": [
+    -28.7,
+    -8.0
+   ],
+   "got": -17.63,
+   "passed": true
+  }
+ ],
+ "problems": [],
+ "impulses": [
+  {
+   "t": 0.002,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.00325,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.00425,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.005,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.0085,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.012,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.0135,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.0155,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.02175,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.02225,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.02325,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.02375,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.02875,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.03075,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.03175,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.0325,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.0385,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.03925,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.0485,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.0535,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.05425,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.05775,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.059,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.0655,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.07425,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.08175,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.0825,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.08825,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.0895,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.0,
+   "dv": 0.0
+  },
+  {
+   "t": 0.25025,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 2.3,
+   "dv": 3.5
+  },
+  {
+   "t": 0.25075,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.4,
+   "dv": 0.6
+  },
+  {
+   "t": 0.251,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.5,
+   "dv": 0.8
+  },
+  {
+   "t": 0.25125,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.5,
+   "dv": 0.7
+  },
+  {
+   "t": 0.2515,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.5,
+   "dv": 0.7
+  },
+  {
+   "t": 0.25175,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.5,
+   "dv": 0.7
+  },
+  {
+   "t": 0.252,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.5,
+   "dv": 0.7
+  },
+  {
+   "t": 0.25225,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 11.6,
+   "dv": 17.5
+  },
+  {
+   "t": 0.2545,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 19.7,
+   "dv": 29.5
+  },
+  {
+   "t": 0.25625,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 32.1,
+   "dv": 48.1
+  },
+  {
+   "t": 0.2585,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 34.8,
+   "dv": 52.2
+  },
+  {
+   "t": 0.26075,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 35.0,
+   "dv": 52.4
+  },
+  {
+   "t": 0.26225,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 40.2,
+   "dv": 60.3
+  },
+  {
+   "t": 0.2645,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 37.5,
+   "dv": 56.3
+  },
+  {
+   "t": 0.2665,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 44.3,
+   "dv": 66.4
+  },
+  {
+   "t": 0.2685,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 37.7,
+   "dv": 56.6
+  },
+  {
+   "t": 0.27075,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 37.4,
+   "dv": 56.0
+  },
+  {
+   "t": 0.27225,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 31.0,
+   "dv": 46.4
+  },
+  {
+   "t": 0.27425,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 29.8,
+   "dv": 44.7
+  },
+  {
+   "t": 0.27625,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 27.6,
+   "dv": 41.4
+  },
+  {
+   "t": 0.278,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 13.1,
+   "dv": 19.7
+  },
+  {
+   "t": 0.27825,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 3.6,
+   "dv": 5.4
+  },
+  {
+   "t": 0.2785,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.4,
+   "dv": 2.1
+  },
+  {
+   "t": 0.27875,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 2.4,
+   "dv": 3.6
+  },
+  {
+   "t": 0.279,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.8,
+   "dv": 2.7
+  },
+  {
+   "t": 0.27925,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.9,
+   "dv": 2.9
+  },
+  {
+   "t": 0.2795,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.7,
+   "dv": 2.6
+  },
+  {
+   "t": 0.27975,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.7,
+   "dv": 2.6
+  },
+  {
+   "t": 0.28,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.6,
+   "dv": 2.4
+  },
+  {
+   "t": 0.28025,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 2.6,
+   "dv": 3.9
+  },
+  {
+   "t": 0.2805,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 3.1,
+   "dv": 4.6
+  },
+  {
+   "t": 0.28075,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 2.7,
+   "dv": 4.1
+  },
+  {
+   "t": 0.281,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 2.8,
+   "dv": 4.2
+  },
+  {
+   "t": 0.28125,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 2.6,
+   "dv": 4.0
+  },
+  {
+   "t": 0.2815,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 2.6,
+   "dv": 3.9
+  },
+  {
+   "t": 0.28175,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 2.5,
+   "dv": 3.7
+  },
+  {
+   "t": 0.282,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 2.4,
+   "dv": 3.6
+  },
+  {
+   "t": 0.28325,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 8.3,
+   "dv": 12.4
+  },
+  {
+   "t": 0.284,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 4.3,
+   "dv": 6.4
+  }
+ ],
+ "walls": [],
+ "goal_line": {
+  "goal": "E",
+  "crossing_y_mm": -17.63,
+  "inside_mouth_window_y_mm": [
+   -28.7,
+   29.8
+  ]
+ }
+}

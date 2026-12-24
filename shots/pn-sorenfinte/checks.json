@@ -1,0 +1,330 @@
+{
+ "trace_id": "trace.pn-sorenfinte.v1",
+ "passed": true,
+ "sampling_s": 0.00025,
+ "max_puck_step_mm": 0.281,
+ "penetration_tolerance_mm": 0.1,
+ "contact_rule": "CLAUDE.md 'Contact physics': the puck may touch figures, boards and goal but never overlap them (every 0.25 ms, whole trace, all 12 figures, boards, posts, cages; no phase exemptions)",
+ "min_clearance_by_obstacle_and_phase": [
+  {
+   "obstacle": "E-G",
+   "phase": "after_shot",
+   "min_clearance_mm": 14.736,
+   "t_at_min": 0.452
+  },
+  {
+   "obstacle": "W-C",
+   "phase": "after_shot",
+   "min_clearance_mm": 0.136,
+   "t_at_min": 0.3745
+  },
+  {
+   "obstacle": "W-C",
+   "phase": "at_rest",
+   "min_clearance_mm": 0.102,
+   "t_at_min": 0.34425
+  },
+  {
+   "obstacle": "W-C",
+   "phase": "shot",
+   "min_clearance_mm": 0.05,
+   "t_at_min": 0.3685
+  },
+  {
+   "obstacle": "goal_E_cage",
+   "phase": "after_shot",
+   "min_clearance_mm": 9.916,
+   "t_at_min": 0.486
+  },
+  {
+   "obstacle": "goal_E_post_pos_y",
+   "phase": "after_shot",
+   "min_clearance_mm": 8.416,
+   "t_at_min": 0.486
+  }
+ ],
+ "unexpected_penetrations": [],
+ "approved_exceptions": [],
+ "slide_check": {
+  "rule": "CLAUDE.md 'Slide or bounce': every contact must leave the puck flat on the ice; the net catching the puck is exempt",
+  "figure_impact_max_mm_s": 500.0,
+  "wall_impact_max_mm_s": 300.0,
+  "limits_status": "assumed (CLAUDE.md 'Slide or bounce', user rule 2026-10-06)",
+  "per_contact": [
+   {
+    "contact": "shot",
+    "figure": "W-C",
+    "t": [
+     0.3445,
+     0.37
+    ],
+    "touches": 29,
+    "peak_impact_mm_s": 208.7
+   }
+  ],
+  "peak_board_impact_mm_s": 0.0,
+  "peak_post_impact_mm_s": 0.0,
+  "peak_cage_impact_mm_s": 0.0,
+  "figure_violations": [],
+  "wall_violations": [],
+  "passed": true
+ },
+ "unexplained_velocity_changes": [],
+ "unexplained_count": 0,
+ "contact_sequence": [
+  "W-C:stick/blade",
+  "goal_net"
+ ],
+ "contact_sequence_merged": [
+  "W-C:stick/blade",
+  "goal_net"
+ ],
+ "contact_episodes": [
+  {
+   "obstacle": "W-C:stick/blade",
+   "t": [
+    0.3445,
+    0.37
+   ]
+  },
+  {
+   "obstacle": "goal_net",
+   "t": [
+    0.52525,
+    0.52525
+   ]
+  }
+ ],
+ "expectations": [
+  {
+   "what": "goal",
+   "expected": "E",
+   "got": "E",
+   "passed": true
+  },
+  {
+   "what": "goal_y_mm",
+   "expected": [
+    17.4,
+    25.4
+   ],
+   "got": 21.38,
+   "passed": true
+  }
+ ],
+ "problems": [],
+ "impulses": [
+  {
+   "t": 0.3445,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 208.7,
+   "dv": 313.0
+  },
+  {
+   "t": 0.3505,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 162.2,
+   "dv": 243.3
+  },
+  {
+   "t": 0.35525,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 117.0,
+   "dv": 175.5
+  },
+  {
+   "t": 0.35825,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 45.4,
+   "dv": 68.1
+  },
+  {
+   "t": 0.3585,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 21.2,
+   "dv": 31.8
+  },
+  {
+   "t": 0.35875,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 7.0,
+   "dv": 10.5
+  },
+  {
+   "t": 0.35925,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 7.1,
+   "dv": 10.6
+  },
+  {
+   "t": 0.35975,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 6.7,
+   "dv": 10.1
+  },
+  {
+   "t": 0.36025,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 6.6,
+   "dv": 9.9
+  },
+  {
+   "t": 0.3605,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 24.6,
+   "dv": 36.9
+  },
+  {
+   "t": 0.36075,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 5.7,
+   "dv": 8.5
+  },
+  {
+   "t": 0.36125,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 7.1,
+   "dv": 10.6
+  },
+  {
+   "t": 0.36175,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 6.1,
+   "dv": 9.2
+  },
+  {
+   "t": 0.36225,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 6.6,
+   "dv": 9.9
+  },
+  {
+   "t": 0.3625,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 12.8,
+   "dv": 19.2
+  },
+  {
+   "t": 0.36275,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 9.2,
+   "dv": 13.8
+  },
+  {
+   "t": 0.36325,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 8.5,
+   "dv": 12.8
+  },
+  {
+   "t": 0.36375,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 8.6,
+   "dv": 13.0
+  },
+  {
+   "t": 0.36425,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 8.4,
+   "dv": 12.5
+  },
+  {
+   "t": 0.3645,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 6.3,
+   "dv": 9.5
+  },
+  {
+   "t": 0.36475,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 10.6,
+   "dv": 16.0
+  },
+  {
+   "t": 0.36525,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 7.1,
+   "dv": 10.7
+  },
+  {
+   "t": 0.36575,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 8.7,
+   "dv": 13.0
+  },
+  {
+   "t": 0.36625,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 7.7,
+   "dv": 11.5
+  },
+  {
+   "t": 0.3675,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 14.4,
+   "dv": 21.5
+  },
+  {
+   "t": 0.368,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 7.4,
+   "dv": 11.1
+  },
+  {
+   "t": 0.36825,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 3.5,
+   "dv": 5.3
+  },
+  {
+   "t": 0.3685,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 3.8,
+   "dv": 5.7
+  },
+  {
+   "t": 0.37,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 20.5,
+   "dv": 30.8
+  }
+ ],
+ "walls": [],
+ "goal_line": {
+  "goal": "E",
+  "crossing_y_mm": 21.38,
+  "inside_mouth_window_y_mm": [
+   -28.7,
+   29.8
+  ]
+ }
+}

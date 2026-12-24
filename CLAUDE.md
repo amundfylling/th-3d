@@ -33,6 +33,8 @@ All analysis videos share remotion/AnalysisVideo.tsx.
 Move pictures (still pictures of the NTHF moves, docs/move-pictures.md, PROPOSED): the 51 puck.no pictures are redrawn on our rink
 with every figure placed and turned as puck.no draws it (user rule 2026-11-10: the puck.no pictures are correct), read off the
 pictures by `scripts/move-pictures/detect.py`; 70 more moves are drawn from the NTHF text. `npm run pictures:moves`.
+Move previews (docs/move-previews.md, PROPOSED): low-resolution clips of the pictured puck.no moves for the user's feedback, ten so
+far (`moves/pn-*/`, `npm run previews:moves`); they start as the pictures draw them, and timing and goalie are assumed.
 There are exactly two figures, and everything uses them (user, 2026-12-23: "Use the latest players and the resculpted goalie.
 Delete the old players"): the skater from a Thingiverse STL (thing:6898521 by MAVRIS, CC BY-SA, keep the attribution; 56.85 mm
 tall, user decision 2026-10-12; docs/skater-stl.md) and the user's resculpted goalie (assets/figures/goalie_resculpt/*.stl,

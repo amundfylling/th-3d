@@ -1,0 +1,196 @@
+{
+ "schema": "move-spec/1",
+ "id": "pn-agdur",
+ "name": "Agdur (puck.no picture, preview)",
+ "nthf": {
+  "name": "Agdur",
+  "player": "Centre",
+  "level": 6
+ },
+ "trace_id": "trace.pn-agdur.v1",
+ "status": "proposed",
+ "kind": "designed",
+ "source_text": "Pass from center to left wing, back to the center and into the right corner",
+ "references": ["references/combinations/puck-no-pictures/trick-agdur-d68ac5fd.png", "data/move-pictures/agdur.json", "data/combinations/nthf-catalogue.json"],
+ "approved_reading": null,
+ "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24). Every figure starts as the picture draws it; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path.",
+ "window_s": [0.0, 1.9],
+ "puck": {
+  "start": {
+   "against": "W-C",
+   "local_mm": [-20.0, -0.75],
+   "why": "heel groove: behind the figure, between the skate and the heel of the rear foot (user rule 2026-11-27)"
+  },
+  "start_phase": "at_rest"
+ },
+ "figures": {
+  "W-C": {
+   "status": "moving (designed)",
+   "arc": {
+    "keys": [
+     [0, 206.4, "waits in the start position of the picture"],
+     [0.2499, 206.4, "waits in the start position of the picture"]
+    ],
+    "moves": [
+     [0.25, 0.54238, 206.4, 0, 207.59449, 0, "small slide along the slot with the pass"],
+     [0.67858, 1.16193, 207.59449, 0, 201.86765, 0, "moves up the slot to meet the return pass"],
+     [1.27735, 1.3964, 201.86765, 0, 246.95759, 0, "steps forward into the shot"]
+    ]
+   },
+   "theta": {
+    "start": 190.0,
+    "turns": [
+     [0.25, 0.29869, 190.0, 340.29389, "counter-clockwise turn: the back of the blade pushes the puck across to the left wing"],
+     [0.67858, 0.48335, 340.29389, 204.99877, "turns back while the puck is with the wing"],
+     [1.32499, 0.19896, 204.99877, 239.57906, "turns with the arriving puck and pushes it into the right corner"]
+    ]
+   }
+  },
+  "E-RD": {
+   "static": {
+    "arc_mm": 148.0,
+    "theta_deg": -92.5,
+    "why": "32 mm nearer its own goal than in the picture: where the picture draws it, its stick lies across the passing lane"
+   },
+   "status": "static (designed)"
+  },
+  "W-LW": {
+   "status": "moving (designed)",
+   "arc": {
+    "keys": [
+     [0, 87.9, "waits in the start position of the picture"],
+     [0.2999, 87.9, "waits in the start position of the picture"]
+    ],
+    "moves": [
+     [0.3, 0.55, 87.9, 0, 98.02609, 0, "moves a few mm to meet the pass"],
+     [0.77872, 0.90939, 98.02609, 0, 70.55081, 0, "moves back along the slot with the pass"]
+    ]
+   },
+   "theta": {
+    "start": 82.0,
+    "turns": [
+     [0.63496, 0.09794, 82.0, 81.74639, "small turn as the puck arrives"],
+     [0.78425, 0.23191, 81.74639, 175.77594, "counter-clockwise turn: the back of the blade pushes the puck back to the centre"]
+    ]
+   }
+  },
+  "E-G": {
+   "status": "moving: goalie (designed)",
+   "arc": {
+    "keys": [
+     [0.0, 26.0, "stands as in the puck.no picture"],
+     [0.4499, 26.0, "holds"]
+    ],
+    "moves": [
+     [0.45, 0.75, 26.0, 0.0, 10.0, 0.0, "follows the puck to the attackers' left, which opens the right corner"]
+    ]
+   },
+   "theta": {
+    "start": 0.0
+   }
+  },
+  "W-RW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 273.4,
+    "theta_deg": 17.0,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-LD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 180.1,
+    "theta_deg": -60.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-C": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 249.8,
+    "theta_deg": -116.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-RW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 433.1,
+    "theta_deg": -92.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-LW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 445.6,
+    "theta_deg": -79.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-LD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 216.7,
+    "theta_deg": 178.0,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-RD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 135.5,
+    "theta_deg": -63.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-G": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 66.6,
+    "theta_deg": 15.8,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  }
+ },
+ "contacts": [
+  {
+   "id": "pass",
+   "figure": "W-C",
+   "group": -2,
+   "part": "blade, back side",
+   "phase": "pass",
+   "after": "after_pass"
+  },
+  {
+   "id": "catch",
+   "figure": "W-LW",
+   "group": 0,
+   "part": "blade, back side",
+   "phase": "catch",
+   "after": "after_catch"
+  },
+  {
+   "id": "return",
+   "figure": "W-LW",
+   "group": 1,
+   "part": "blade, back side",
+   "phase": "return",
+   "after": "after_return"
+  },
+  {
+   "id": "shot",
+   "figure": "W-C",
+   "group": -1,
+   "part": "blade, back side",
+   "phase": "shot",
+   "after": "after_shot"
+  }
+ ],
+ "expect": {
+  "goal": "E",
+  "goal_y_mm": [-28.7, -14.0]
+ },
+ "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie's movement is ASSUMED; puck.no draws it standing still in the middle.", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace.", "The opponent's right defender stands 32 mm nearer its goal than in the picture, or its stick would stop both passes."]
+}

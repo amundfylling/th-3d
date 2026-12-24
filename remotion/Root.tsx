@@ -7,6 +7,8 @@ import { analysisMetadata } from "./AnalysisVideo.tsx";
 import { ANALYSIS_VIDEOS } from "./analysis-videos.ts";
 import { GlProbe, SceneProbe, sceneProbeMetadata } from "./SceneProbe.tsx";
 import { ANGLE_FPS, ANGLE_FRAMES, AngleStudy } from "./AngleStudy.tsx";
+import { EMPTY_PREVIEW, MovePreview, PREVIEW_HEIGHT, PREVIEW_WIDTH, previewMetadata } from "./MovePreview.tsx";
+import { PREVIEW_FPS } from "./move-preview-timeline.ts";
 
 // Iteration 25: final export settings (presentation choice, not geometry precision): 1920 x 1080 at 60 fps.
 export const FINAL_FPS = 60;
@@ -52,6 +54,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="gl-probe" component={GlProbe} durationInFrames={1} fps={30} width={64} height={64} />
     {/* Camera-angle study for the move pictures (docs/move-pictures.md): Näcka from one of four cameras. */}
     <Composition id="angle-study" component={AngleStudy} durationInFrames={ANGLE_FRAMES} fps={ANGLE_FPS} width={1280} height={720} defaultProps={{ angle: "overhead" as const }} />
+    {/* Low-resolution preview clips for feedback on many moves (docs/move-previews.md, scripts/move-previews/render.ts). */}
+    <Composition id="move-preview" component={MovePreview} durationInFrames={1} fps={PREVIEW_FPS} width={PREVIEW_WIDTH} height={PREVIEW_HEIGHT} defaultProps={EMPTY_PREVIEW} calculateMetadata={previewMetadata} />
     <Composition id="pose-preview" component={PosePreview} durationInFrames={1} fps={30} width={1600} height={1300} defaultProps={{ poses: {}, puckMm: [0, 0] as [number, number], camera: { cx: 150, cy: 0, widthMm: 640 } }} calculateMetadata={({ props }) => ({ width: (props as { widthPx?: number }).widthPx ?? 1600, height: (props as { heightPx?: number }).heightPx ?? 1300 })} />
     <Composition id="static-checks" component={StaticInspection} durationInFrames={30} fps={30} width={1920} height={1080} defaultProps={{ camera: "oblique", showChecks: true }} />
   </>

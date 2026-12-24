@@ -1,0 +1,168 @@
+{
+ "schema": "move-spec/1",
+ "id": "pn-spjass",
+ "name": "Spjass (puck.no picture, preview)",
+ "nthf": {
+  "name": "Spjass",
+  "player": "Centre",
+  "level": 5
+ },
+ "trace_id": "trace.pn-spjass.v1",
+ "status": "proposed",
+ "kind": "designed",
+ "source_text": "Center starts with the puck in the heel groove, passes with the blade a few centimeters out to the left, spins all the way around and shoots with the blade into the left corner",
+ "references": ["references/combinations/puck-no-pictures/trick-spjass-6dadefbc.png", "data/move-pictures/spjass.json", "data/combinations/nthf-catalogue.json"],
+ "approved_reading": null,
+ "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24). Every figure starts as the picture draws it; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path.",
+ "window_s": [0.0, 1.2],
+ "puck": {
+  "start": {
+   "against": "W-C",
+   "local_mm": [-20.0, -0.75],
+   "why": "heel groove: behind the figure, between the skate and the heel of the rear foot (user rule 2026-11-27)"
+  },
+  "start_phase": "at_rest"
+ },
+ "figures": {
+  "W-C": {
+   "status": "moving (designed)",
+   "arc": {
+    "keys": [
+     [0, 206.4, "waits in the start position of the picture"],
+     [0.2499, 206.4, "waits in the start position of the picture"]
+    ],
+    "moves": [
+     [0.25, 0.42795, 206.4, 0, 201.67784, 0, "slides back so the blade can meet the puck"],
+     [0.42995, 0.68069, 201.67784, 0, 211.79614, 0, "moves up behind the puck again"],
+     [0.68477, 0.83598, 211.79614, 0, 249.75088, 0, "steps forward into the shot"]
+    ]
+   },
+   "theta": {
+    "start": 190.5,
+    "turns": [
+     [0.25, 0.15075, 190.5, 262.5435, "counter-clockwise turn: the back of the blade taps the puck out to the left"],
+     [0.4136, 0.26708, 262.5435, -2.37992, "spins all the way around clockwise, the blade comes in behind the puck"],
+     [0.70226, 0.06634, -2.37992, -18.22032, "the turn goes on through the shot into the left corner"]
+    ]
+   }
+  },
+  "E-G": {
+   "status": "moving: goalie (designed)",
+   "arc": {
+    "keys": [
+     [0.0, 26.0, "stands as in the puck.no picture"],
+     [0.2499, 26.0, "holds"]
+    ],
+    "moves": [
+     [0.25, 0.41, 26.0, 0.0, 38.0, 0.0, "guesses the Näcka (same start) and slides to the attackers' right, which opens the left corner"]
+    ]
+   },
+   "theta": {
+    "start": 0.0
+   }
+  },
+  "W-RW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 273.4,
+    "theta_deg": 17.0,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-LW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 87.9,
+    "theta_deg": 82.0,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-RD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 116.2,
+    "theta_deg": -92.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-LD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 180.1,
+    "theta_deg": -60.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-C": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 249.8,
+    "theta_deg": -116.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-RW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 433.1,
+    "theta_deg": -92.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-LW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 445.6,
+    "theta_deg": -79.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-LD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 216.7,
+    "theta_deg": 178.0,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-RD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 135.5,
+    "theta_deg": -63.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-G": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 66.6,
+    "theta_deg": 15.8,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  }
+ },
+ "contacts": [
+  {
+   "id": "pass",
+   "figure": "W-C",
+   "group": -2,
+   "part": "blade, back side",
+   "phase": "pass",
+   "after": "after_pass"
+  },
+  {
+   "id": "shot",
+   "figure": "W-C",
+   "group": -1,
+   "part": "blade, front side",
+   "phase": "shot",
+   "after": "after_shot"
+  }
+ ],
+ "expect": {
+  "goal": "E",
+  "goal_y_mm": [20.6, 28.6]
+ },
+ "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie's movement is ASSUMED; puck.no draws it standing still in the middle.", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace."]
+}

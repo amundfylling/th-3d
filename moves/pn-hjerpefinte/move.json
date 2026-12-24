@@ -1,0 +1,156 @@
+{
+ "schema": "move-spec/1",
+ "id": "pn-hjerpefinte",
+ "name": "Hjerpefinte (puck.no picture, preview)",
+ "nthf": {
+  "name": "Hjerpefinte",
+  "player": "Centre",
+  "level": 2
+ },
+ "trace_id": "trace.pn-hjerpefinte.v1",
+ "status": "proposed",
+ "kind": "designed",
+ "source_text": "Center starts with the puck out on the blade to the right of the slot, and shoots directly into the right corner. Only works against a goalie expecting a Hjerpe",
+ "references": ["references/combinations/puck-no-pictures/trick-hjerpefinte-f9523f5c.png", "data/move-pictures/hjerpefinte.json", "data/combinations/nthf-catalogue.json"],
+ "approved_reading": null,
+ "reading": "The motion of trace.hjerpefinte.v2 (moves/hjerpefinte, reading approved by the user on 2026-10-10 and revised on 2026-10-12) with every other figure placed as in the puck.no picture. The centre starts further back than in the picture (the user's revision).",
+ "window_s": [0.0, 0.85],
+ "puck": {
+  "start": {
+   "against": "W-C",
+   "local_mm": [-10.0, 26.8],
+   "why": "point 1 of the puck.no picture"
+  },
+  "start_phase": "at_rest"
+ },
+ "figures": {
+  "W-C": {
+   "status": "moving (designed)",
+   "arc": {
+    "keys": [
+     [0.0, 184.0, "waits in the start position of the picture"],
+     [0.25, 184.0, "waits in the start position of the picture"]
+    ],
+    "moves": [
+     [0.25, 0.35, 184.0, 0.0, 204.0, 0.0, "steps forward into the shot"]
+    ]
+   },
+   "theta": {
+    "start": 181.0,
+    "turns": [
+     [0.25, 0.06, 181.0, 205.0, "counter-clockwise turn: the blade pushes the puck straight into the right corner"]
+    ]
+   }
+  },
+  "E-G": {
+   "status": "moving: goalie reading the Hjerpe (designed)",
+   "arc": {
+    "keys": [
+     [0.0, 45.0, "covers the right side (y = -12 mm): the straight shot is closed"],
+     [0.22, 45.0, "holds"]
+    ],
+    "moves": [
+     [0.22, 0.34, 45.0, 0.0, 5.0, 0.0, "bites on the Hjerpe threat: slides to the left post (y = +28 mm) as the centre shoots, opening the right corner"]
+    ]
+   },
+   "theta": {
+    "start": 0.0
+   }
+  },
+  "W-RW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 273.4,
+    "theta_deg": 17.0,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-LW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 87.9,
+    "theta_deg": 81.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-RD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 116.2,
+    "theta_deg": -92.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-LD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 180.1,
+    "theta_deg": -60.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-C": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 249.8,
+    "theta_deg": -116.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-RW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 433.1,
+    "theta_deg": -92.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-LW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 445.6,
+    "theta_deg": -79.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-LD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 216.7,
+    "theta_deg": 178.0,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-RD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 135.5,
+    "theta_deg": -63.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-G": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 66.6,
+    "theta_deg": 15.8,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  }
+ },
+ "contacts": [
+  {
+   "id": "shot",
+   "figure": "W-C",
+   "group": -1,
+   "part": "blade, back side",
+   "phase": "shot",
+   "after": "after_shot"
+  }
+ ],
+ "expect": {
+  "goal": "E",
+  "goal_y_mm": [-28.7, -8.0]
+ },
+ "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie's movement is ASSUMED; puck.no draws it standing still in the middle.", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace."]
+}
