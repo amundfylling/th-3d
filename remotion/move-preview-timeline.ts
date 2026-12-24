@@ -13,6 +13,8 @@ export interface PreviewTiming {
   /** slow motion factor: 7 = one seventh of real speed */
   slow: number;
   replayView: string;
+  /** view of the real-speed pass; the picture's own half-rink view when left out */
+  realView?: string;
 }
 export const HOLD = { start: 0.7, realEnd: 0.6, slowStart: 0.5, contact: 0.9, slowEnd: 1.4 } as const;
 
@@ -23,7 +25,7 @@ export function previewTimeline(p: PreviewTiming): PreviewTimeline {
   const add = (f: PreviewFrame, seconds: number): void => { frames.push(f); repeats.push(Math.max(1, Math.round(seconds * PREVIEW_FPS))); };
   // real speed, in the picture's view
   const n = Math.max(1, Math.round((p.end - p.start) * PREVIEW_FPS));
-  for (let k = 0; k <= n; k++) add({ t: Math.min(p.end, p.start + k / PREVIEW_FPS), view: "picture", mode: "Real speed", step: null }, k === 0 ? HOLD.start : k === n ? HOLD.realEnd : 0);
+  for (let k = 0; k <= n; k++) add({ t: Math.min(p.end, p.start + k / PREVIEW_FPS), view: p.realView ?? "picture", mode: "Real speed", step: null }, k === 0 ? HOLD.start : k === n ? HOLD.realEnd : 0);
   // slow motion from nearer, pausing exactly at every contact
   const mode = `Slow motion 1/${p.slow}`, dt = 1 / (PREVIEW_FPS * p.slow);
   let from = p.start, step: number | null = null;

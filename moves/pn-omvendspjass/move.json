@@ -7,14 +7,14 @@
   "player": "Centre",
   "level": 5
  },
- "trace_id": "trace.pn-omvendspjass.v2",
+ "trace_id": "trace.pn-omvendspjass.v3",
  "status": "proposed",
  "kind": "designed",
  "source_text": "Center starts with the puck in the toe groove, passes with the blade a few centimeters out to the right, spins all the way around and shoots with the blade into the right corner",
  "references": ["references/combinations/puck-no-pictures/trick-omvendspjass-e0edae5c.png", "data/move-pictures/omvendspjass.json", "data/combinations/nthf-catalogue.json"],
  "approved_reading": null,
- "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24), changed the same day after the user's comment on the first clip: \"The player should not go back before performing the shot. It is possible from the starting position.\" Every figure starts as the picture draws it unless its entry says otherwise; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path.",
- "window_s": [0.0, 1.43],
+ "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24), changed the same day after the user's comment on the first clip: \"The player should not go back before performing the shot. It is possible from the starting position.\" The second clip was changed again after: \"The puck should not move so much forward. It should move to the right and slightly forward, but nowhere near this much.\" Every figure starts as the picture draws it unless its entry says otherwise; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path.",
+ "window_s": [0.0, 1.67],
  "puck": {
   "start": {
    "against": "W-C",
@@ -28,21 +28,17 @@
    "status": "moving (designed)",
    "arc": {
     "keys": [
-     [0, 213.9, "waits in the start position of the picture"],
-     [0.72361, 213.9, "waits in the start position of the picture"]
+     [0, 213.9, "stands in the start position of the picture and only turns"]
     ],
-    "moves": [
-     [0.72371, 0.90538, 213.9, 0, 246.50492, 0, "follows the puck forward while it spins"],
-     [0.90638, 1.00302, 246.50492, 0, 249.37547, 0, "small step into the shot"]
-    ]
+    "moves": []
    },
    "theta": {
     "start": 79.5,
     "turns": [
-     [0.25, 0.15457, 79.5, -53.99534, "clockwise turn on the spot: the front of the blade taps the puck out to the right"],
-     [0.40457, 0.31461, -53.99534, -98.7114, "the turn goes on, the puck glides off the blade"],
-     [0.72371, 0.18167, -98.7114, 175.07785, "spins all the way around counter-clockwise, the blade comes in behind the puck"],
-     [0.9135, 0.19752, 175.07785, 245.95184, "the spin goes on through the shot into the right corner"]
+     [0.25, 0.13375, 79.5, -47.62781, "clockwise turn on the spot: the blade comes round to the puck"],
+     [0.38375, 0.51747, -47.62781, -105.07957, "the turn goes on, slower: the front of the blade pushes the puck out to the right"],
+     [0.90362, 0.17906, -105.07957, 206.24602, "spins all the way around counter-clockwise on the spot, the blade comes in behind the puck"],
+     [1.13062, 0.22868, 206.24602, 312.59592, "the spin goes on: only the rotation sends the puck into the right corner"]
     ]
    }
   },
@@ -155,7 +151,7 @@
  ],
  "expect": {
   "goal": "E",
-  "goal_y_mm": [-27.5, -19.5]
+  "goal_y_mm": [-28.7, -21.9]
  },
  "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie stands still, 10 mm nearer the attackers' left than in the picture, so the puck passes its stick (ASSUMED).", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace."]
 }

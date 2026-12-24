@@ -2,7 +2,8 @@
 
 Status: PROPOSED (2026-12-24). User: "I want you to make 3d animations of every move on puck.no that has picture currently.
 I want to use this to provide feedback on what works and not, so make them low resolution so it goes fast. You can start
-with 10 moves." 51 moves have a picture; these are the first 10.
+with 10 moves." 51 moves have a picture; 20 are made: the first 10, corrected after the user's feedback, and a second 10 made
+with the same rules (not reviewed yet).
 
 A preview is a quick clip to judge a motion by. It is not an encyclopedia video: no story, no robustness run, no occlusion
 report. A move that works gets a proper move file and video later (docs/shot-encyclopedia.md).
@@ -33,7 +34,7 @@ Seven clips were made again (traces `.v2`). Read this before making more moves; 
 | Move | The user | Now |
 |---|---|---|
 | Spjass | "It should just flick the puck with the stick standing still. It is only the rotation that makes the power." | the centre stays on the spot (arc 206.4 mm) and only turns |
-| Omvendspjass | "the player should not go back before performing the shot" | passes from the start position; follows the puck 35 mm forward while it spins, because the toe-groove pass goes forward and to the right |
+| Omvendspjass | "the player should not go back before performing the shot"; then, on the second clip: "the puck should not move so much forward. It should move to the right and slightly forward, but nowhere near this much" | only turns, on the spot (slot position constant), pass and shot; the blade pushes the puck softly 24 mm forward and 30 mm to the right before it stops (55 mm forward in the second clip; the picture has about 20 and 41). Turning slowly while the blade is on the puck is what keeps it from running forward |
 | Sørenfinte | "the centre should be forward facing from the beginning. The goalie must cover the shot until it makes the move." | starts facing forward; the goalie covers the left corner and leaves it 0.1 s after the fake begins |
 | Lillstøvelfinte | "the goalie should face backwards, It looks weird that it rotates like now" | the goalie faces its own goal (theta 180) throughout and slides without turning |
 | Lillstøvel, Näcka | "the goalie can stand in the middle" | the goalie stands still |
@@ -45,10 +46,31 @@ Working rule from this (Claude's, not the user's words): the goalie stands still
 feint it covers the shot first and only then reacts. "The middle" is the middle of the goal within a few mm of the picture's
 place (arc 26 mm), moved where the puck would otherwise touch its stick; each move file says how much.
 
+## The second 10 (2026-12-24, not reviewed)
+
+`pn-nackafinte`, `pn-spjassfinte`, `pn-omvendspjassfinte`, `pn-soren`, `pn-hjerpe`, `pn-halv-agdur`, `pn-fakie-halv-agdur`,
+`pn-fakie-senterkniv`, `pn-senter-rokkade`, `pn-fakie-senter-rokkade`. Again no bounce off a sidewall. What was carried over
+from the feedback:
+
+- The three feints reuse the trick they fake, turn further, and the goalie bites without turning. In the Spjassfinte it faces
+  backwards, because a goalie facing forward cannot open the right corner for a shot from the left. The Omvendspjassfinte has the
+  soft first pass of the corrected Omvendspjass (trace `.v2`).
+- Søren starts facing forward; in Søren and Hjerpe the goalie covers the direct shot and is late to the other side.
+- Halv-Agdur has the left wing and the opponent's right defender as in the Agdur.
+
+What to doubt first: the full spin before the shot in Søren and Hjerpe (puck.no says only that the centre carries the puck over
+and shoots), and that those two start 36 and 51 mm further back than drawn (as the user's own Hjerpefinte does). In
+Senter-Rokkade the opponent's centre stands 5 cm further from its goal than drawn, where it would block the long shot;
+Senterkniv has the same problem and is not made yet.
+
+Lessons for the search: the ice slows the puck by 926 mm/s2, so a shot from the defensemen needs about 1 m/s off the blade, which
+only a push over several centimetres gives (slide back with the puck, then forward). `build-move.py` does not stop a slot
+position beyond the end of the slot (W-RD's is 237 mm long); the renderer does.
+
 ## The clip
 
 `npm run previews:moves [-- <move> ...]` draws `out/move-previews/<move>.mp4` (720 x 560, 30 fps, about 0.1-0.3 MB) from the
-saved trace: real speed in the view of the move pictures, then slow motion from nearer with a pause at every named contact,
+saved trace: real speed in the view of the move pictures (or the whole rink), then slow motion from nearer with a pause at every named contact,
 the puck's path in green and a number at each contact. `-- --stills` draws only the pauses (all ten clips in under a minute),
 which is enough to check a view or a caption.
 

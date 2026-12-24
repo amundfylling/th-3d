@@ -1,0 +1,162 @@
+{
+ "schema": "move-spec/1",
+ "id": "pn-hjerpe",
+ "name": "Hjerpe (puck.no picture, preview)",
+ "nthf": {
+  "name": "Hjerpe",
+  "player": "Centre",
+  "level": 6
+ },
+ "trace_id": "trace.pn-hjerpe.v1",
+ "status": "proposed",
+ "kind": "designed",
+ "source_text": "Center starts with the puck out on the blade to the right of the slot, carries the puck over to the left side of the slot, and shoots into the left corner",
+ "references": ["references/combinations/puck-no-pictures/trick-hjerpe-c68b7726.png", "data/move-pictures/hjerpe.json", "data/combinations/nthf-catalogue.json"],
+ "approved_reading": null,
+ "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24), following what the user said about the first ten clips (docs/move-previews.md). Every figure starts as the picture draws it unless its entry says otherwise; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path.",
+ "window_s": [0.0, 1.35],
+ "puck": {
+  "start": {
+   "against": "W-C",
+   "local_mm": [-10.0, 26.8],
+   "why": "out on the blade: behind the back of the blade, touching it (as in moves/hjerpefinte)"
+  },
+  "start_phase": "at_rest"
+ },
+ "figures": {
+  "W-C": {
+   "status": "moving (designed)",
+   "arc": {
+    "keys": [
+     [0, 167.55375, "waits in the start position of the picture"],
+     [0.2499, 167.55375, "waits in the start position of the picture"]
+    ],
+    "moves": [
+     [0.25, 0.80642, 167.55375, 0, 161.41067, 0, "stays almost still while it carries the puck"],
+     [0.80692, 0.92678, 161.41067, 0, 224.29327, 0, "follows the puck up the slot while it spins"],
+     [0.99817, 1.15674, 224.29327, 0, 248.57554, 0, "small step into the shot"]
+    ]
+   },
+   "theta": {
+    "start": 181.0,
+    "turns": [
+     [0.25, 0.3458, 181.0, 220.31674, "turns counter-clockwise: the back of the blade carries the puck in towards the slot"],
+     [0.5958, 0.21063, 220.31674, 283.05383, "the turn goes on: the blade sends the puck across to the left side"],
+     [0.80676, 0.12002, 283.05383, -19.75616, "spins around clockwise, the blade comes in behind the puck"],
+     [0.9926, 0.13665, -19.75616, -33.64087, "the spin goes on through the shot into the left corner"]
+    ]
+   }
+  },
+  "E-G": {
+   "status": "static (designed)",
+   "static": {
+    "arc_mm": 42.0,
+    "theta_deg": 0.0,
+    "why": "covers the direct shot into the right corner and stays there"
+   }
+  },
+  "W-RW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 273.4,
+    "theta_deg": 17.0,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-LW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 87.9,
+    "theta_deg": 81.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-RD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 116.2,
+    "theta_deg": -92.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-LD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 180.1,
+    "theta_deg": -60.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-C": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 249.8,
+    "theta_deg": -116.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-RW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 433.1,
+    "theta_deg": -92.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-LW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 445.6,
+    "theta_deg": -79.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-LD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 216.7,
+    "theta_deg": 178.0,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-RD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 135.5,
+    "theta_deg": -63.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-G": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 66.6,
+    "theta_deg": 15.8,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  }
+ },
+ "contacts": [
+  {
+   "id": "carry",
+   "figure": "W-C",
+   "group": -3,
+   "part": "blade, back side",
+   "phase": "carry",
+   "after": "after_carry"
+  },
+  {
+   "id": "shot",
+   "figure": "W-C",
+   "group": -1,
+   "part": "blade, front side",
+   "phase": "shot",
+   "after": "after_shot"
+  }
+ ],
+ "expect": {
+  "goal": "E",
+  "goal_y_mm": [25.2, 29.8]
+ },
+ "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie covers the right corner the whole time (ASSUMED): it is late to the other side.", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace.", "The puck starts about 51 mm further back than in the picture, or the puck would be too near the goal once it has crossed the slot.", "How the centre carries the puck across, and the spin before the shot, are ASSUMED: puck.no only says that it carries the puck over and shoots."]
+}

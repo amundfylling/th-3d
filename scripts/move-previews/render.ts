@@ -16,7 +16,7 @@ import type { MovePreviewProps, PreviewView } from "../../remotion/MovePreview.t
 import { eventTime, motionStart, PREVIEW_FPS, previewTimeline } from "../../remotion/move-preview-timeline.ts";
 import { llvmpipeSetup, resolveRenderEnv } from "../video/render-env.ts";
 
-interface Clip { move: string; replay: string; slow: number; steps: { event: string; label: string }[] }
+interface Clip { move: string; real?: string; replay: string; slow: number; steps: { event: string; label: string }[] }
 const SPEC = JSON.parse(readFileSync("data/move-previews/previews.json", "utf8")) as { views: Record<string, PreviewView>; clips: Clip[] };
 const args = process.argv.slice(2);
 const flag = (name: string): string | null => { const i = args.indexOf(name); return i < 0 ? null : args.splice(i, 2)[1] ?? null; };
@@ -40,7 +40,7 @@ function plan(c: Clip) {
   const steps = c.steps.map((s) => ({ t: eventTime(trace, s.event), label: s.label }));
   const net = eventTime(trace, "goal_net");
   const start = Math.max(trace.time_base.window_s[0], motionStart(trace) - 0.03), end = Math.min(trace.time_base.window_s[1], net + 0.05);
-  const line = previewTimeline({ start, end, steps: steps.map((s) => s.t), slow: c.slow, replayView: c.replay });
+  const line = previewTimeline({ start, end, steps: steps.map((s) => s.t), slow: c.slow, replayView: c.replay, ...(c.real ? { realView: c.real } : {}) });
   if (stills) {
     const keep = line.frames.map((f, i) => ({ f, i })).filter(({ i }) => line.repeats[i]! > 1);
     line.frames = keep.map((k) => k.f);

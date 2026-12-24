@@ -33,7 +33,7 @@ All analysis videos share remotion/AnalysisVideo.tsx.
 Move pictures (still pictures of the NTHF moves, docs/move-pictures.md, PROPOSED): the 51 puck.no pictures are redrawn on our rink
 with every figure placed and turned as puck.no draws it (user rule 2026-11-10: the puck.no pictures are correct), read off the
 pictures by `scripts/move-pictures/detect.py`; 70 more moves are drawn from the NTHF text. `npm run pictures:moves`.
-Move previews (docs/move-previews.md, PROPOSED): low-resolution clips of the pictured puck.no moves for the user's feedback, ten so
+Move previews (docs/move-previews.md, PROPOSED): low-resolution clips of the pictured puck.no moves for the user's feedback, 20 so
 far (`moves/pn-*/`, `npm run previews:moves`); they start as the pictures draw them unless the user corrected that, and timing
 and goalie are assumed. How the user says these moves are really played is a table in that document: read it before making a move.
 There are exactly two figures, and everything uses them (user, 2026-12-23: "Use the latest players and the resculpted goalie.

@@ -2,17 +2,19 @@
 
 ## Current position
 
-- **Move previews, first 10 (user request, 2026-12-24, PROPOSED, `docs/move-previews.md`):** "make 3d animations of every
+- **Move previews, 20 of 51 (user request, 2026-12-24, PROPOSED, `docs/move-previews.md`):** "make 3d animations of every
   move on puck.no that has picture currently ... to provide feedback on what works and not, so make them low resolution".
   Ten designed moves (`moves/pn-*/`: Hjerpefinte, Sørenfinte, Lillstøvel, Näcka, Lillhæl, Lillstøvelfinte, Omvendspjass,
   Spjass, Agdur, Fakie Agdur) start as the puck.no pictures draw them and pass the contact, slide and goal checks; timing and
   the goalie's movement are assumed, and none is tuned for robustness. `npm run previews:moves` renders the clips
   (`remotion/MovePreview.tsx`), `scripts/move-previews/page.py` the feedback page (artifact "Move animations"). The user
   reviewed them the same day: Fakie Agdur and Lillhæl work, seven were corrected and made again (traces `.v2`; what they said
-  and what changed is a table in `docs/move-previews.md`; read it before making more moves), Hjerpefinte was not marked. Next:
-  their view of the seven new clips, then the other 41 pictured moves; those shot off the boards wait for the engine's wall
-  bounce.
-  Feedback page: https://claude.ai/artifact/RvyffUMFNs6NXnDKhq2j75 (private to the user). `npm test` passes with the ten moves.
+  and what changed is a table in `docs/move-previews.md`; read it before making more moves), Hjerpefinte was not marked. A second
+  ten followed with the same rules (three feints, Søren, Hjerpe, Halv-Agdur and its fakie, Fakie Senterkniv, both
+  Senter-Rokkades), not reviewed yet. Omvendspjass was corrected once more (trace `.v3`: the puck goes mostly to the right, the
+  centre only turns). Next: the user's view of the new clips, then the other 31 pictured moves; those shot
+  off the boards wait for the engine's wall bounce.
+  Feedback page: https://claude.ai/artifact/RvyffUMFNs6NXnDKhq2j75 (private to the user). `npm test` passes with all of them.
 - **Two figures, and only two (user request, 2026-12-23, `docs/players.md`):** "Use the latest players and the resculpted
   goalie. Delete the old players from the repo to dont confuse the agents in the future", "But also the players look off".
   The skater was already the latest (Thingiverse STL); its ragged colour borders and lumps are now cleaned up without
