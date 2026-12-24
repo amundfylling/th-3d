@@ -51,7 +51,10 @@ shape and proportions; absolute size comes only from the official overhead, itse
   is wide.
 - **Uniform.** Kit colour on jersey and socks (Sweden yellow, Finland white); helmet, gloves, pants, boots,
   goalie pads/mask in one blue for both teams (overhead medians of all Finland vs all Sweden blue pixels:
-  (19, 89, 142) vs (18, 87, 139)); skin face. Back print: country name arched over the number.
+  (19, 89, 142) vs (18, 87, 139)); skin face. Back print: country name arched over the number. On the skater
+  its place is read off the user's Sweden no. 21 (two back views through the fitted cameras, agreeing within 0.4 mold
+  units): the name just under the collar, centred at y = -1.5, the digits 5.6 units high. Until 2026-12-24 it sat 4.6 mm
+  too low (user: "way too low on the players. The goalie looks fine").
 - **Numbers** (`data/figure-molds.json` `prints`): official overhead reference variant W-LD 5, W-RD 4, W-C 64,
   W-LW 26, W-RW unread, W-G 31 (low confidence), E-LD 5, E-RD 2, E-C 21, E-LW 92, E-RW 13 (low confidence),
   E-G 30. The user's skater is no. 21 and goalie no. 30 - the same as the reference E-C and E-G.

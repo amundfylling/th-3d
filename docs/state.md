@@ -12,6 +12,9 @@
   `verify-trace.py`; Edwall goal 2 needed a refit (the shot clipped the new goalie by 0.45 mm). geometry_version 0.6.0.
   All eleven videos and the 121 move pictures re-rendered; `npm test` 179/179. Not redone: the NM26 pass analysis (reads the
   figures' reach), the broadcast trackers (trained on older renders) and the review pages published as artifacts.
+- **Skater back print moved up (user, 2026-12-24):** 4.6 mm up and 3 mm toward the figure's left, read off the photos
+  (`PRINT` in `assets/blender/build_figures.py`, `print_layout` in `data/figure-molds.json`). Goalie, contact shapes and
+  motion unchanged. The IKV generator does not reproduce its trace on every machine (docs/invers-kryssar-velodrom.md).
 - **POV videos (2026-10-15, PROPOSED):** steps 1-8 of the plan on one Swedish Masters game (docs/pov-videos.md;
   outputs in /mnt/project-files/pov-videos/game-0002/). The broadcast models do not transfer (step 5); a POV figure
   model trained on synthetic POV frames finds 83-99% of figures on real frames (step 6, rotation not yet scored). The

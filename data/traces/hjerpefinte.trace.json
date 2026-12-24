@@ -5,12 +5,12 @@
  "shot": "Hjerpefinte (centre, NTHF)",
  "geometry_version": "0.6.0",
  "asset_refs": {
-  "figure_molds_sha256": "04fb71886852a9f429740ca578e2f35b2245cb606a437252631d82355a1fece7",
-  "skater_glb_sha256": "bb4b51c11545122bd56e64a2c3e2c5c684e819c33e66813e14992cba1785ced5",
+  "figure_molds_sha256": "65c12c4d6ef2460901dea4fb029587a4250b72747115c0be309a1d6e4cd738f1",
+  "skater_glb_sha256": "f5caa45c8903195438b67db00f5c721f903cb0d07509573b8164f88a21ab7dff",
   "goalie_glb_sha256": "1d4e74ca12d60961542f431ec9056dfc925bbdd8a8baddec60109d46d6b0e279",
   "skater_scale_k": 1.19154,
   "goalie_scale_k": 1.14219,
-  "git_commit": "1c3bc847cb324aa92f62e5c63e324ad879dc1c03"
+  "git_commit": "2929e82cf45363ecd55090a63d4d1a77a8806da9"
  },
  "source": {
   "move_file": "moves/hjerpefinte/move.json",
@@ -32,13 +32,13 @@
  "engine": {
   "path": "scripts/shotlib",
   "contact_footprints": "data/figures/contact-footprints.json",
-  "contact_footprints_sha256": "aded39d04d99adcec167597ebf2b2d96b098fd2447745f23daa87b4ccb1c140c",
+  "contact_footprints_sha256": "ceb2678a3e0de3c0da867982724e19907903f2990a2ab235b16103a27c64603f",
   "code_sha256": "a82f74464865004d92b84047dd6925dbf3a53370120cb62d25a143e6beb02f30",
   "inputs_sha256": {
    "data/geometry.json": "7342804b3fa38779826f0b0508207214aeefd23713c7c80659bd13452bb34b4f",
    "validation/12-hardware-report.json": "9922135cf1f8eef92db99d858ed75cf240642e6f9be60fc708c9dff77138602c",
    "validation/16-assembly-poses.json": "e554dab779c7771692c63b6815beaef2868681e774cbdb3c69d382638d5a3908",
-   "data/figures/contact-footprints.json": "aded39d04d99adcec167597ebf2b2d96b098fd2447745f23daa87b4ccb1c140c",
+   "data/figures/contact-footprints.json": "ceb2678a3e0de3c0da867982724e19907903f2990a2ab235b16103a27c64603f",
    "shots/spjass/checks.json": "49f6b6ba7805eb9b89a3836ad08b7eec41811b8896ec37d9694687bc249fe30b"
   }
  },

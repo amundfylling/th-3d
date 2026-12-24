@@ -24,6 +24,12 @@ Status:
 
 Reproduce: `npm run trace:ikv`, then `npm run video:analysis-ikv` (about 75 min on the 4-CPU container).
 
+**Not reproducible on every machine (2026-12-24).** The trace was built on 2026-12-23. On another container (other CPU) the
+generator stops with "no goal or missing board contacts", also from the unchanged commit 2929e82: the long run along the
+boards is many small touches, and tiny numeric differences change where the puck leaves them. When only the skater's back
+print moved (same contact shapes), the trace's figure hashes were therefore refreshed in the file and its motion kept;
+`scripts/verify-trace.py` passes on it.
+
 ## Source and reading
 
 The NTHF description (right wing, difficulty 7/10): *"Pass from right wing to left wing, who passes along the boards

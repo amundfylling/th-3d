@@ -51,7 +51,7 @@
       "stick_zmin_mm": 0.0,
       "stick_side": "left (+y)",
       "triangles": 84104,
-      "decal_faces": 2709,
+      "decal_faces": 3011,
       "number_on_asset_decal": "21"
     },
     "skater_FIN": {
@@ -79,7 +79,7 @@
       "stick_zmin_mm": 0.0,
       "stick_side": "left (+y)",
       "triangles": 84104,
-      "decal_faces": 2709,
+      "decal_faces": 3011,
       "number_on_asset_decal": "4"
     },
     "goalie_SWE": {

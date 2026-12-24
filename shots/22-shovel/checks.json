@@ -473,7 +473,7 @@
    "arc_mm": 29.0,
    "skate_row_arc_mm": null,
    "heading_deg": 188.45,
-   "visual_heading_deg": -171.53747341440294,
+   "visual_heading_deg": -171.537473414403,
    "push_from_observed_mm": 0.01,
    "observed_sigma_mm": 9.6
   }

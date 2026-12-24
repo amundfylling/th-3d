@@ -13,12 +13,12 @@
  },
  "model": {
   "geometry_version": "0.6.0",
-  "scene_glb_sha256": "9c5e1355e676f5ada07b9ab34f247a4f181c157cf936c3b857fa2f25a029c101"
+  "scene_glb_sha256": "e77c7c90e3702f5cf17f9f15d8731fb08f225d1fd3bc17dc447ecab296b5a9d1"
  },
  "trace": {
   "trace_id": "trace.edwall-g2-goal2.v1",
   "status": "proposed",
-  "sha256": "e74a9aab2dfa9ee05ca18f2266717d5e7aadfcb6678438b397e93b1d693b5a8a"
+  "sha256": "fdbc4cdcdf3a252dd5112823be9f4dbc10be09d2503aa24fd1ef7dcf74d6dabe"
  },
  "analysis_spec": {
   "analysis_id": "analysis.edwall-g2-goal2.v1",
@@ -59,10 +59,10 @@
     "duration": "17.766667"
    }
   },
-  "bytes": 8032884,
-  "megabytes": 8.03,
+  "bytes": 8060392,
+  "megabytes": 8.06,
   "below_25_mb": true,
-  "sha256": "73c8146d7be60b86b50779876b2f36c89eeaa0fc8514a10fc6a6f51164ccee12"
+  "sha256": "13b54f4787f4bdfac106626184a3019677af0fabe8e7829b539660e65e70c5f3"
  },
  "checks": {
   "frames_logged": 533,
@@ -71,5 +71,5 @@
   "camera_frames_logged": 533,
   "camera_max_diff_vs_track": 0.005
  },
- "render_seconds": 617
+ "render_seconds": 424
 }

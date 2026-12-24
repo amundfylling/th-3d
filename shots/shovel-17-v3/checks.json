@@ -75,8 +75,8 @@
   {
    "obstacle": "goal_E_post_pos_y",
    "phase": "in_goal",
-   "min_clearance_mm": 29.392,
-   "t_at_min": 0.889
+   "min_clearance_mm": 29.393,
+   "t_at_min": 1.0
   },
   {
    "obstacle": "goal_E_post_pos_y",
@@ -110,7 +110,7 @@
      0.59475,
      0.718
     ],
-    "touches": 75,
+    "touches": 69,
     "peak_impact_mm_s": 249.1
    }
   ],
@@ -645,25 +645,18 @@
    "dv": 3.8
   },
   {
-   "t": 0.64775,
-   "figure": "W-C",
-   "part": "skate/body",
-   "impact_mm_s": 0.1,
-   "dv": 0.2
-  },
-  {
    "t": 0.648,
    "figure": "W-C",
    "part": "skate/body",
-   "impact_mm_s": 2.6,
-   "dv": 3.8
+   "impact_mm_s": 2.7,
+   "dv": 4.1
   },
   {
    "t": 0.64825,
    "figure": "W-C",
    "part": "skate/body",
-   "impact_mm_s": 3.2,
-   "dv": 4.8
+   "impact_mm_s": 3.1,
+   "dv": 4.7
   },
   {
    "t": 0.6485,
@@ -680,115 +673,80 @@
    "dv": 265.5
   },
   {
-   "t": 0.676,
+   "t": 0.67625,
    "figure": "W-C",
    "part": "skate/body",
-   "impact_mm_s": 66.8,
-   "dv": 100.2
+   "impact_mm_s": 69.5,
+   "dv": 104.3
   },
   {
-   "t": 0.68075,
+   "t": 0.68125,
    "figure": "W-C",
    "part": "skate/body",
-   "impact_mm_s": 28.8,
-   "dv": 43.3
+   "impact_mm_s": 30.2,
+   "dv": 45.3
   },
   {
-   "t": 0.683,
+   "t": 0.6835,
    "figure": "W-C",
    "part": "skate/body",
-   "impact_mm_s": 15.9,
-   "dv": 23.9
-  },
-  {
-   "t": 0.684,
-   "figure": "W-C",
-   "part": "skate/body",
-   "impact_mm_s": 4.8,
-   "dv": 7.1
-  },
-  {
-   "t": 0.68425,
-   "figure": "W-C",
-   "part": "skate/body",
-   "impact_mm_s": 0.7,
-   "dv": 1.0
-  },
-  {
-   "t": 0.6845,
-   "figure": "W-C",
-   "part": "skate/body",
-   "impact_mm_s": 2.6,
-   "dv": 4.0
+   "impact_mm_s": 16.3,
+   "dv": 24.4
   },
   {
    "t": 0.68475,
    "figure": "W-C",
    "part": "skate/body",
-   "impact_mm_s": 4.0,
-   "dv": 6.0
-  },
-  {
-   "t": 0.685,
-   "figure": "W-C",
-   "part": "skate/body",
-   "impact_mm_s": 1.0,
-   "dv": 1.4
-  },
-  {
-   "t": 0.68525,
-   "figure": "W-C",
-   "part": "skate/body",
-   "impact_mm_s": 2.3,
-   "dv": 3.5
+   "impact_mm_s": 9.4,
+   "dv": 14.1
   },
   {
    "t": 0.6855,
    "figure": "W-C",
    "part": "skate/body",
-   "impact_mm_s": 1.6,
-   "dv": 2.4
+   "impact_mm_s": 3.7,
+   "dv": 5.6
   },
   {
    "t": 0.68575,
    "figure": "W-C",
    "part": "skate/body",
-   "impact_mm_s": 1.9,
-   "dv": 2.8
+   "impact_mm_s": 0.8,
+   "dv": 1.2
   },
   {
    "t": 0.686,
    "figure": "W-C",
    "part": "skate/body",
-   "impact_mm_s": 1.7,
-   "dv": 2.5
+   "impact_mm_s": 2.2,
+   "dv": 3.3
   },
   {
    "t": 0.68625,
    "figure": "W-C",
    "part": "skate/body",
-   "impact_mm_s": 1.7,
-   "dv": 2.6
+   "impact_mm_s": 1.4,
+   "dv": 2.2
   },
   {
    "t": 0.6865,
    "figure": "W-C",
    "part": "skate/body",
-   "impact_mm_s": 1.6,
-   "dv": 2.4
+   "impact_mm_s": 1.8,
+   "dv": 2.6
   },
   {
    "t": 0.68675,
    "figure": "W-C",
    "part": "skate/body",
-   "impact_mm_s": 5.0,
-   "dv": 7.5
+   "impact_mm_s": 4.9,
+   "dv": 7.4
   },
   {
    "t": 0.687,
    "figure": "W-C",
    "part": "skate/body",
-   "impact_mm_s": 0.9,
+   "impact_mm_s": 1.0,
    "dv": 1.4
   },
   {
@@ -796,14 +754,14 @@
    "figure": "W-C",
    "part": "skate/body",
    "impact_mm_s": 0.6,
-   "dv": 0.9
+   "dv": 0.8
   },
   {
    "t": 0.6875,
    "figure": "W-C",
    "part": "skate/body",
-   "impact_mm_s": 66.4,
-   "dv": 99.6
+   "impact_mm_s": 66.3,
+   "dv": 99.5
   },
   {
    "t": 0.69325,
@@ -838,7 +796,7 @@
    "figure": "W-C",
    "part": "skate/body",
    "impact_mm_s": 5.6,
-   "dv": 8.4
+   "dv": 8.3
   },
   {
    "t": 0.70075,

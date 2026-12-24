@@ -40,7 +40,9 @@ COMMON = {fm.BLUE: "finland_blue", fm.SKIN: "skin", fm.METAL: "stick_metal", fm.
 # reference variant's W-RD no. 4 and an unseen goalie number (blank). Per-player numbers: build_assembly.py.
 ASSET_NUMBERS = {("skater", "SWE"): "21", ("goalie", "SWE"): "30", ("skater", "FIN"): "4", ("goalie", "FIN"): ""}
 # Back-print projector per mold (mold units): centre on the jersey back, direction (back -> front), size.
-PRINT = {"skater": {"centre": (-6.4, -4.0, 31.6), "dir": (0.93, 0.0, -0.36), "size": (15.0, 13.0), "up": (0.36, 0.0, 0.93), "min_facing": 0.25, "depth": 8},
+# Skater print centre: read off the user's Sweden no. 21 (back views t07.25 and t08.00) through the fitted cameras; the
+# two views agree within 0.4 units (docs/players.md).
+PRINT = {"skater": {"centre": (-5.0, -1.5, 35.2), "dir": (0.93, 0.0, -0.36), "size": (15.0, 13.0), "up": (0.36, 0.0, 0.93), "min_facing": 0.25, "depth": 8},
          "goalie": {"centre": (-6.6, 7.4, 30.6), "dir": (1.0, 0.0, -0.12), "size": (16.0, 14.0), "up": (0.12, 0.0, 1.0), "min_facing": 0.12, "depth": 11}}
 
 

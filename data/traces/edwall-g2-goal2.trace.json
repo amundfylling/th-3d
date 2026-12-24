@@ -5,12 +5,12 @@
  "shot": "Edwallskyffel lang (Nygård, NM26 semi-final game 2, g2-goal2): right wing pass from the board, long centre shovel",
  "geometry_version": "0.6.0",
  "asset_refs": {
-  "figure_molds_sha256": "04fb71886852a9f429740ca578e2f35b2245cb606a437252631d82355a1fece7",
-  "skater_glb_sha256": "bb4b51c11545122bd56e64a2c3e2c5c684e819c33e66813e14992cba1785ced5",
+  "figure_molds_sha256": "65c12c4d6ef2460901dea4fb029587a4250b72747115c0be309a1d6e4cd738f1",
+  "skater_glb_sha256": "f5caa45c8903195438b67db00f5c721f903cb0d07509573b8164f88a21ab7dff",
   "goalie_glb_sha256": "1d4e74ca12d60961542f431ec9056dfc925bbdd8a8baddec60109d46d6b0e279",
   "skater_scale_k": 1.19154,
   "goalie_scale_k": 1.14219,
-  "git_commit": "1a05c4d94be2494de021733ba85d02b21ca7165c"
+  "git_commit": "2929e82cf45363ecd55090a63d4d1a77a8806da9"
  },
  "source": {
   "description": "NM26 broadcast (data/games/nm26-semifinal/config.json video), game 2; user goal label g2-goal2",
