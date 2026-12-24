@@ -100,7 +100,7 @@ def _run(args):
     return {"variant": var["id"], "goal": entered, "goal_y_mm": round(float(P[gi, 1]), 2) if gi is not None else None,
             "sequence_as_expected": seq == exp["contact_sequence"] if "contact_sequence" in exp else None, "sequence": seq,
             "peak_figure_impact_mm_s": pf, "peak_wall_impact_mm_s": pw,
-            "slide_ok": pf <= rule["figure_impact_max_mm_s"] and pw <= rule["wall_impact_max_mm_s"],
+            "slide_ok": pf <= rule["figure_impact_max_mm_s"] and not build.wall_violations(walls, rule, exp.get("wall_bounces", 0))[0],
             "outcome_ok": (entered == exp.get("goal", entered)) and (seq == exp["contact_sequence"] if "contact_sequence" in exp else True)}
 
 

@@ -7,10 +7,17 @@ Every 0.25 ms (world.DT):
   velocity comes from the figure's pose change over one step), it takes a collision impulse along the normal with
   restitution e (frictionless: the tangential velocity is kept). A push (blade moving with the puck) is a run of many
   small touches;
-- boards and goal posts: moved out to touching, the normal velocity removed (inelastic: the puck slides along them);
+- boards (user rule 2026-12-24, CLAUDE.md "Sidewalls"): moved out to touching, then
+  - shot AT the wall (speed into the wall above `wall_bounce_min_mm_s`): it BOUNCES back off with restitution
+    `restitution_wall`, keeping its speed along the wall;
+  - sent ALONG the wall (at or below it): the wall GUIDES it. The speed into the wall is removed and the puck slides on
+    along it, round the corners too: a wing-to-wing pass behind the goal;
+- goal posts: moved out to touching, the normal velocity removed (their rebound is not modelled: a hard post hit fails the
+  slide check);
 - goal cages: from outside, the side and back nets are walls; a puck that crosses a goal line between the posts is in
   the goal, the side nets hold it and the back net stops it.
-So every change in the puck's motion has a named cause. Same rules as scripts/ikv-trace.py, for both goals.
+So every change in the puck's motion has a named cause. The rules began as those of scripts/ikv-trace.py; that script and
+the other trace scripts from before the engine still slide the puck along every wall and never bounce it.
 """
 import math
 
@@ -34,15 +41,18 @@ def start_position(start, figs, t0):
     return p
 
 
-def _wall(q, v, qq, obstacle, t, walls):
-    nrm = qq - q
+def _wall(q, v, qq, obstacle, t, walls, restitution=0.0, bounce_min=math.inf, normal=None):
+    """The puck moved from q (through the wall) to qq (touching it). Its speed into the wall is removed; above
+    `bounce_min` it comes back off with `restitution` of it (a bounce). `normal`: off the wall; default the push-out."""
+    nrm = qq - q if normal is None else normal
     nd = float(np.linalg.norm(nrm))
     if nd > 1e-12:
         nrm = nrm / nd
         vn = float(v @ nrm)
         if vn < 0:
-            v = v - vn * nrm
-            walls.append({"t": round(t, 5), "obstacle": obstacle, "impact_mm_s": round(float(-vn), 1)})
+            bounce = -vn > bounce_min
+            v = v - (1 + (restitution if bounce else 0.0)) * vn * nrm
+            walls.append({"t": round(t, 5), "obstacle": obstacle, "impact_mm_s": round(float(-vn), 1), **({"bounce": True} if bounce else {})})
     return qq, v
 
 
@@ -55,6 +65,7 @@ def run(t0, t1, p0, figs, physics, v0=(0.0, 0.0), controls=()):
     # optional low-speed restitution: a touch slower than `low_speed_mm_s` is inelastic in the normal direction (the
     # puck stays against the blade and slides along it), so a push is a contact, not a series of micro-bounces
     e_low, v_low = physics.get("restitution_figure_low_speed"), physics.get("low_speed_mm_s", 0.0)
+    e_wall, v_wall = physics["restitution_wall"], physics["wall_bounce_min_mm_s"]
     p, v = np.asarray(p0, float).copy(), np.asarray(v0, float).copy()
     T, P, V, touching, impulses, walls = [], [], [], [], [], []
     in_net, entered = False, None
@@ -113,10 +124,11 @@ def run(t0, t1, p0, figs, physics, v0=(0.0, 0.0), controls=()):
                                 walls.append({"t": round(t, 5), "obstacle": "goal_post", "impact_mm_s": round(float(-vn), 1)})
                             hits.append("goal_post"); moved = True
                 if not W.INSET.contains(Point(*q)):
-                    b = W.INSET.exterior
-                    qq = np.array(b.interpolate(b.project(Point(*q))).coords[0])
-                    q, v = _wall(q, v, qq, "boards", t, walls)
-                    hits.append("boards"); moved = True
+                    qq, nrm_wall = W.wall_contact(q)
+                    # a puck already resting on the wall has not moved: no need to look at the other obstacles again
+                    moved = moved or float((qq - q) @ nrm_wall) > 1e-6
+                    q, v = _wall(q, v, qq, "boards", t, walls, e_wall, v_wall, nrm_wall)
+                    hits.append("boards")
                 if not moved:
                     break
             for g in W.GOALS.values():

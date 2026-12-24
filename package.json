@@ -53,6 +53,7 @@
     "video:final": "node scripts/video.ts final",
     "video:probe-scenes": "node scripts/video.ts probe-scenes",
     "move:build": "python3 scripts/build-move.py",
+    "check:sidewalls": "node scripts/py.ts scripts/sidewall-check.py",
     "move:present": "python3 scripts/build-move.py --presentation",
     "review:20": "node scripts/review-reprojection.ts && python3 scripts/review-sheet.py",
     "shot:21": "node scripts/py.ts scripts/shot21-observe.py",

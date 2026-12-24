@@ -10,6 +10,7 @@ import math
 from pathlib import Path
 
 import numpy as np
+import shapely
 from shapely import affinity
 from shapely.geometry import LineString, MultiPolygon, Point, Polygon
 from shapely.ops import unary_union
@@ -250,5 +251,44 @@ class Goal:
 
 
 GOALS = {"E": Goal("E"), "W": Goal("W")}
-BOARD = Polygon(G["board"]["inner_boundary"]["world"]["points_mm"])
-INSET = BOARD.buffer(-R_PUCK)
+BOARD = Polygon(G["board"]["inner_boundary"]["world"]["points_mm"])  # the traced outline: every overlap check uses it
+WALL_SMOOTH_MM = 10.0  # assumed: smoothing length along the wall (corner radius about 111 mm)
+
+
+def _wall_outline(sigma=WALL_SMOOTH_MM, step=1.0):
+    """The wall the puck runs along: the traced outline without its trace noise.
+
+    The trace wobbles by a few tenths of a mm, which turns it by up to 10 deg from one point to the next. A puck guided
+    along it was thrown off at such a kink and met the next piece of wall as if it had been shot at it. The real wall is
+    a smooth, convex moulding, so: the convex hull of the trace, points every `step` mm, each replaced by the Gaussian
+    mean (sigma mm along the wall) of its neighbours. A mean of points of a convex shape lies inside it, so this only
+    moves the wall inward; it is then inset by what is left outside the trace's dents, so a puck touching this wall
+    never overlaps the traced one."""
+    ring = BOARD.convex_hull.exterior
+    n = int(round(ring.length / step))
+    P = np.array([ring.interpolate(k / n, normalized=True).coords[0] for k in range(n)])
+    k = np.arange(-int(4 * sigma / step), int(4 * sigma / step) + 1)
+    w = np.exp(-0.5 * (k * step / sigma) ** 2)
+    S = sum(wi * np.roll(P, -ki, axis=0) for ki, wi in zip(k, w / w.sum()))
+    wall = Polygon(S)
+    dent = max([wall.exterior.distance(Point(*q)) for q in BOARD.exterior.coords if wall.contains(Point(*q))], default=0.0)
+    return wall.buffer(-dent, 64)
+
+
+WALL = _wall_outline()
+INSET = WALL.buffer(-R_PUCK, 64)  # the puck centre while it touches the wall
+shapely.prepare(INSET)
+_WA = np.array(INSET.exterior.coords)[:-1]
+_WD = np.roll(_WA, -1, axis=0) - _WA
+_WL2 = (_WD * _WD).sum(1)
+_WN = np.c_[-_WD[:, 1], _WD[:, 0]] / np.sqrt(_WL2)[:, None] * (1.0 if INSET.exterior.is_ccw else -1.0)  # into the rink
+
+
+def wall_contact(q):
+    """Where a puck centre q beyond the wall touches it, and the wall's own normal there (into the rink). The normal is
+    not taken from the push-out q -> contact: a guided puck is pushed out by about nothing, the direction of that is
+    rounding noise, and it threw the puck off the wall."""
+    u = np.clip(((q - _WA) * _WD).sum(1) / _WL2, 0.0, 1.0)
+    c = _WA + u[:, None] * _WD
+    i = int(np.argmin(((c - q) ** 2).sum(1)))
+    return c[i], _WN[i]

@@ -129,11 +129,31 @@ GitHub release `nm26-models-v1`, listed with sha256 in `data/models/manifest.jso
   `approved_overlap_exceptions`: what, why, maximum depth, approver, removal condition) and reported in the checks.
   Never add one silently, and never widen one without asking.
 
+## Sidewalls: bounce or guide (user rule, 2026-12-24)
+
+The user's words: "When it is shot at the sidewall it bounces, but if it is shot along the sidewall it will be guided by the
+wall. When you pass from the left winger to the right winger or opposite it uses the wall to guide the puck behind the goal."
+
+- **Shot AT the wall: it bounces.** The puck comes back off the wall and keeps its speed along it. It never stops dead
+  against the wall or starts to slide along it.
+- **Sent ALONG the wall: the wall guides it.** The puck stays against the wall and follows it, round the corners too,
+  losing speed only to the ice.
+- **A pass between the wingers goes behind the goal, guided by the wall**, in both directions (left wing to right wing and
+  right wing to left wing): along the passer's sidewall, round the corner, along the end board behind the cage, round the
+  next corner and out along the receiver's sidewall. It is one guided run, not a series of bounces, and it does not cross
+  in front of the goal. The wing sends it off by pushing the puck along the wall ("Slide or bounce" below).
+- The same holds for every trace, video, picture, arrow, tracker rule and text about play.
+- **In the move engine** (`scripts/shotlib/puck.py`): speed into the wall above 300 mm/s bounces, with half of that speed
+  coming back; at or below it the wall guides the puck. Both numbers are ASSUMED (no measurement yet). Posts and the cage do
+  not bounce the puck in the engine. The older trace scripts (`scripts/ikv-trace.py` and the like) never bounce it.
+- **After any change to the engine or the rink:** `npm run check:sidewalls`, then look at `validation/sidewalls.png`.
+  `npm test` fails if a shot at the wall stops bouncing, if a wing-to-wing pass leaves the wall, or if the report is stale.
+
 ## Slide or bounce (user rule, 2026-10-06)
 
 The puck is a light, thin disk. It stays flat and SLIDES only when every contact changes its velocity gently. A hard
 hit makes it tip, jump or rebound, and traces do not model that. So a trace must not rely on a contact that would
-make the puck bounce.
+make the puck bounce. The one exception is a bounce off the boards that belongs to the move ("Sidewalls" above).
 - **Slides:**
   - **A push.** The blade or skate meets the puck at a low relative speed and then moves WITH it, building the speed
     up over a sustained contact. The figure faces the push direction and travels along its slot and/or turns slowly.
@@ -150,10 +170,12 @@ make the puck bounce.
 - **Bounces (not allowed in a trace):**
   - A flick or strike: a fast-sweeping blade hits the puck at a large relative speed, worst of all a puck that is
     coming toward the blade (a first-time reversal or a sharp redirect).
-  - A puck driven steeply into the boards, a post or a figure at speed. It rebounds; it does not stick and slide.
+  - A puck driven steeply into a post or a figure at speed, or into the boards where the move does not call for it. It
+    rebounds; it does not stick and slide. A move that plays off the boards (Veggdyr, Horvath, Tomahawk) declares its
+    bounces in the move file: `expect.wall_bounces`, how many. The puck is assumed to stay flat on the ice in them.
 - **Checks** (every new or changed trace, reported in its checks file as `slide_check`):
   - every figure contact: relative normal impact speed at most 500 mm/s;
-  - every board, post or cage contact: normal impact speed at most 300 mm/s;
+  - every board, post or cage contact: normal impact speed at most 300 mm/s, except the declared board bounces;
   - the goal net catching the puck is exempt.
   - These limits are ASSUMED. They come from the user's judgement that the left-wing flick in the first IKV trace (v1),
     with a 2.9 m/s impact, bounces, and from the example clip. Change them only with the user.

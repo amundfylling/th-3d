@@ -60,6 +60,7 @@ Changed shared files (small): `remotion/Root.tsx` (registers the `move-*` compos
  },
  "contacts": [{"id": "shot", "figure": "W-C", "group": -1, "min_touches": 5}],   // which touch group is which
  "expect": {"goal": "E", "goal_y_mm": [-28.7, -8.0], "contact_sequence": ["W-C:stick/blade", "goal_net"]},
+                                                            // plays off the boards: add "wall_bounces": 1 (how many; default 0)
  "events": [{"id": "turn.onset", "t": 0.1}],
  // the video text lives in moves/<id>/story.json (move-story/1; docs/video-workflow.md), not here
  "limitations": ["..."]
@@ -153,6 +154,18 @@ both run while the trace is built, and the saved trace is still plain keyframes 
   changed in steps (puck start x and y 0.01-3 mm, footprint scale 0.25-5%, ice friction 5-50%, restitution ±0.05-0.3)
   both ways. The report gives the largest change for which that step and all smaller ones hold, and how many steps
   hold and how many score at all. The step sizes are ASSUMED.
+
+- **Sidewalls** (2026-12-24, user rule, CLAUDE.md "Sidewalls"; `scripts/shotlib/puck.py`, `world.py`). A puck shot at the
+  wall bounces (speed into the wall above 300 mm/s, half of it comes back; both ASSUMED), a puck sent along it is guided.
+  - Before, the engine slid the puck along every wall. A guided puck also left the wall: the traced outline turns by up to
+    10 deg from point to point, and the contact normal was the direction of a push-out of almost nothing (rounding noise).
+    So 11 of 16 wing-to-wing passes between 1.6 and 4 m/s hit the wall above the slide limit.
+  - Now the puck runs along `W.WALL`, the traced outline smoothed over 10 mm (ASSUMED), at most 1 mm inside the trace, with the
+    wall's own normal. The overlap checks still use the traced outline.
+  - A bounce the move does not declare (`expect.wall_bounces`) fails the slide check.
+  - `npm run check:sidewalls` runs 46 cases and draws `validation/sidewalls.png`: shots at and along the wall, and
+    wing-to-wing passes in both directions at both ends. The guided puck stays within 0.05 mm of the wall.
+  - The IKV figures below were measured before this change.
 
 **IKV v3** (`moves/invers-kryssar-velodrom-v3/`; NOT BUILT for the STL skater, see below): the v2
 move with its catch, corner push and shot as meets, and the right wing's first-time backhand as an aimed push at the

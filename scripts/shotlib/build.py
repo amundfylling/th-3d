@@ -29,7 +29,11 @@ DEFAULT_PHYSICS = {
     "restitution_figure_status": "assumed: blade/skate-puck collisions keep half the approach speed (frictionless); as trace.invers-kryssar-velodrom.v2",
     "ice_deceleration_mm_s2": SPJ_CHECKS["slide_fit"]["deceleration_mm_s2"],
     "ice_deceleration_status": "borrowed from the spjass slide fit (shots/spjass/checks.json slide_fit)",
-    "boards_posts": "inelastic: the normal velocity is removed, the puck slides along",
+    "restitution_wall": 0.5,
+    "restitution_wall_status": "assumed: a puck shot at the wall comes off with half its speed into the wall; not measured (a slow-motion clip from above would give it)",
+    "wall_bounce_min_mm_s": 300.0,
+    "wall_bounce_min_status": "assumed: the wall limit of 'Slide or bounce' (CLAUDE.md); above it the puck bounces off the boards, at or below it the wall guides the puck",
+    "posts_cage": "inelastic: the normal velocity is removed, the puck slides along",
 }
 DEFAULT_SLIDE_RULE = {"figure_impact_max_mm_s": 500.0, "wall_impact_max_mm_s": 300.0,
                       "status": "assumed (CLAUDE.md 'Slide or bounce', user rule 2026-10-06)"}
@@ -63,6 +67,15 @@ def figures_of(spec, t0, t1):
         fs = spec["figures"].get(pid, {"static": "assembly"})
         figs[pid] = motion.build_figure(pid, fs, t0, t1)
     return figs
+
+
+def wall_violations(walls, rule, declared_bounces=0):
+    """Board, post and cage touches that break the slide rule. A bounce off the boards is a violation unless the move
+    file declares it (`expect.wall_bounces`: how many), so a move that plays off the wall (Veggdyr, Horvath) can be built
+    and a pass that was meant to follow the wall cannot bounce by accident. Returns (violations, bounces)."""
+    bounces = [w for w in walls if w.get("bounce")]
+    as_declared = len(bounces) == declared_bounces
+    return [w for w in walls if w["impact_mm_s"] > rule["wall_impact_max_mm_s"] and not (as_declared and w.get("bounce"))], bounces
 
 
 def contact_groups(impulses):
@@ -472,14 +485,16 @@ def build(move_id, sets=(), scratch=False):
     # ---- slide or bounce (CLAUDE.md, user rule 2026-10-06)
     rule = {**DEFAULT_SLIDE_RULE, **spec.get("slide_rule", {})}
     f_bad = [x for x in imp if x["impact_mm_s"] > rule["figure_impact_max_mm_s"]]
-    w_bad = [w for w in walls if w["impact_mm_s"] > rule["wall_impact_max_mm_s"]]
+    declared = spec.get("expect", {}).get("wall_bounces", 0)
+    w_bad, bounces = wall_violations(walls, rule, declared)
     named_ids = {id(g): c["id"] for c, g in named}
     wall_peak = lambda ob: round(max([w["impact_mm_s"] for w in walls if w["obstacle"] == ob] + [0.0]), 1)
-    slide_check = {"rule": "CLAUDE.md 'Slide or bounce': every contact must leave the puck flat on the ice; the net catching the puck is exempt",
+    slide_check = {"rule": "CLAUDE.md 'Slide or bounce': every contact must leave the puck flat on the ice; the net catching the puck is exempt, and so are the bounces off the boards the move declares (expect.wall_bounces)",
                    "figure_impact_max_mm_s": rule["figure_impact_max_mm_s"], "wall_impact_max_mm_s": rule["wall_impact_max_mm_s"], "limits_status": rule["status"],
                    "per_contact": [{"contact": named_ids.get(id(g), f"other ({g[0]['figure']})"), "figure": g[0]["figure"], "t": [g[0]["t"], g[-1]["t"]], "touches": len(g), "peak_impact_mm_s": peak(g)}
                                    for gs in groups.values() for g in gs],
                    "peak_board_impact_mm_s": wall_peak("boards"), "peak_post_impact_mm_s": wall_peak("goal_post"), "peak_cage_impact_mm_s": wall_peak("goal_cage"),
+                   "wall_bounces": {"declared": declared, "found": bounces},
                    "figure_violations": f_bad, "wall_violations": w_bad, "passed": not f_bad and not w_bad}
     slide_check["per_contact"].sort(key=lambda c: c["t"][0])
 
@@ -506,6 +521,8 @@ def build(move_id, sets=(), scratch=False):
         expectations.append({"what": "goal_y_mm", "expected": exp["goal_y_mm"], "got": y, "passed": lo <= y <= hi})
     if "contact_sequence" in exp:
         expectations.append({"what": "contact_sequence", "expected": exp["contact_sequence"], "got": seq_dedup, "passed": seq_dedup == exp["contact_sequence"]})
+    if "wall_bounces" in exp:
+        expectations.append({"what": "wall_bounces", "expected": declared, "got": len(bounces), "passed": len(bounces) == declared})
     for c, g in named:
         lim = c.get("max_peak_impact_mm_s")
         if lim is not None:
@@ -540,7 +557,9 @@ def build(move_id, sets=(), scratch=False):
         "figures": fig_out,
         "puck": {"radius_mm": W.R_PUCK, "radius_status": "catalog_nominal", "thickness_mm": W.PUCK_T, "thickness_status": "assumed (preview)",
                  "ice_friction_deceleration_mm_s2": physics["ice_deceleration_mm_s2"], "ice_friction_status": physics["ice_deceleration_status"],
-                 "restitution_figure": physics["restitution_figure"], "restitution_status": physics["restitution_figure_status"], "nodes": nodes, "phases": phases},
+                 "restitution_figure": physics["restitution_figure"], "restitution_status": physics["restitution_figure_status"],
+                 "restitution_wall": physics["restitution_wall"], "restitution_wall_status": physics["restitution_wall_status"],
+                 "wall_bounce_min_mm_s": physics["wall_bounce_min_mm_s"], "nodes": nodes, "phases": phases},
         "events": events,
         "limitations": spec.get("limitations", []),
     }

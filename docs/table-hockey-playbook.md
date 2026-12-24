@@ -81,6 +81,8 @@ user statement.
   - a puck "standing on end" is hard for the goalie [BHS 13, 19, 22].
 - **Boards are a passing surface.** Rim passes behind the goal (velodrome), board-banked passes and shots are
   standard.
+  - Shot at the sidewall, the puck bounces; sent along it, the wall guides it. A pass between the wingers, in either
+    direction, is guided by the wall round behind the goal [User] (CLAUDE.md "Sidewalls").
 - Sponsor stickers on the boards make bounces unpredictable [BHS 25].
 - **Competition goals have deep cups** (rebuilt), because a goal counts only if the puck stays in [BHS game care,
   ITHF 2.2, 6.1].
