@@ -69,6 +69,7 @@ const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const saved = {};   // move id -> { verdict, comment, clip, updatedAt } as last read from or written to the database
 const timers = {}, writing = {};
+const dirty = new Set();   // moves whose comment here is newer than the last one written: never replaced from the database
 let db = null;
 
 $("title").textContent = `${MOVES.length} moves from puck.no, animated`;
@@ -108,9 +109,10 @@ async function save(id, patch) {
   if (writing[id]) { writing[id] = "again"; return; }
   writing[id] = "now";
   state(id, "Saving");
+  const sent = saved[id];
   try {
-    await db.collection("reviews").doc(id).set(saved[id]);
-    state(id, "Saved");
+    await db.collection("reviews").doc(id).set(sent);
+    if ($(`c-${id}`).value === sent.comment) { dirty.delete(id); state(id, "Saved"); }
   } catch (e) {
     state(id, e?.code === "not_granted" ? "You can watch here, but not save feedback." : "Not saved. Check the connection and try again.");
   }
@@ -128,6 +130,7 @@ $("list").addEventListener("click", (e) => {
     $(`v-${id}`).pause();
     box.value += `${box.value && !/\s$/.test(box.value) ? "\n" : ""}At ${at.toFixed(1)} s: `;
     box.focus();
+    dirty.add(id);
     save(id, {});
   }
 });
@@ -135,9 +138,13 @@ $("list").addEventListener("input", (e) => {
   const id = e.target.dataset.m;
   if (!id) return;
   state(id, "Typing");
+  dirty.add(id);
   clearTimeout(timers[id]);
   timers[id] = setTimeout(() => save(id, {}), 900);
 });
+
+// leaving the page: write what is still waiting
+document.addEventListener("visibilitychange", () => { if (document.hidden) for (const id of dirty) { clearTimeout(timers[id]); save(id, {}); } });
 
 // the clip in view plays, the others wait
 if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -148,8 +155,8 @@ if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
 const say = (text) => { $("banner").hidden = !text; $("banner").textContent = text ?? ""; };
 async function start(kept) {
   // what was being typed when a new version of the page came in
-  const drafts = kept?.drafts ?? {};
-  window.claude?.hot?.snapshot?.(() => ({ drafts: Object.fromEntries(MOVES.map((m) => [m.id, $(`c-${m.id}`).value]).filter(([id, v]) => v !== (saved[id]?.comment ?? ""))) }));
+  const drafts = { ...kept?.drafts };
+  window.claude?.hot?.snapshot?.(() => ({ drafts: { ...drafts, ...Object.fromEntries([...dirty].map((id) => [id, $(`c-${id}`).value])) } }));
   say("Loading your earlier feedback");
   const late = setTimeout(() => say("Your earlier feedback is taking long to load. Reload the page if nothing happens."), 10000);
   db = window.claude?.use ? await window.claude.use("db") : null;
@@ -161,13 +168,13 @@ async function start(kept) {
       const box = $(`c-${d.id}`);
       if (!box || writing[d.id]) continue;
       saved[d.id] = d.data();
-      if (document.activeElement !== box) box.value = saved[d.id].comment ?? "";
+      if (document.activeElement !== box && !dirty.has(d.id)) box.value = saved[d.id].comment ?? "";
       paint(d.id);
     }
     if (!first) return;
     first = false;
     for (const e of document.querySelectorAll("#list button,#list textarea")) e.disabled = false;
-    for (const [id, text] of Object.entries(drafts)) if ($(`c-${id}`)) { $(`c-${id}`).value = text; save(id, {}); }
+    for (const [id, text] of Object.entries(drafts)) { delete drafts[id]; if ($(`c-${id}`)) { $(`c-${id}`).value = text; dirty.add(id); save(id, {}); } }
   }, () => { clearTimeout(late); say("Your earlier feedback could not be loaded. Reload the page to try again."); });
 }
 window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
