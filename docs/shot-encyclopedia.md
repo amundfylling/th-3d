@@ -158,16 +158,16 @@ both run while the trace is built, and the saved trace is still plain keyframes 
 move with its catch, corner push and shot as meets, and the right wing's first-time backhand as an aimed push at the
 far side of the goal (it meets the puck at arc 90 mm, 9 mm nearer the boards than v2's shot).
 - **Since the STL-skater switch (merged 2026-10-13) the move does not build:** `meet 'lw_push': the puck never reaches
-  W-LW's point [17.12, 31.25]`. Its meet points are positions on the parametric blade; the STL blade reaches about 4 mm
-  further. The results below are for the parametric skater; their files moved to
-  `validation/moves/invers-kryssar-velodrom-v3-parametric-skater/`. Next: redo the meets and tunes for the STL skater.
-- Checks on the saved trace (parametric skater): no overlap, slide check passed, no unexplained motion change; it scores in goal E.
+  W-LW's point [17.12, 31.25]`. Its meet points are positions on the blade of an older, deleted skater; the current blade
+  reaches about 4 mm further. The results below are from that older skater (its output files were deleted on 2026-12-23).
+  Next: redo the meets and tunes for the current skater.
+- Checks on the saved trace (older skater): no overlap, slide check passed, no unexplained motion change; it scores in goal E.
 - Robust in **10 of 11** variants (v2: 1 of 11; v3 before the pass tune: 7 of 11). Still failing: ice friction +25%:
   the left wing's designed corner push leaves the puck 6 mm off the end board (sideways 57 mm/s), so it meets the far
   corner curve at 501 mm/s (limit 300) and the shot comes too late and too flat. The move file records this
   (`expect.robustness`) and the test checks it both ways.
 - **The margin sweep says this is not yet robust beyond the 11 variants**
-  (`validation/moves/invers-kryssar-velodrom-v3-margins.json`; steps that score / that also keep the slide limits):
+  (steps that score / that also keep the slide limits):
   puck start x 8/12 and 7/12, puck start y 11/12 and 11/12, figure scale 7/10 and 6/10, ice friction 3/8 and 3/8,
   restitution 6/8 and 6/8; in all 35/50 and 33/50 (before the pass tune 43/50 and 34/50). The tune fixes the catch at
   ±25% friction, but small friction changes (+5%, +10%) now miss, and ±50% is outside what the pass can adapt to.

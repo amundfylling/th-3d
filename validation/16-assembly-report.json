@@ -40,13 +40,13 @@
     "Figure.E-RW": 1.0
   },
   "figure_zmin_mm": {
-    "Figure.W-G": 0.0,
+    "Figure.W-G": -0.0,
     "Figure.W-LD": 0.0,
     "Figure.W-RD": 0.0,
     "Figure.W-C": 0.0,
     "Figure.W-LW": 0.0,
     "Figure.W-RW": 0.0,
-    "Figure.E-G": 0.0,
+    "Figure.E-G": -0.0,
     "Figure.E-LD": 0.0,
     "Figure.E-RD": 0.0,
     "Figure.E-C": 0.0,

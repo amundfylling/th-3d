@@ -30,8 +30,7 @@
     "blender:figures": "node scripts/py.ts assets/blender/build_figures.py",
     "players:heldout": "node scripts/py.ts scripts/fit-figure-views.py skater --heldout && node scripts/py.ts scripts/fit-figure-views.py goalie --heldout",
     "players:independent": "node scripts/py.ts scripts/fit-figure-views.py skater --independent --fixed && node scripts/py.ts scripts/fit-figure-views.py goalie --independent --fixed",
-    "players:closeups": "node scripts/py.ts assets/blender/render_closeups.py",
-    "players:summary": "python3 scripts/closeup-summary.py && node scripts/py.ts assets/blender/render_goalie_dims.py",
+    "players:goalie-dims": "node scripts/py.ts assets/blender/render_goalie_dims.py",
     "players:define": "node scripts/define-figure-molds.ts",
     "blender:rink": "node scripts/py.ts assets/blender/build_rink.py && node scripts/py.ts assets/blender/verify_rink.py",
     "blender:hardware": "node scripts/py.ts assets/blender/build_hardware.py",
@@ -87,8 +86,6 @@
     "rebuild:nm26:edwall": "node scripts/py.ts scripts/pipeline/nm26_rebuild.py meshes edwall --keep-going --check",
     "rebuild:nm26:from-zero": "node scripts/py.ts scripts/pipeline/nm26_rebuild.py fetch cache calibrate meshes puck figures analysis sheets pages --keep-going --check",
     "test:synth": "python3 -m unittest discover -s tests/synth -p \"test_*.py\" -v",
-    "players:goalie-warp": "node scripts/py.ts assets/blender/preview_molds.py goalie && node scripts/py.ts scripts/goalie-silhouette-warp.py apply && node scripts/py.ts assets/blender/build_goalie_warp.py",
-    "players:stl": "node scripts/py.ts assets/blender/preview_molds.py skater && node scripts/py.ts scripts/stl-skater.py align && for m in '' --heldout --independent; do node scripts/py.ts scripts/fit-figure-views.py skater --mesh out/figures/skater-stl.npz --out validation/players/stl --reuse $m || exit 1; done && node scripts/py.ts assets/blender/preview_molds.py goalie && mkdir -p out/figures/stl-mesh && cp out/figures/skater-stl.npz out/figures/stl-mesh/skater.npz && cp out/figures/goalie.npz out/figures/stl-mesh/ && node scripts/py.ts scripts/fit-figure-overhead.py --mesh-dir out/figures/stl-mesh --out validation/players/stl && node scripts/py.ts scripts/stl-skater.py finish && node scripts/py.ts scripts/stl-skater.py paint && node scripts/py.ts assets/blender/build_skater_stl.py",
     "pictures:review": "python3 scripts/move-pictures/review-page.py"
   },
   "devDependencies": {

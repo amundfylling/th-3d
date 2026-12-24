@@ -1,0 +1,49 @@
+{
+ "schema": "rest-poses/1",
+ "description": "Where the figures stand in the static scene, read off the official overhead (socket on the slot centreline, heading fitted, 2026-10; ASSUMED preview scale). Fixed: saved traces are checked against figures standing in these poses, so a new figure fit does not move them.",
+ "status": "traced",
+ "figures": {
+  "E-LD": {
+   "pivot_mm": [
+    -36.42,
+    -76.41
+   ],
+   "heading_deg": 181.95
+  },
+  "E-RD": {
+   "pivot_mm": [
+    74.81,
+    88.64
+   ],
+   "heading_deg": 203.95
+  },
+  "E-C": {
+   "pivot_mm": [
+    -187.92,
+    4.47
+   ],
+   "heading_deg": 10.84
+  },
+  "E-LW": {
+   "pivot_mm": [
+    -381.44,
+    22.35
+   ],
+   "heading_deg": 256.13
+  },
+  "W-RD": {
+   "pivot_mm": [
+    -77.7,
+    -88.25
+   ],
+   "heading_deg": 357.33
+  },
+  "W-G": {
+   "pivot_mm": [
+    -254.61,
+    -33.38
+   ],
+   "heading_deg": 15.77
+  }
+ }
+}

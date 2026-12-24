@@ -1,0 +1,71 @@
+{
+ "schema": "goalie-resculpt/1",
+ "description": "Goalie from the user's sculpt (scripts/stl-goalie.py) in the mold frame: origin = fixture axis on the ice, +x facing, +y the figure's left; mold units x scale.k_mm_per_mold_unit = mm.",
+ "source": {
+  "path": "assets/figures/goalie_resculpt",
+  "attribution": "the user's 3D Builds artifact 'Table hockey goalkeeper' ('Resculpt from the photos')",
+  "status": "traced",
+  "note": "In use since 2026-12-23 (user: 'Use the latest players and the resculpted goalie')."
+ },
+ "scale": {
+  "k_mm_per_mold_unit": 1.14219,
+  "status": "measured",
+  "source_id": "user_measurement_2026_10_01_goalie",
+  "note": "File mm = asset mm. The sculpt's height agrees with the user's ruler (54 mm) within 0.04 mm."
+ },
+ "stick": {
+  "blade": [
+   [
+    5.6732,
+    7.6613
+   ],
+   [
+    9.4152,
+    30.1149
+   ]
+  ],
+  "blade_h": 4.8152,
+  "blade_t": 2.6299,
+  "paddle": [
+   [
+    5.1921,
+    -0.4364,
+    11.4752
+   ],
+   [
+    5.6732,
+    7.6613,
+    3.6114
+   ]
+  ],
+  "note": "Plank centre line: front face at y 14 and 32 mm, half the thickness in; heel = toe minus the measured 26 mm along it."
+ },
+ "socket": {
+  "r_bottom": 5.753,
+  "note": "Round foot of the right boot on the ice, centred on the fixture axis; the key bore is not modelled."
+ },
+ "pad_footprint": {
+  "pad_l": {
+   "centre": [
+    2.734,
+    10.222
+   ],
+   "half_size": [
+    2.734,
+    4.318
+   ]
+  },
+  "pad_r": {
+   "centre": [
+    2.877,
+    0.038
+   ],
+   "half_size": [
+    2.877,
+    5.788
+   ]
+  },
+  "note": "Front half (x > 0) of each boot and pad below 3 mm."
+ },
+ "height_mm": 54.035
+}

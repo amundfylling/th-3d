@@ -26,12 +26,12 @@
  },
  "geometry_version": "0.6.0",
  "asset_refs": {
-  "figure_molds_sha256": "9ee1f7bf4c0ae689d9a9102b987b581e0b8d4b641ac4ce4cb8d6a2fef3b8d4e3",
-  "skater_glb_sha256": "ae8f98b51123c8680b4d3ff1eeeb5e9eea5f195234a4320ed68408f2a8b49e30",
-  "goalie_glb_sha256": "76312ad5760356e66e8481855f07c6c3b2555a0a348dbe018c5137384c65d929",
+  "figure_molds_sha256": "65c12c4d6ef2460901dea4fb029587a4250b72747115c0be309a1d6e4cd738f1",
+  "skater_glb_sha256": "f5caa45c8903195438b67db00f5c721f903cb0d07509573b8164f88a21ab7dff",
+  "goalie_glb_sha256": "1d4e74ca12d60961542f431ec9056dfc925bbdd8a8baddec60109d46d6b0e279",
   "skater_scale_k": 1.19154,
-  "goalie_scale_k": 1.1421889791935147,
-  "git_commit": "9c91184e4a3693c6debf9c0e00d5501a8dd903d9"
+  "goalie_scale_k": 1.14219,
+  "git_commit": "2929e82cf45363ecd55090a63d4d1a77a8806da9"
  },
  "source": {
   "observations": "shots/21-shovel/observations.json",
@@ -365,7 +365,7 @@
    "theta_keyframes": [
     {
      "t": 0.0,
-     "theta_deg": 33.33,
+     "theta_deg": 42.78,
      "sigma_deg": 15.0,
      "source": "paddle direction, frame 167 (position from the feet)"
     }
@@ -20912,11 +20912,11 @@
       -1.6
      ],
      "goalie_clearance_mm": [
-      -18.7,
-      -11.4
+      -19.2,
+      -10.7
      ]
     },
-    "rotation_diagnostic": "diagnostic only (not in the trace): a single unobserved mid-run W-C rotation offset was tried (-30, +30, -60, +60, -90, +90, -120, +120, +150 deg, smallest first); the smallest offset that reaches the far corner is +150 deg (23 timings, best goalie clearance 9.4 mm). No frame shows such a turn.",
+    "rotation_diagnostic": "diagnostic only (not in the trace): a single unobserved mid-run W-C rotation offset was tried (-30, +30, -60, +60, -90, +90, -120, +120, +150 deg, smallest first); the smallest offset that reaches the far corner is +150 deg (22 timings, best goalie clearance 9.0 mm). No frame shows such a turn.",
     "rule": "W-C holds its frame-109 arc until the onset and reaches the frame-116 top arc at t_top (Fritsch-Carlson run). Blurred frames 109, 111 and 114 are exposure constraints, not keyframes: the run starts within frame 109's exposure, and during the exposures of 111 and 114 the skates reach the re-read row intervals (inputs.json run_marks; exposure at most 40 ms). Feasible = goal-line crossing inside the mouth on the +y side (far corner, user), puck clearing the goalie and W-C after separation; chosen = nearest the centroid of the feasible region, or, if none is feasible, the least violating timing (crossing inside the mouth, then largest goalie clearance) with rule_reaches_far_corner = false; the shot direction is then adjusted (see shot.separation)."
    },
    "status": "derived; confirmed by the user (2026-10-04)"
@@ -20979,7 +20979,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21006,7 +21006,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21033,7 +21033,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21060,7 +21060,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21087,7 +21087,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21114,7 +21114,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21141,7 +21141,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21168,7 +21168,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21195,7 +21195,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21222,7 +21222,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21249,7 +21249,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21276,7 +21276,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21303,7 +21303,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21330,7 +21330,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21357,7 +21357,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21384,7 +21384,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21411,7 +21411,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21438,7 +21438,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21465,7 +21465,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21492,7 +21492,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21519,7 +21519,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21546,7 +21546,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21573,7 +21573,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21600,7 +21600,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21627,7 +21627,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21654,7 +21654,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21681,7 +21681,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21708,7 +21708,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21735,7 +21735,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21762,7 +21762,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21789,7 +21789,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21816,7 +21816,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21843,7 +21843,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21870,7 +21870,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21897,7 +21897,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21924,7 +21924,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21951,7 +21951,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -21978,7 +21978,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -22005,7 +22005,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -22032,7 +22032,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -22059,7 +22059,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -22086,7 +22086,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,
@@ -22113,7 +22113,7 @@
    },
    "E-G": {
     "arc_mm": 45.8,
-    "theta_deg": 33.33
+    "theta_deg": 42.78
    },
    "E-RD": {
     "arc_mm": 2.8,

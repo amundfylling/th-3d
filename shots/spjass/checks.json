@@ -8,8 +8,8 @@
   {
    "obstacle": "E-G",
    "phase": "shot_free",
-   "min_clearance_mm": 0.856,
-   "t_at_min": 4.40625
+   "min_clearance_mm": 2.706,
+   "t_at_min": 4.40925
   },
   {
    "obstacle": "W-C",
@@ -20,7 +20,7 @@
   {
    "obstacle": "W-C",
    "phase": "shot_free",
-   "min_clearance_mm": 0.599,
+   "min_clearance_mm": 0.596,
    "t_at_min": 4.36925
   },
   {
@@ -31,15 +31,9 @@
   },
   {
    "obstacle": "goal_post_pos_y",
-   "phase": "in_goal",
-   "min_clearance_mm": 28.625,
-   "t_at_min": 5.0
-  },
-  {
-   "obstacle": "goal_post_pos_y",
    "phase": "shot_free",
-   "min_clearance_mm": 1.182,
-   "t_at_min": 4.43
+   "min_clearance_mm": 3.842,
+   "t_at_min": 4.4295
   }
  ],
  "unexpected_penetrations": [],
@@ -57,8 +51,8 @@
   },
   {
    "obstacle": "goal_net",
-   "t0": 4.4565,
-   "t1": 4.4565
+   "t0": 4.45675,
+   "t1": 4.45675
   }
  ],
  "unexplained_velocity_changes": [],
@@ -122,10 +116,10 @@
   "observed_speed_mm_s": 1583.8,
   "observed_direction_deg": -1.36,
   "clear_window_deg": [
-   -5.15,
+   -8.35,
    -4.0
   ],
-  "direction_used_deg": -4.58,
+  "direction_used_deg": -6.17,
   "direction_rule": "window_centre",
   "model_contact_normal_deg": -0.18,
   "contact_local_mm": [
@@ -134,7 +128,7 @@
   ],
   "part": "stick/blade",
   "spin_speed_at_strike_deg_s": -1305.2,
-  "impulse_minus_normal_deg": -4.4
+  "impulse_minus_normal_deg": -6.0
  },
  "rest": {
   "arc_mm_reading": 207.6,
@@ -146,7 +140,7 @@
  },
  "goal_line": {
   "x_mm": 286.79,
-  "crossing_y_mm": 28.56,
+  "crossing_y_mm": 25.83,
   "inside_mouth_window_y_mm": [
    -28.7,
    29.8
@@ -539,10 +533,10 @@
     37.4
    ],
    "trace_mm": [
-    239.6,
-    32.3
+    239.5,
+    31.0
    ],
-   "residual_mm": 5.1,
+   "residual_mm": 6.5,
    "reading_uncertainty_mm": 2.5
   },
   {
@@ -553,10 +547,10 @@
     36.2
    ],
    "trace_mm": [
-    290.8,
-    28.2
+    290.5,
+    25.4
    ],
-   "residual_mm": 8.2,
+   "residual_mm": 11.0,
    "reading_uncertainty_mm": 6.0
   }
  ]

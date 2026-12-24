@@ -8,8 +8,8 @@
   {
    "obstacle": "E-G",
    "phase": "shot_slide",
-   "min_clearance_mm": 26.444,
-   "t_at_min": 1.04875
+   "min_clearance_mm": 25.574,
+   "t_at_min": 1.051
   },
   {
    "obstacle": "W-C",

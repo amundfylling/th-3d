@@ -71,5 +71,7 @@
    "max_theta_diff": 0.0
   }
  },
- "identical_within_0_01_mm": true
+ "identical_within_0_01_mm": true,
+ "legacy_motion_sha256": "62009ace7b93fdb8df5760a6af7d135d917419e1c97a57970745fc6faad1b367",
+ "legacy_motion_note": "SHA-256 of puck.nodes (JSON.stringify), added 2026-12-23: the trace file was rewritten for the new figure files (asset_refs only), its motion is the one compared here."
 }

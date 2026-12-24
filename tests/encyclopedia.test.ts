@@ -41,7 +41,11 @@ test("encyclopedia: the engine reproduced the hand-built IKV trace exactly (engi
   // the 2026-10-11 contact-normal fix (scripts/shotlib/puck.py) and a different numpy/shapely build each change the
   // v2 port's outcome, because v2 itself only scores with exact inputs (validation/moves/invers-kryssar-velodrom-robustness.json,
   // 1/11). moves/invers-kryssar-velodrom-v3 replaces it; the engine hashes stay in the report as a record.
-  for (const p of ["moves/invers-kryssar-velodrom/move.json", r.legacy_trace]) assert.equal(r.inputs_sha256[p], sha(p), `${p} changed: rebuild the equivalence report`);
+  const move = "moves/invers-kryssar-velodrom/move.json";
+  assert.equal(r.inputs_sha256[move], sha(move), `${move} changed: rebuild the equivalence report`);
+  // the trace file is rewritten when a figure asset changes (asset_refs); what the report compared is the motion
+  const motion = createHash("sha256").update(JSON.stringify(json(r.legacy_trace).puck.nodes)).digest("hex");
+  assert.equal(motion, r.legacy_motion_sha256, `the motion of ${r.legacy_trace} changed: rebuild the equivalence report`);
 });
 
 for (const { dir, spec } of BUILT) {

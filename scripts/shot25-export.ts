@@ -17,7 +17,7 @@ import { shotTimeEvaluator } from "../src/model/shot-pose.ts";
 import type { ShotTrace } from "../src/model/trace.ts";
 
 // browser and GL backend: scripts/video/render-env.ts (--browser/--gl there; REMOTION_BROWSER_EXECUTABLE / REMOTION_GL here)
-const RENDER_ENV = await resolveRenderEnv();
+const RENDER_ENV = await resolveRenderEnv({ fullChromium: true });
 const BROWSER = RENDER_ENV.browserExecutable;
 const GL_LABEL = RENDER_ENV.gl === "swangle" ? "swangle (SwiftShader, CPU)" : `${RENDER_ENV.gl} (WebGL renderer not verified by this script)`;
 const COMPOSITION = "shot25-shovel-17-final";
@@ -49,8 +49,8 @@ type Logged = { frame: number; t: number; figures: Record<string, number[]>; puc
 const parse = (text: string): Logged | null => (text.startsWith("[shot24-state] ") ? (JSON.parse(text.slice(15)) as Logged) : null);
 
 const serveUrl = await bundle({ entryPoint: path.resolve("remotion/index.ts") });
-const browser = await openBrowser("chrome", { browserExecutable: BROWSER, chromiumOptions: RENDER_ENV.chromiumOptions });
-const base = { serveUrl, browserExecutable: BROWSER, chromiumOptions: RENDER_ENV.chromiumOptions, puppeteerInstance: browser };
+const browser = await openBrowser("chrome", { browserExecutable: BROWSER, chromiumOptions: RENDER_ENV.chromiumOptions, chromeMode: RENDER_ENV.chromeMode });
+const base = { serveUrl, browserExecutable: BROWSER, chromiumOptions: RENDER_ENV.chromiumOptions, chromeMode: RENDER_ENV.chromeMode, puppeteerInstance: browser };
 const comp = await selectComposition({ ...base, id: COMPOSITION, inputProps: { overlays: true } });
 const tl = resolveTimeline(spec, trace, comp.fps);
 

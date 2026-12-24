@@ -2,23 +2,23 @@
  "analysis": "Edwall hat-trick goal 3 of 3 (NM26 semi-final game 2, g2-goal4) - sports-analysis video",
  "composition": "analysis-edwall-g2-goal4",
  "versions": {
-  "node": "v22.22.0",
+  "node": "v22.24.0",
   "remotion": "4.0.531",
   "@remotion/three": "4.0.531",
   "three": "0.186.1",
   "@react-three/fiber": "9.4.0",
   "react": "19.2.0",
-  "browser": "chrome-headless-shell Chromium 141.0.7390.37",
-  "gl": "swangle (SwiftShader, CPU)"
+  "browser": "chrome-headless-shell Google Chrome for Testing 159.0.8154.112",
+  "gl": "llvmpipe (WebGL renderer not verified by this script)"
  },
  "model": {
   "geometry_version": "0.6.0",
-  "scene_glb_sha256": "cf0449beee56dc5153eb0526cb1cac1d98e56aa0b2bad8a4367f56a6880b4720"
+  "scene_glb_sha256": "e77c7c90e3702f5cf17f9f15d8731fb08f225d1fd3bc17dc447ecab296b5a9d1"
  },
  "trace": {
   "trace_id": "trace.edwall-g2-goal4.v1",
   "status": "proposed",
-  "sha256": "64f336296d430dc29b129b63336f126ca05e46e94040205af8f0287dce976777"
+  "sha256": "365becd8686ced5717d5d563ae2168493d11148e36f05900fc4fb4ace388f280"
  },
  "analysis_spec": {
   "analysis_id": "analysis.edwall-g2-goal4.v1",
@@ -27,7 +27,7 @@
    "remotion/EdwallAnalysis.tsx",
    "remotion/AnalysisVideo.tsx"
   ],
-  "composition_sha256": "a0034fcf82038cf61665ad6e9a4f389fb285487cee2a68e80be6d0c0d54794c8"
+  "composition_sha256": "d27a99bd3a3a12cde74f123d2e3ef2488bcfa3bf290f1c4dd82f6fd24393f8b6"
  },
  "output": {
   "path": "validation/analysis-edwall-g2-goal4.mp4",
@@ -59,10 +59,10 @@
     "duration": "18.666667"
    }
   },
-  "bytes": 8560075,
-  "megabytes": 8.56,
+  "bytes": 8122812,
+  "megabytes": 8.12,
   "below_25_mb": true,
-  "sha256": "50c09e5bdd3ac561eb6b329263557b8e4dafbc9bfbdfca31f69de60be9e8bbb5"
+  "sha256": "ff577965f45da8f4073b7931e98f520dae15254ca9c62de9a51b04484279ffd1"
  },
  "checks": {
   "frames_logged": 560,
@@ -71,5 +71,5 @@
   "camera_frames_logged": 560,
   "camera_max_diff_vs_track": 0.005
  },
- "render_seconds": 2938
+ "render_seconds": 471
 }

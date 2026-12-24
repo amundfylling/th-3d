@@ -13,12 +13,12 @@
  },
  "model": {
   "geometry_version": "0.6.0",
-  "scene_glb_sha256": "cf0449beee56dc5153eb0526cb1cac1d98e56aa0b2bad8a4367f56a6880b4720"
+  "scene_glb_sha256": "e77c7c90e3702f5cf17f9f15d8731fb08f225d1fd3bc17dc447ecab296b5a9d1"
  },
  "trace": {
   "trace_id": "trace.invers-kryssar-velodrom.v2",
   "status": "proposed",
-  "sha256": "5c1f5bd7a1bd93d26d27f9973b031957109fa1ee129b4044f6f66ffbf7308c6b"
+  "sha256": "916d1359bc191dbcf388b62a73b9196877d1eb1faacb6f87ac9553ba2e93699b"
  },
  "analysis_spec": {
   "analysis_id": "analysis.invers-kryssar-velodrom.v2",
@@ -64,10 +64,10 @@
     "duration": "30.000000"
    }
   },
-  "bytes": 10259546,
-  "megabytes": 10.26,
+  "bytes": 10295214,
+  "megabytes": 10.3,
   "below_25_mb": true,
-  "sha256": "a47f4e165fa542b204060191f8e5919598bca5bf889b53f7e8537df998a33b78"
+  "sha256": "1eb5caa753a997c8e88a263577fa4a029a40b5d382476304797cd70f5cd5dcfb"
  },
  "checks": {
   "frames_logged": 0,
@@ -83,17 +83,17 @@
    "entries_max_readback_diff": 2.84e-14,
    "entries_camera_max_diff_mm": 0.005,
    "stats": {
-    "namespace": "c49ccdc2625402e49d7f523e",
+    "namespace": "dd2f2514a94c540fa0b2f6fc",
     "frames": 900,
     "unique_scene_states": 509,
     "cache_hits": 0,
     "scene_renders": 509,
-    "scene_render_seconds": 240.4,
+    "scene_render_seconds": 210.6,
     "scene_draws": {
      "reuse": 509
     },
     "frames_without_a_new_render": 391,
-    "entries_in_namespace": 1952
+    "entries_in_namespace": 1249
    }
   }
  },
@@ -112,5 +112,5 @@
   "webgl_renderers": [],
   "probe_renderer": "ANGLE (Mesa, llvmpipe (LLVM 20.1.2 256 bits), OpenGL ES 3.2) (Google Inc. (Mesa); WebGL 2.0 (OpenGL ES 3.0 Chromium))"
  },
- "render_seconds": 41
+ "render_seconds": 33
 }

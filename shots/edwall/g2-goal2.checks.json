@@ -8,38 +8,38 @@
   {
    "obstacle": "E-G",
    "phase": "pass_slide",
-   "min_clearance_mm": 20.977,
-   "t_at_min": 0.91225
+   "min_clearance_mm": 24.201,
+   "t_at_min": 0.91625
   },
   {
    "obstacle": "E-G",
    "phase": "shot_slide",
-   "min_clearance_mm": 0.05,
-   "t_at_min": 0.9405
+   "min_clearance_mm": 3.633,
+   "t_at_min": 0.95625
   },
   {
    "obstacle": "E-G",
    "phase": "shovel_carry",
-   "min_clearance_mm": 16.044,
-   "t_at_min": 0.91675
+   "min_clearance_mm": 24.342,
+   "t_at_min": 0.9185
   },
   {
    "obstacle": "W-C",
    "phase": "pass_slide",
-   "min_clearance_mm": 0.147,
-   "t_at_min": 0.91225
+   "min_clearance_mm": 0.058,
+   "t_at_min": 0.91825
   },
   {
    "obstacle": "W-C",
    "phase": "shot_slide",
-   "min_clearance_mm": 0.053,
-   "t_at_min": 0.917
+   "min_clearance_mm": 0.049,
+   "t_at_min": 0.91875
   },
   {
    "obstacle": "W-C",
    "phase": "shovel_carry",
-   "min_clearance_mm": 0.047,
-   "t_at_min": 0.91325
+   "min_clearance_mm": 0.049,
+   "t_at_min": 0.9185
   },
   {
    "obstacle": "W-RW",
@@ -80,20 +80,20 @@
   {
    "obstacle": "goal_cage",
    "phase": "shot_slide",
-   "min_clearance_mm": 4.529,
-   "t_at_min": 0.96675
+   "min_clearance_mm": 6.003,
+   "t_at_min": 0.9835
   },
   {
    "obstacle": "goal_post_pos_y",
    "phase": "in_goal",
-   "min_clearance_mm": 13.622,
-   "t_at_min": 0.98575
+   "min_clearance_mm": 29.529,
+   "t_at_min": 1.02375
   },
   {
    "obstacle": "goal_post_pos_y",
    "phase": "shot_slide",
-   "min_clearance_mm": 2.715,
-   "t_at_min": 0.96925
+   "min_clearance_mm": 4.503,
+   "t_at_min": 0.9835
   }
  ],
  "unexpected_penetrations": [],
@@ -118,21 +118,11 @@
     "contact": "shovel",
     "figure": "W-C",
     "t": [
-     0.9125,
-     0.9125
+     0.9185,
+     0.9185
     ],
     "touches": 1,
-    "peak_impact_mm_s": 468.7
-   },
-   {
-    "contact": "other (E-G)",
-    "figure": "E-G",
-    "t": [
-     0.9405,
-     0.9405
-    ],
-    "touches": 1,
-    "peak_impact_mm_s": 179.3
+    "peak_impact_mm_s": 31.1
    }
   ],
   "carries": [
@@ -157,22 +147,22 @@
    },
    {
     "figure": "W-C",
-    "t_catch": 0.9125,
-    "t_release": 0.91687,
-    "catch_impact_mm_s": 468.7,
-    "relative_speed_mm_s": 1441.9,
+    "t_catch": 0.9185,
+    "t_release": 0.91863,
+    "catch_impact_mm_s": 31.1,
+    "relative_speed_mm_s": 1383.3,
     "local_mm": [
-     9.959,
-     54.097
+     12.784,
+     51.518
     ],
     "part": "stick/blade",
     "pull_check": {
-     "normal_fan_deg": 5.9,
+     "normal_fan_deg": 6.9,
      "friction_angle_deg_assumed": 17.0,
-     "steps_checked": 1,
-     "steps_needing_pull": 1,
-     "share_needing_pull": 1.0,
-     "worst_outside_fan_deg": 156.0
+     "steps_checked": 0,
+     "steps_needing_pull": 0,
+     "share_needing_pull": 0.0,
+     "worst_outside_fan_deg": 0.0
     }
    }
   ],
@@ -183,36 +173,27 @@
   "wall_violations": [],
   "passed": true
  },
- "other_figures_touched": [
-  "E-G"
- ],
+ "other_figures_touched": [],
  "impulses": [
   {
-   "t": 0.9125,
+   "t": 0.9185,
    "figure": "W-C",
    "part": "stick/blade",
-   "impact_mm_s": 468.7,
+   "impact_mm_s": 31.1,
    "dv": null,
    "catch": true
-  },
-  {
-   "t": 0.9405,
-   "figure": "E-G",
-   "part": "skate/body",
-   "impact_mm_s": 179.3,
-   "dv": 268.9
   }
  ],
  "unexplained_velocity_changes": [],
  "unexplained_count": 0,
  "goal_line": {
   "x_mm": 286.79,
-  "crossing_y_mm": 26.83,
+  "crossing_y_mm": 25.26,
   "inside_mouth_window_y_mm": [
    -28.7,
    29.8
   ],
-  "frame": 27722.01,
+  "frame": 27722.53,
   "user_goal_frame": 27723
  },
  "carry_force_check": {
@@ -234,15 +215,15 @@
    {
     "figure": "W-C",
     "t": [
-     0.9125,
-     0.91687
+     0.9185,
+     0.91863
     ],
-    "normal_fan_deg": 5.9,
+    "normal_fan_deg": 6.9,
     "friction_angle_deg_assumed": 17.0,
-    "steps_checked": 1,
-    "steps_needing_pull": 1,
-    "share_needing_pull": 1.0,
-    "worst_outside_fan_deg": 156.0
+    "steps_checked": 0,
+    "steps_needing_pull": 0,
+    "share_needing_pull": 0.0,
+    "worst_outside_fan_deg": 0.0
    }
   ],
   "passed": false
@@ -379,11 +360,11 @@
   "method": "two stages (scripts/edwall-trace.py --fit pass|shot), each a differential-evolution search inside fit.bounds and a Nelder-Mead polish: pass = the passer's rest rotation, lunge and turn against the puck readings (streak weight 0.15) and the slide-rule limits; shot = the shooter's lunge and turns against the goal window, the goal-line target and the slide-rule limits",
   "objective": {
    "pass": 1995.63,
-   "shot": 2005.53
+   "shot": 2000.6
   },
   "evaluations": {
    "pass": 1174,
-   "shot": 1174
+   "shot": 1379
   },
   "values": {
    "rw_theta0": 236.41084,
@@ -394,17 +375,18 @@
    "rw_d_turn": 0.14632,
    "rw_turn_deg": 141.57365,
    "rw_t_release": 0.75871,
-   "wc_t_lunge": 0.79331,
-   "wc_d_lunge": 0.15643,
-   "wc_theta0": 342.65835,
-   "wc_t_turn0": 0.82675,
-   "wc_d_turn0": 0.05468,
-   "wc_turn0_deg": -29.07477,
-   "wc_d_shot": 0.0678,
-   "wc_shot_deg": -7.13013,
-   "wc_t_release": 0.91687,
-   "wc_arc1": 246.29894
-  }
+   "wc_t_lunge": 0.79103,
+   "wc_d_lunge": 0.15377,
+   "wc_theta0": 341.33278,
+   "wc_t_turn0": 0.82795,
+   "wc_d_turn0": 0.0542,
+   "wc_turn0_deg": -12.60916,
+   "wc_d_shot": 0.06703,
+   "wc_shot_deg": -8.44865,
+   "wc_t_release": 0.91863,
+   "wc_arc1": 246.3624
+  },
+  "refit_2026_12_23": "shot refitted from these values by a local random search on the same objective and bounds (seed 3, 205 evaluations), because the old shot line clipped the user's resculpted goalie (-0.45 mm); the pass is unchanged"
  },
  "passed": true
 }

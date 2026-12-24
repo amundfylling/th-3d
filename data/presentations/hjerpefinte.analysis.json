@@ -422,7 +422,7 @@
   "story": "moves/hjerpefinte/story.json",
   "story_sha256": "39c77d6052cbe1f263a17269abd35e0aa04532360d34036fb5cfcad4d669e722",
   "trace": "data/traces/hjerpefinte.trace.json",
-  "trace_sha256": "0e797186cd4782eb356fe70e2fd42508c7ff60932913df0375a80adc43ce5d0d",
+  "trace_sha256": "ea4829d5800cc37edffeab14d18990e27009b5e6a68c1cc7d619d2e4cbe990b1",
   "generator": "scripts/shotlib/presentation.py"
  }
 }

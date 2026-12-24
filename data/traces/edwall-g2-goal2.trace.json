@@ -5,12 +5,12 @@
  "shot": "Edwallskyffel lang (Nygård, NM26 semi-final game 2, g2-goal2): right wing pass from the board, long centre shovel",
  "geometry_version": "0.6.0",
  "asset_refs": {
-  "figure_molds_sha256": "9ee1f7bf4c0ae689d9a9102b987b581e0b8d4b641ac4ce4cb8d6a2fef3b8d4e3",
-  "skater_glb_sha256": "ae8f98b51123c8680b4d3ff1eeeb5e9eea5f195234a4320ed68408f2a8b49e30",
-  "goalie_glb_sha256": "76312ad5760356e66e8481855f07c6c3b2555a0a348dbe018c5137384c65d929",
+  "figure_molds_sha256": "65c12c4d6ef2460901dea4fb029587a4250b72747115c0be309a1d6e4cd738f1",
+  "skater_glb_sha256": "f5caa45c8903195438b67db00f5c721f903cb0d07509573b8164f88a21ab7dff",
+  "goalie_glb_sha256": "1d4e74ca12d60961542f431ec9056dfc925bbdd8a8baddec60109d46d6b0e279",
   "skater_scale_k": 1.19154,
-  "goalie_scale_k": 1.1421889791935147,
-  "git_commit": "9c91184e4a3693c6debf9c0e00d5501a8dd903d9"
+  "goalie_scale_k": 1.14219,
+  "git_commit": "2929e82cf45363ecd55090a63d4d1a77a8806da9"
  },
  "source": {
   "description": "NM26 broadcast (data/games/nm26-semifinal/config.json video), game 2; user goal label g2-goal2",
@@ -1512,482 +1512,476 @@
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.79331,
+     "t": 0.79103,
      "arc_mm": 7.3,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.79532,
-     "arc_mm": 7.3049,
+     "t": 0.79303,
+     "arc_mm": 7.3051,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.79732,
-     "arc_mm": 7.3388,
+     "t": 0.79502,
+     "arc_mm": 7.3403,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.79933,
-     "arc_mm": 7.4283,
+     "t": 0.79702,
+     "arc_mm": 7.4333,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.80133,
-     "arc_mm": 7.598,
+     "t": 0.79902,
+     "arc_mm": 7.6096,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.80334,
-     "arc_mm": 7.8706,
+     "t": 0.80102,
+     "arc_mm": 7.8925,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.80534,
-     "arc_mm": 8.2662,
+     "t": 0.80301,
+     "arc_mm": 8.303,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.80735,
-     "arc_mm": 8.8033,
+     "t": 0.80501,
+     "arc_mm": 8.8601,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.80935,
-     "arc_mm": 9.4982,
+     "t": 0.80701,
+     "arc_mm": 9.5806,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.81136,
-     "arc_mm": 10.3653,
+     "t": 0.809,
+     "arc_mm": 10.4794,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.81337,
-     "arc_mm": 11.4175,
+     "t": 0.811,
+     "arc_mm": 11.5694,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.81537,
-     "arc_mm": 12.6653,
+     "t": 0.813,
+     "arc_mm": 12.8616,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.81738,
-     "arc_mm": 14.118,
+     "t": 0.81499,
+     "arc_mm": 14.3652,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.81938,
-     "arc_mm": 15.783,
+     "t": 0.81699,
+     "arc_mm": 16.0878,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.82139,
-     "arc_mm": 17.6661,
+     "t": 0.81899,
+     "arc_mm": 18.0351,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.82339,
-     "arc_mm": 19.7716,
+     "t": 0.82099,
+     "arc_mm": 20.2113,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.8254,
-     "arc_mm": 22.1022,
+     "t": 0.82298,
+     "arc_mm": 22.619,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.8274,
-     "arc_mm": 24.6594,
+     "t": 0.82498,
+     "arc_mm": 25.2593,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.82941,
-     "arc_mm": 27.4431,
+     "t": 0.82698,
+     "arc_mm": 28.1319,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.83141,
-     "arc_mm": 30.452,
+     "t": 0.82897,
+     "arc_mm": 31.2352,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.83342,
-     "arc_mm": 33.6835,
+     "t": 0.83097,
+     "arc_mm": 34.5661,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.83543,
-     "arc_mm": 37.1338,
+     "t": 0.83297,
+     "arc_mm": 38.1204,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.83743,
-     "arc_mm": 40.7981,
+     "t": 0.83496,
+     "arc_mm": 41.8927,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.83944,
-     "arc_mm": 44.6704,
+     "t": 0.83696,
+     "arc_mm": 45.8766,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.84144,
-     "arc_mm": 48.7436,
+     "t": 0.83896,
+     "arc_mm": 50.0644,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.84345,
-     "arc_mm": 53.0098,
+     "t": 0.84096,
+     "arc_mm": 54.4475,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.84545,
-     "arc_mm": 57.4603,
+     "t": 0.84295,
+     "arc_mm": 59.0167,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.84746,
-     "arc_mm": 62.0852,
+     "t": 0.84495,
+     "arc_mm": 63.7614,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.84946,
-     "arc_mm": 66.8743,
+     "t": 0.84695,
+     "arc_mm": 68.6706,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.85147,
-     "arc_mm": 71.8163,
+     "t": 0.84894,
+     "arc_mm": 73.7324,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.85348,
-     "arc_mm": 76.8994,
+     "t": 0.85094,
+     "arc_mm": 78.9344,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.85548,
-     "arc_mm": 82.1112,
+     "t": 0.85294,
+     "arc_mm": 84.2633,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.85749,
-     "arc_mm": 87.4387,
+     "t": 0.85493,
+     "arc_mm": 89.7055,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.85949,
-     "arc_mm": 92.8685,
+     "t": 0.85693,
+     "arc_mm": 95.2469,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.8615,
-     "arc_mm": 98.3869,
+     "t": 0.85893,
+     "arc_mm": 100.8728,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.8635,
-     "arc_mm": 103.9795,
+     "t": 0.86093,
+     "arc_mm": 106.5685,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.86551,
-     "arc_mm": 109.6318,
+     "t": 0.86292,
+     "arc_mm": 112.3187,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.86751,
-     "arc_mm": 115.3293,
+     "t": 0.86492,
+     "arc_mm": 118.108,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.86952,
-     "arc_mm": 121.0568,
+     "t": 0.86692,
+     "arc_mm": 123.9209,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.87152,
-     "arc_mm": 126.7995,
+     "t": 0.86891,
+     "arc_mm": 129.7415,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.87353,
-     "arc_mm": 132.5421,
+     "t": 0.87091,
+     "arc_mm": 135.5544,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.87554,
-     "arc_mm": 138.2697,
+     "t": 0.87291,
+     "arc_mm": 141.3437,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.87754,
-     "arc_mm": 143.9671,
+     "t": 0.8749,
+     "arc_mm": 147.0939,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.87955,
-     "arc_mm": 149.6195,
+     "t": 0.8769,
+     "arc_mm": 152.7896,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.88155,
-     "arc_mm": 155.2121,
+     "t": 0.8789,
+     "arc_mm": 158.4155,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.88356,
-     "arc_mm": 160.7304,
+     "t": 0.8809,
+     "arc_mm": 163.9569,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.88556,
-     "arc_mm": 166.1603,
+     "t": 0.88289,
+     "arc_mm": 169.3991,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.88757,
-     "arc_mm": 171.4878,
+     "t": 0.88489,
+     "arc_mm": 174.728,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.88957,
-     "arc_mm": 176.6996,
+     "t": 0.88689,
+     "arc_mm": 179.93,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.89158,
-     "arc_mm": 181.7827,
+     "t": 0.88888,
+     "arc_mm": 184.9918,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.89359,
-     "arc_mm": 186.7246,
+     "t": 0.89088,
+     "arc_mm": 189.901,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.89559,
-     "arc_mm": 191.5137,
+     "t": 0.89288,
+     "arc_mm": 194.6457,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.8976,
-     "arc_mm": 196.1387,
+     "t": 0.89487,
+     "arc_mm": 199.2149,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.8996,
-     "arc_mm": 200.5891,
+     "t": 0.89687,
+     "arc_mm": 203.598,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.90161,
-     "arc_mm": 204.8554,
+     "t": 0.89887,
+     "arc_mm": 207.7858,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.90361,
-     "arc_mm": 208.9286,
+     "t": 0.90087,
+     "arc_mm": 211.7697,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.90562,
-     "arc_mm": 212.8008,
+     "t": 0.90286,
+     "arc_mm": 215.542,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.90762,
-     "arc_mm": 216.4651,
+     "t": 0.90486,
+     "arc_mm": 219.0963,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.90963,
-     "arc_mm": 219.9154,
+     "t": 0.90686,
+     "arc_mm": 222.4272,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.91164,
-     "arc_mm": 223.1469,
+     "t": 0.90885,
+     "arc_mm": 225.5305,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.91364,
-     "arc_mm": 226.1558,
+     "t": 0.91085,
+     "arc_mm": 228.4031,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.91565,
-     "arc_mm": 228.9395,
+     "t": 0.91285,
+     "arc_mm": 231.0434,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.91765,
-     "arc_mm": 231.4967,
+     "t": 0.91484,
+     "arc_mm": 233.4511,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.91966,
-     "arc_mm": 233.8274,
+     "t": 0.91684,
+     "arc_mm": 235.6273,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.92166,
-     "arc_mm": 235.9329,
+     "t": 0.91884,
+     "arc_mm": 237.5746,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.92367,
-     "arc_mm": 237.816,
+     "t": 0.92084,
+     "arc_mm": 239.2972,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.92567,
-     "arc_mm": 239.4809,
+     "t": 0.92283,
+     "arc_mm": 240.8008,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.92768,
-     "arc_mm": 240.9336,
+     "t": 0.92483,
+     "arc_mm": 242.093,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.92968,
-     "arc_mm": 242.1815,
+     "t": 0.92683,
+     "arc_mm": 243.183,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.93169,
-     "arc_mm": 243.2336,
+     "t": 0.92882,
+     "arc_mm": 244.0818,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.9337,
-     "arc_mm": 244.1008,
+     "t": 0.93082,
+     "arc_mm": 244.8023,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.9357,
-     "arc_mm": 244.7957,
+     "t": 0.93282,
+     "arc_mm": 245.3594,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.93771,
-     "arc_mm": 245.3328,
+     "t": 0.93481,
+     "arc_mm": 245.7699,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.93971,
-     "arc_mm": 245.7284,
+     "t": 0.93681,
+     "arc_mm": 246.0528,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.94172,
-     "arc_mm": 246.0009,
+     "t": 0.93881,
+     "arc_mm": 246.2291,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.94372,
-     "arc_mm": 246.1707,
+     "t": 0.94081,
+     "arc_mm": 246.3221,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.94573,
-     "arc_mm": 246.2602,
+     "t": 0.9428,
+     "arc_mm": 246.3573,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
-     "t": 0.94773,
-     "arc_mm": 246.294,
-     "sigma_mm": null,
-     "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
-    },
-    {
-     "t": 0.94974,
-     "arc_mm": 246.2989,
+     "t": 0.9448,
+     "arc_mm": 246.3624,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     },
     {
      "t": 1.4,
-     "arc_mm": 246.2989,
+     "arc_mm": 246.3624,
      "sigma_mm": null,
      "source": "designed: lunge from the back to the front of the slot (smootherstep, stops at the travel stop)"
     }
@@ -1995,385 +1989,385 @@
    "theta_keyframes": [
     {
      "t": 0.0,
-     "theta_deg": 342.6583,
+     "theta_deg": 341.3328,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.82675,
-     "theta_deg": 342.6583,
+     "t": 0.82795,
+     "theta_deg": 341.3328,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.82878,
-     "theta_deg": 342.6444,
+     "t": 0.82996,
+     "theta_deg": 341.3267,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.8308,
-     "theta_deg": 342.5529,
+     "t": 0.83196,
+     "theta_deg": 341.2871,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.83283,
-     "theta_deg": 342.323,
+     "t": 0.83397,
+     "theta_deg": 341.1874,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.83485,
-     "theta_deg": 341.9106,
+     "t": 0.83598,
+     "theta_deg": 341.0085,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.83688,
-     "theta_deg": 341.2868,
+     "t": 0.83799,
+     "theta_deg": 340.738,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.8389,
-     "theta_deg": 340.4367,
+     "t": 0.83999,
+     "theta_deg": 340.3693,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.84093,
-     "theta_deg": 339.3577,
+     "t": 0.842,
+     "theta_deg": 339.9014,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.84295,
-     "theta_deg": 338.0583,
+     "t": 0.84401,
+     "theta_deg": 339.3378,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.84498,
-     "theta_deg": 336.5562,
+     "t": 0.84602,
+     "theta_deg": 338.6864,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.847,
-     "theta_deg": 334.8775,
+     "t": 0.84802,
+     "theta_deg": 337.9584,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.84903,
-     "theta_deg": 333.0545,
+     "t": 0.85003,
+     "theta_deg": 337.1678,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.85105,
-     "theta_deg": 331.1248,
+     "t": 0.85204,
+     "theta_deg": 336.3309,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.85308,
-     "theta_deg": 329.1296,
+     "t": 0.85405,
+     "theta_deg": 335.4656,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.8551,
-     "theta_deg": 327.1123,
+     "t": 0.85605,
+     "theta_deg": 334.5908,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.85713,
-     "theta_deg": 325.1172,
+     "t": 0.85806,
+     "theta_deg": 333.7255,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.85915,
-     "theta_deg": 323.1875,
+     "t": 0.86007,
+     "theta_deg": 332.8886,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.86118,
-     "theta_deg": 321.3645,
+     "t": 0.86208,
+     "theta_deg": 332.098,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.8632,
-     "theta_deg": 319.6857,
+     "t": 0.86408,
+     "theta_deg": 331.37,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.86523,
-     "theta_deg": 318.1836,
+     "t": 0.86609,
+     "theta_deg": 330.7186,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.86725,
-     "theta_deg": 316.8842,
+     "t": 0.8681,
+     "theta_deg": 330.155,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.86928,
-     "theta_deg": 315.8052,
+     "t": 0.87011,
+     "theta_deg": 329.6871,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.8713,
-     "theta_deg": 314.9551,
+     "t": 0.87211,
+     "theta_deg": 329.3184,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.87333,
-     "theta_deg": 314.3313,
+     "t": 0.87412,
+     "theta_deg": 329.0479,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.87535,
-     "theta_deg": 313.9189,
+     "t": 0.87613,
+     "theta_deg": 328.869,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.87738,
-     "theta_deg": 313.689,
+     "t": 0.87814,
+     "theta_deg": 328.7693,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.8794,
-     "theta_deg": 313.5975,
+     "t": 0.88014,
+     "theta_deg": 328.7297,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.88143,
-     "theta_deg": 313.5836,
+     "t": 0.88215,
+     "theta_deg": 328.7236,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.88342,
-     "theta_deg": 313.5818,
+     "t": 0.88412,
+     "theta_deg": 328.7216,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.88542,
-     "theta_deg": 313.5703,
+     "t": 0.88609,
+     "theta_deg": 328.7079,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.88741,
-     "theta_deg": 313.5409,
+     "t": 0.88806,
+     "theta_deg": 328.673,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.88941,
-     "theta_deg": 313.487,
+     "t": 0.89004,
+     "theta_deg": 328.6092,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.8914,
-     "theta_deg": 313.4039,
+     "t": 0.89201,
+     "theta_deg": 328.5107,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.89339,
-     "theta_deg": 313.2881,
+     "t": 0.89398,
+     "theta_deg": 328.3735,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.89539,
-     "theta_deg": 313.1377,
+     "t": 0.89595,
+     "theta_deg": 328.1953,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.89738,
-     "theta_deg": 312.9517,
+     "t": 0.89792,
+     "theta_deg": 327.9749,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.89938,
-     "theta_deg": 312.7306,
+     "t": 0.89989,
+     "theta_deg": 327.7129,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.90137,
-     "theta_deg": 312.4757,
+     "t": 0.90186,
+     "theta_deg": 327.4108,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.90337,
-     "theta_deg": 312.1891,
+     "t": 0.90384,
+     "theta_deg": 327.0713,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.90536,
-     "theta_deg": 311.8741,
+     "t": 0.90581,
+     "theta_deg": 326.698,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.90735,
-     "theta_deg": 311.5343,
+     "t": 0.90778,
+     "theta_deg": 326.2953,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.90935,
-     "theta_deg": 311.1739,
+     "t": 0.90975,
+     "theta_deg": 325.8683,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.91134,
-     "theta_deg": 310.7977,
+     "t": 0.91172,
+     "theta_deg": 325.4226,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.91334,
-     "theta_deg": 310.4108,
+     "t": 0.91369,
+     "theta_deg": 324.9641,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.91533,
-     "theta_deg": 310.0185,
+     "t": 0.91566,
+     "theta_deg": 324.4993,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.91732,
-     "theta_deg": 309.6262,
+     "t": 0.91764,
+     "theta_deg": 324.0345,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.91932,
-     "theta_deg": 309.2393,
+     "t": 0.91961,
+     "theta_deg": 323.576,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.92131,
-     "theta_deg": 308.8632,
+     "t": 0.92158,
+     "theta_deg": 323.1303,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.92331,
-     "theta_deg": 308.5028,
+     "t": 0.92355,
+     "theta_deg": 322.7033,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.9253,
-     "theta_deg": 308.1629,
+     "t": 0.92552,
+     "theta_deg": 322.3006,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.92729,
-     "theta_deg": 307.8479,
+     "t": 0.92749,
+     "theta_deg": 321.9273,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.92929,
-     "theta_deg": 307.5614,
+     "t": 0.92947,
+     "theta_deg": 321.5878,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.93128,
-     "theta_deg": 307.3064,
+     "t": 0.93144,
+     "theta_deg": 321.2857,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.93328,
-     "theta_deg": 307.0853,
+     "t": 0.93341,
+     "theta_deg": 321.0237,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.93527,
-     "theta_deg": 306.8993,
+     "t": 0.93538,
+     "theta_deg": 320.8033,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.93727,
-     "theta_deg": 306.7489,
+     "t": 0.93735,
+     "theta_deg": 320.625,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.93926,
-     "theta_deg": 306.6331,
+     "t": 0.93932,
+     "theta_deg": 320.4879,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.94125,
-     "theta_deg": 306.55,
+     "t": 0.94129,
+     "theta_deg": 320.3894,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.94325,
-     "theta_deg": 306.4962,
+     "t": 0.94327,
+     "theta_deg": 320.3256,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
      "t": 0.94524,
-     "theta_deg": 306.4667,
+     "theta_deg": 320.2907,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.94724,
-     "theta_deg": 306.4552,
+     "t": 0.94721,
+     "theta_deg": 320.277,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
-     "t": 0.94923,
-     "theta_deg": 306.4534,
+     "t": 0.94918,
+     "theta_deg": 320.275,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     },
     {
      "t": 1.4,
-     "theta_deg": 306.4534,
+     "theta_deg": 320.275,
      "sigma_deg": null,
      "source": "designed: turn to meet the pass, then the shovel turn (smootherstep), fitted"
     }
@@ -18615,5858 +18609,5858 @@
    },
    {
     "t": 0.9125,
-    "x_mm": 213.1933,
-    "y_mm": 20.8149,
-    "phase": "shovel_carry"
+    "x_mm": 213.1505,
+    "y_mm": 20.81,
+    "phase": "pass_slide"
    },
    {
     "t": 0.913,
-    "x_mm": 213.9845,
-    "y_mm": 20.8283,
-    "phase": "shovel_carry"
+    "x_mm": 213.6422,
+    "y_mm": 21.4757,
+    "phase": "pass_slide"
    },
    {
     "t": 0.9135,
-    "x_mm": 214.7606,
-    "y_mm": 20.8365,
-    "phase": "shovel_carry"
+    "x_mm": 214.1337,
+    "y_mm": 22.1411,
+    "phase": "pass_slide"
    },
    {
     "t": 0.914,
-    "x_mm": 215.5206,
-    "y_mm": 20.8415,
-    "phase": "shovel_carry"
+    "x_mm": 214.6251,
+    "y_mm": 22.8064,
+    "phase": "pass_slide"
    },
    {
     "t": 0.9145,
-    "x_mm": 216.2658,
-    "y_mm": 20.8446,
-    "phase": "shovel_carry"
+    "x_mm": 215.1164,
+    "y_mm": 23.4714,
+    "phase": "pass_slide"
    },
    {
     "t": 0.915,
-    "x_mm": 216.997,
-    "y_mm": 20.8455,
-    "phase": "shovel_carry"
+    "x_mm": 215.6075,
+    "y_mm": 24.1363,
+    "phase": "pass_slide"
    },
    {
     "t": 0.9155,
-    "x_mm": 217.7143,
-    "y_mm": 20.8447,
-    "phase": "shovel_carry"
+    "x_mm": 216.0985,
+    "y_mm": 24.801,
+    "phase": "pass_slide"
    },
    {
     "t": 0.916,
-    "x_mm": 218.419,
-    "y_mm": 20.8423,
-    "phase": "shovel_carry"
+    "x_mm": 216.5893,
+    "y_mm": 25.4655,
+    "phase": "pass_slide"
    },
    {
     "t": 0.9165,
-    "x_mm": 219.1125,
-    "y_mm": 20.8338,
-    "phase": "shovel_carry"
+    "x_mm": 217.08,
+    "y_mm": 26.1298,
+    "phase": "pass_slide"
    },
    {
     "t": 0.917,
-    "x_mm": 219.7962,
-    "y_mm": 20.8229,
-    "phase": "shot_slide"
+    "x_mm": 217.5706,
+    "y_mm": 26.794,
+    "phase": "pass_slide"
    },
    {
     "t": 0.9175,
-    "x_mm": 220.4797,
-    "y_mm": 20.812,
-    "phase": "shot_slide"
+    "x_mm": 218.061,
+    "y_mm": 27.4579,
+    "phase": "pass_slide"
    },
    {
     "t": 0.918,
-    "x_mm": 221.1629,
-    "y_mm": 20.8011,
-    "phase": "shot_slide"
+    "x_mm": 218.5513,
+    "y_mm": 28.1217,
+    "phase": "pass_slide"
    },
    {
     "t": 0.9185,
-    "x_mm": 221.8459,
-    "y_mm": 20.7902,
-    "phase": "shot_slide"
+    "x_mm": 219.0461,
+    "y_mm": 28.7855,
+    "phase": "shovel_carry"
    },
    {
     "t": 0.919,
-    "x_mm": 222.5287,
-    "y_mm": 20.7793,
+    "x_mm": 219.5757,
+    "y_mm": 28.758,
     "phase": "shot_slide"
    },
    {
     "t": 0.9195,
-    "x_mm": 223.2112,
-    "y_mm": 20.7684,
+    "x_mm": 220.1052,
+    "y_mm": 28.7306,
     "phase": "shot_slide"
    },
    {
     "t": 0.92,
-    "x_mm": 223.8935,
-    "y_mm": 20.7576,
+    "x_mm": 220.6344,
+    "y_mm": 28.7031,
     "phase": "shot_slide"
    },
    {
     "t": 0.9205,
-    "x_mm": 224.5756,
-    "y_mm": 20.7467,
+    "x_mm": 221.1634,
+    "y_mm": 28.6757,
     "phase": "shot_slide"
    },
    {
     "t": 0.921,
-    "x_mm": 225.2574,
-    "y_mm": 20.7358,
+    "x_mm": 221.6921,
+    "y_mm": 28.6483,
     "phase": "shot_slide"
    },
    {
     "t": 0.9215,
-    "x_mm": 225.939,
-    "y_mm": 20.7249,
+    "x_mm": 222.2206,
+    "y_mm": 28.6209,
     "phase": "shot_slide"
    },
    {
     "t": 0.922,
-    "x_mm": 226.6204,
-    "y_mm": 20.7141,
+    "x_mm": 222.7489,
+    "y_mm": 28.5935,
     "phase": "shot_slide"
    },
    {
     "t": 0.9225,
-    "x_mm": 227.3016,
-    "y_mm": 20.7032,
+    "x_mm": 223.2769,
+    "y_mm": 28.5661,
     "phase": "shot_slide"
    },
    {
     "t": 0.923,
-    "x_mm": 227.9825,
-    "y_mm": 20.6924,
+    "x_mm": 223.8047,
+    "y_mm": 28.5387,
     "phase": "shot_slide"
    },
    {
     "t": 0.9235,
-    "x_mm": 228.6632,
-    "y_mm": 20.6815,
+    "x_mm": 224.3323,
+    "y_mm": 28.5113,
     "phase": "shot_slide"
    },
    {
     "t": 0.924,
-    "x_mm": 229.3436,
-    "y_mm": 20.6706,
+    "x_mm": 224.8597,
+    "y_mm": 28.484,
     "phase": "shot_slide"
    },
    {
     "t": 0.9245,
-    "x_mm": 230.0239,
-    "y_mm": 20.6598,
+    "x_mm": 225.3868,
+    "y_mm": 28.4567,
     "phase": "shot_slide"
    },
    {
     "t": 0.925,
-    "x_mm": 230.7039,
-    "y_mm": 20.649,
+    "x_mm": 225.9137,
+    "y_mm": 28.4293,
     "phase": "shot_slide"
    },
    {
     "t": 0.9255,
-    "x_mm": 231.3836,
-    "y_mm": 20.6381,
+    "x_mm": 226.4403,
+    "y_mm": 28.402,
     "phase": "shot_slide"
    },
    {
     "t": 0.926,
-    "x_mm": 232.0631,
-    "y_mm": 20.6273,
+    "x_mm": 226.9668,
+    "y_mm": 28.3747,
     "phase": "shot_slide"
    },
    {
     "t": 0.9265,
-    "x_mm": 232.7424,
-    "y_mm": 20.6164,
+    "x_mm": 227.493,
+    "y_mm": 28.3474,
     "phase": "shot_slide"
    },
    {
     "t": 0.927,
-    "x_mm": 233.4215,
-    "y_mm": 20.6056,
+    "x_mm": 228.0189,
+    "y_mm": 28.3202,
     "phase": "shot_slide"
    },
    {
     "t": 0.9275,
-    "x_mm": 234.1003,
-    "y_mm": 20.5948,
+    "x_mm": 228.5447,
+    "y_mm": 28.2929,
     "phase": "shot_slide"
    },
    {
     "t": 0.928,
-    "x_mm": 234.7789,
-    "y_mm": 20.584,
+    "x_mm": 229.0702,
+    "y_mm": 28.2656,
     "phase": "shot_slide"
    },
    {
     "t": 0.9285,
-    "x_mm": 235.4573,
-    "y_mm": 20.5731,
+    "x_mm": 229.5954,
+    "y_mm": 28.2384,
     "phase": "shot_slide"
    },
    {
     "t": 0.929,
-    "x_mm": 236.1355,
-    "y_mm": 20.5623,
+    "x_mm": 230.1205,
+    "y_mm": 28.2112,
     "phase": "shot_slide"
    },
    {
     "t": 0.9295,
-    "x_mm": 236.8134,
-    "y_mm": 20.5515,
+    "x_mm": 230.6453,
+    "y_mm": 28.184,
     "phase": "shot_slide"
    },
    {
     "t": 0.93,
-    "x_mm": 237.4911,
-    "y_mm": 20.5407,
+    "x_mm": 231.1699,
+    "y_mm": 28.1568,
     "phase": "shot_slide"
    },
    {
     "t": 0.9305,
-    "x_mm": 238.1685,
-    "y_mm": 20.5299,
+    "x_mm": 231.6942,
+    "y_mm": 28.1296,
     "phase": "shot_slide"
    },
    {
     "t": 0.931,
-    "x_mm": 238.8457,
-    "y_mm": 20.5191,
+    "x_mm": 232.2183,
+    "y_mm": 28.1024,
     "phase": "shot_slide"
    },
    {
     "t": 0.9315,
-    "x_mm": 239.5227,
-    "y_mm": 20.5083,
+    "x_mm": 232.7422,
+    "y_mm": 28.0752,
     "phase": "shot_slide"
    },
    {
     "t": 0.932,
-    "x_mm": 240.1994,
-    "y_mm": 20.4975,
+    "x_mm": 233.2659,
+    "y_mm": 28.0481,
     "phase": "shot_slide"
    },
    {
     "t": 0.9325,
-    "x_mm": 240.876,
-    "y_mm": 20.4867,
+    "x_mm": 233.7893,
+    "y_mm": 28.0209,
     "phase": "shot_slide"
    },
    {
     "t": 0.933,
-    "x_mm": 241.5523,
-    "y_mm": 20.4759,
+    "x_mm": 234.3125,
+    "y_mm": 27.9938,
     "phase": "shot_slide"
    },
    {
     "t": 0.9335,
-    "x_mm": 242.2283,
-    "y_mm": 20.4652,
+    "x_mm": 234.8354,
+    "y_mm": 27.9667,
     "phase": "shot_slide"
    },
    {
     "t": 0.934,
-    "x_mm": 242.9041,
-    "y_mm": 20.4544,
+    "x_mm": 235.3582,
+    "y_mm": 27.9396,
     "phase": "shot_slide"
    },
    {
     "t": 0.9345,
-    "x_mm": 243.5797,
-    "y_mm": 20.4436,
+    "x_mm": 235.8807,
+    "y_mm": 27.9125,
     "phase": "shot_slide"
    },
    {
     "t": 0.935,
-    "x_mm": 244.2551,
-    "y_mm": 20.4328,
+    "x_mm": 236.4029,
+    "y_mm": 27.8854,
     "phase": "shot_slide"
    },
    {
     "t": 0.9355,
-    "x_mm": 244.9302,
-    "y_mm": 20.4221,
+    "x_mm": 236.925,
+    "y_mm": 27.8583,
     "phase": "shot_slide"
    },
    {
     "t": 0.936,
-    "x_mm": 245.6051,
-    "y_mm": 20.4113,
+    "x_mm": 237.4468,
+    "y_mm": 27.8313,
     "phase": "shot_slide"
    },
    {
     "t": 0.9365,
-    "x_mm": 246.2798,
-    "y_mm": 20.4006,
+    "x_mm": 237.9683,
+    "y_mm": 27.8042,
     "phase": "shot_slide"
    },
    {
     "t": 0.937,
-    "x_mm": 246.9542,
-    "y_mm": 20.3898,
+    "x_mm": 238.4897,
+    "y_mm": 27.7772,
     "phase": "shot_slide"
    },
    {
     "t": 0.9375,
-    "x_mm": 247.6284,
-    "y_mm": 20.379,
+    "x_mm": 239.0108,
+    "y_mm": 27.7501,
     "phase": "shot_slide"
    },
    {
     "t": 0.938,
-    "x_mm": 248.3024,
-    "y_mm": 20.3683,
+    "x_mm": 239.5317,
+    "y_mm": 27.7231,
     "phase": "shot_slide"
    },
    {
     "t": 0.9385,
-    "x_mm": 248.9762,
-    "y_mm": 20.3576,
+    "x_mm": 240.0523,
+    "y_mm": 27.6961,
     "phase": "shot_slide"
    },
    {
     "t": 0.939,
-    "x_mm": 249.6497,
-    "y_mm": 20.3468,
+    "x_mm": 240.5727,
+    "y_mm": 27.6691,
     "phase": "shot_slide"
    },
    {
     "t": 0.9395,
-    "x_mm": 250.3229,
-    "y_mm": 20.3361,
+    "x_mm": 241.0929,
+    "y_mm": 27.6422,
     "phase": "shot_slide"
    },
    {
     "t": 0.94,
-    "x_mm": 250.996,
-    "y_mm": 20.3253,
+    "x_mm": 241.6129,
+    "y_mm": 27.6152,
     "phase": "shot_slide"
    },
    {
     "t": 0.9405,
-    "x_mm": 251.6687,
-    "y_mm": 20.3345,
+    "x_mm": 242.1326,
+    "y_mm": 27.5883,
     "phase": "shot_slide"
    },
    {
     "t": 0.941,
-    "x_mm": 252.3405,
-    "y_mm": 20.4582,
+    "x_mm": 242.6521,
+    "y_mm": 27.5613,
     "phase": "shot_slide"
    },
    {
     "t": 0.9415,
-    "x_mm": 253.012,
-    "y_mm": 20.5818,
+    "x_mm": 243.1713,
+    "y_mm": 27.5344,
     "phase": "shot_slide"
    },
    {
     "t": 0.942,
-    "x_mm": 253.6834,
-    "y_mm": 20.7054,
+    "x_mm": 243.6904,
+    "y_mm": 27.5075,
     "phase": "shot_slide"
    },
    {
     "t": 0.9425,
-    "x_mm": 254.3545,
-    "y_mm": 20.829,
+    "x_mm": 244.2092,
+    "y_mm": 27.4806,
     "phase": "shot_slide"
    },
    {
     "t": 0.943,
-    "x_mm": 255.0254,
-    "y_mm": 20.9525,
+    "x_mm": 244.7277,
+    "y_mm": 27.4537,
     "phase": "shot_slide"
    },
    {
     "t": 0.9435,
-    "x_mm": 255.696,
-    "y_mm": 21.076,
+    "x_mm": 245.2461,
+    "y_mm": 27.4268,
     "phase": "shot_slide"
    },
    {
     "t": 0.944,
-    "x_mm": 256.3664,
-    "y_mm": 21.1994,
+    "x_mm": 245.7642,
+    "y_mm": 27.3999,
     "phase": "shot_slide"
    },
    {
     "t": 0.9445,
-    "x_mm": 257.0366,
-    "y_mm": 21.3228,
+    "x_mm": 246.282,
+    "y_mm": 27.3731,
     "phase": "shot_slide"
    },
    {
     "t": 0.945,
-    "x_mm": 257.7066,
-    "y_mm": 21.4461,
+    "x_mm": 246.7997,
+    "y_mm": 27.3462,
     "phase": "shot_slide"
    },
    {
     "t": 0.9455,
-    "x_mm": 258.3763,
-    "y_mm": 21.5695,
+    "x_mm": 247.3171,
+    "y_mm": 27.3194,
     "phase": "shot_slide"
    },
    {
     "t": 0.946,
-    "x_mm": 259.0459,
-    "y_mm": 21.6927,
+    "x_mm": 247.8343,
+    "y_mm": 27.2926,
     "phase": "shot_slide"
    },
    {
     "t": 0.9465,
-    "x_mm": 259.7151,
-    "y_mm": 21.8159,
+    "x_mm": 248.3512,
+    "y_mm": 27.2658,
     "phase": "shot_slide"
    },
    {
     "t": 0.947,
-    "x_mm": 260.3842,
-    "y_mm": 21.9391,
+    "x_mm": 248.8679,
+    "y_mm": 27.239,
     "phase": "shot_slide"
    },
    {
     "t": 0.9475,
-    "x_mm": 261.053,
-    "y_mm": 22.0623,
+    "x_mm": 249.3844,
+    "y_mm": 27.2122,
     "phase": "shot_slide"
    },
    {
     "t": 0.948,
-    "x_mm": 261.7216,
-    "y_mm": 22.1854,
+    "x_mm": 249.9007,
+    "y_mm": 27.1854,
     "phase": "shot_slide"
    },
    {
     "t": 0.9485,
-    "x_mm": 262.39,
-    "y_mm": 22.3084,
+    "x_mm": 250.4167,
+    "y_mm": 27.1587,
     "phase": "shot_slide"
    },
    {
     "t": 0.949,
-    "x_mm": 263.0582,
-    "y_mm": 22.4315,
+    "x_mm": 250.9325,
+    "y_mm": 27.1319,
     "phase": "shot_slide"
    },
    {
     "t": 0.9495,
-    "x_mm": 263.7261,
-    "y_mm": 22.5544,
+    "x_mm": 251.448,
+    "y_mm": 27.1052,
     "phase": "shot_slide"
    },
    {
     "t": 0.95,
-    "x_mm": 264.3938,
-    "y_mm": 22.6774,
+    "x_mm": 251.9634,
+    "y_mm": 27.0785,
     "phase": "shot_slide"
    },
    {
     "t": 0.9505,
-    "x_mm": 265.0612,
-    "y_mm": 22.8003,
+    "x_mm": 252.4785,
+    "y_mm": 27.0517,
     "phase": "shot_slide"
    },
    {
     "t": 0.951,
-    "x_mm": 265.7285,
-    "y_mm": 22.9231,
+    "x_mm": 252.9933,
+    "y_mm": 27.025,
     "phase": "shot_slide"
    },
    {
     "t": 0.9515,
-    "x_mm": 266.3955,
-    "y_mm": 23.0459,
+    "x_mm": 253.508,
+    "y_mm": 26.9984,
     "phase": "shot_slide"
    },
    {
     "t": 0.952,
-    "x_mm": 267.0622,
-    "y_mm": 23.1687,
+    "x_mm": 254.0224,
+    "y_mm": 26.9717,
     "phase": "shot_slide"
    },
    {
     "t": 0.9525,
-    "x_mm": 267.7288,
-    "y_mm": 23.2914,
+    "x_mm": 254.5365,
+    "y_mm": 26.945,
     "phase": "shot_slide"
    },
    {
     "t": 0.953,
-    "x_mm": 268.3951,
-    "y_mm": 23.4141,
+    "x_mm": 255.0505,
+    "y_mm": 26.9184,
     "phase": "shot_slide"
    },
    {
     "t": 0.9535,
-    "x_mm": 269.0612,
-    "y_mm": 23.5367,
+    "x_mm": 255.5642,
+    "y_mm": 26.8917,
     "phase": "shot_slide"
    },
    {
     "t": 0.954,
-    "x_mm": 269.7271,
-    "y_mm": 23.6593,
+    "x_mm": 256.0777,
+    "y_mm": 26.8651,
     "phase": "shot_slide"
    },
    {
     "t": 0.9545,
-    "x_mm": 270.3927,
-    "y_mm": 23.7819,
+    "x_mm": 256.5909,
+    "y_mm": 26.8385,
     "phase": "shot_slide"
    },
    {
     "t": 0.955,
-    "x_mm": 271.0581,
-    "y_mm": 23.9044,
+    "x_mm": 257.1039,
+    "y_mm": 26.8119,
     "phase": "shot_slide"
    },
    {
     "t": 0.9555,
-    "x_mm": 271.7233,
-    "y_mm": 24.0269,
+    "x_mm": 257.6167,
+    "y_mm": 26.7853,
     "phase": "shot_slide"
    },
    {
     "t": 0.956,
-    "x_mm": 272.3883,
-    "y_mm": 24.1493,
+    "x_mm": 258.1293,
+    "y_mm": 26.7587,
     "phase": "shot_slide"
    },
    {
     "t": 0.9565,
-    "x_mm": 273.053,
-    "y_mm": 24.2717,
+    "x_mm": 258.6416,
+    "y_mm": 26.7321,
     "phase": "shot_slide"
    },
    {
     "t": 0.957,
-    "x_mm": 273.7175,
-    "y_mm": 24.394,
+    "x_mm": 259.1537,
+    "y_mm": 26.7056,
     "phase": "shot_slide"
    },
    {
     "t": 0.9575,
-    "x_mm": 274.3818,
-    "y_mm": 24.5163,
+    "x_mm": 259.6655,
+    "y_mm": 26.679,
     "phase": "shot_slide"
    },
    {
     "t": 0.958,
-    "x_mm": 275.0459,
-    "y_mm": 24.6386,
+    "x_mm": 260.1772,
+    "y_mm": 26.6525,
     "phase": "shot_slide"
    },
    {
     "t": 0.9585,
-    "x_mm": 275.7097,
-    "y_mm": 24.7608,
+    "x_mm": 260.6886,
+    "y_mm": 26.626,
     "phase": "shot_slide"
    },
    {
     "t": 0.959,
-    "x_mm": 276.3733,
-    "y_mm": 24.883,
+    "x_mm": 261.1997,
+    "y_mm": 26.5995,
     "phase": "shot_slide"
    },
    {
     "t": 0.9595,
-    "x_mm": 277.0366,
-    "y_mm": 25.0051,
+    "x_mm": 261.7107,
+    "y_mm": 26.573,
     "phase": "shot_slide"
    },
    {
     "t": 0.96,
-    "x_mm": 277.6998,
-    "y_mm": 25.1272,
+    "x_mm": 262.2214,
+    "y_mm": 26.5465,
     "phase": "shot_slide"
    },
    {
     "t": 0.9605,
-    "x_mm": 278.3627,
-    "y_mm": 25.2493,
+    "x_mm": 262.7319,
+    "y_mm": 26.52,
     "phase": "shot_slide"
    },
    {
     "t": 0.961,
-    "x_mm": 279.0254,
-    "y_mm": 25.3713,
+    "x_mm": 263.2421,
+    "y_mm": 26.4936,
     "phase": "shot_slide"
    },
    {
     "t": 0.9615,
-    "x_mm": 279.6878,
-    "y_mm": 25.4933,
+    "x_mm": 263.7521,
+    "y_mm": 26.4671,
     "phase": "shot_slide"
    },
    {
     "t": 0.962,
-    "x_mm": 280.35,
-    "y_mm": 25.6152,
+    "x_mm": 264.2619,
+    "y_mm": 26.4407,
     "phase": "shot_slide"
    },
    {
     "t": 0.9625,
-    "x_mm": 281.012,
-    "y_mm": 25.7371,
+    "x_mm": 264.7714,
+    "y_mm": 26.4142,
     "phase": "shot_slide"
    },
    {
     "t": 0.963,
-    "x_mm": 281.6738,
-    "y_mm": 25.8589,
+    "x_mm": 265.2808,
+    "y_mm": 26.3878,
     "phase": "shot_slide"
    },
    {
     "t": 0.9635,
-    "x_mm": 282.3354,
-    "y_mm": 25.9807,
+    "x_mm": 265.7898,
+    "y_mm": 26.3614,
     "phase": "shot_slide"
    },
    {
     "t": 0.964,
-    "x_mm": 282.9967,
-    "y_mm": 26.1025,
+    "x_mm": 266.2987,
+    "y_mm": 26.335,
     "phase": "shot_slide"
    },
    {
     "t": 0.9645,
-    "x_mm": 283.6578,
-    "y_mm": 26.2242,
+    "x_mm": 266.8073,
+    "y_mm": 26.3087,
     "phase": "shot_slide"
    },
    {
     "t": 0.965,
-    "x_mm": 284.3186,
-    "y_mm": 26.3459,
+    "x_mm": 267.3157,
+    "y_mm": 26.2823,
     "phase": "shot_slide"
    },
    {
     "t": 0.9655,
-    "x_mm": 284.9792,
-    "y_mm": 26.4675,
+    "x_mm": 267.8239,
+    "y_mm": 26.256,
     "phase": "shot_slide"
    },
    {
     "t": 0.966,
-    "x_mm": 285.6397,
-    "y_mm": 26.5891,
+    "x_mm": 268.3318,
+    "y_mm": 26.2296,
     "phase": "shot_slide"
    },
    {
     "t": 0.9665,
-    "x_mm": 286.2998,
-    "y_mm": 26.7106,
+    "x_mm": 268.8395,
+    "y_mm": 26.2033,
     "phase": "shot_slide"
    },
    {
     "t": 0.967,
-    "x_mm": 286.9598,
-    "y_mm": 26.8321,
+    "x_mm": 269.347,
+    "y_mm": 26.177,
     "phase": "shot_slide"
    },
    {
     "t": 0.9675,
-    "x_mm": 287.6195,
-    "y_mm": 26.9536,
+    "x_mm": 269.8542,
+    "y_mm": 26.1507,
     "phase": "shot_slide"
    },
    {
     "t": 0.968,
-    "x_mm": 288.279,
-    "y_mm": 27.075,
+    "x_mm": 270.3612,
+    "y_mm": 26.1244,
     "phase": "shot_slide"
    },
    {
     "t": 0.9685,
-    "x_mm": 288.9383,
-    "y_mm": 27.1964,
+    "x_mm": 270.868,
+    "y_mm": 26.0981,
     "phase": "shot_slide"
    },
    {
     "t": 0.969,
-    "x_mm": 289.5973,
-    "y_mm": 27.3178,
+    "x_mm": 271.3745,
+    "y_mm": 26.0718,
     "phase": "shot_slide"
    },
    {
     "t": 0.9695,
-    "x_mm": 290.2561,
-    "y_mm": 27.4391,
+    "x_mm": 271.8808,
+    "y_mm": 26.0456,
     "phase": "shot_slide"
    },
    {
     "t": 0.97,
-    "x_mm": 290.9147,
-    "y_mm": 27.5603,
+    "x_mm": 272.3869,
+    "y_mm": 26.0193,
     "phase": "shot_slide"
    },
    {
     "t": 0.9705,
-    "x_mm": 291.573,
-    "y_mm": 27.6815,
+    "x_mm": 272.8928,
+    "y_mm": 25.9931,
     "phase": "shot_slide"
    },
    {
     "t": 0.971,
-    "x_mm": 292.2312,
-    "y_mm": 27.8027,
+    "x_mm": 273.3984,
+    "y_mm": 25.9669,
     "phase": "shot_slide"
    },
    {
     "t": 0.9715,
-    "x_mm": 292.8891,
-    "y_mm": 27.9238,
+    "x_mm": 273.9038,
+    "y_mm": 25.9407,
     "phase": "shot_slide"
    },
    {
     "t": 0.972,
-    "x_mm": 293.5467,
-    "y_mm": 28.0449,
+    "x_mm": 274.4089,
+    "y_mm": 25.9145,
     "phase": "shot_slide"
    },
    {
     "t": 0.9725,
-    "x_mm": 294.2042,
-    "y_mm": 28.166,
+    "x_mm": 274.9139,
+    "y_mm": 25.8883,
     "phase": "shot_slide"
    },
    {
     "t": 0.973,
-    "x_mm": 294.8614,
-    "y_mm": 28.287,
+    "x_mm": 275.4185,
+    "y_mm": 25.8621,
     "phase": "shot_slide"
    },
    {
     "t": 0.9735,
-    "x_mm": 295.5184,
-    "y_mm": 28.4079,
+    "x_mm": 275.923,
+    "y_mm": 25.8359,
     "phase": "shot_slide"
    },
    {
     "t": 0.974,
-    "x_mm": 296.1752,
-    "y_mm": 28.5288,
+    "x_mm": 276.4272,
+    "y_mm": 25.8098,
     "phase": "shot_slide"
    },
    {
     "t": 0.9745,
-    "x_mm": 296.8317,
-    "y_mm": 28.6497,
+    "x_mm": 276.9312,
+    "y_mm": 25.7837,
     "phase": "shot_slide"
    },
    {
     "t": 0.975,
-    "x_mm": 297.488,
-    "y_mm": 28.7706,
+    "x_mm": 277.435,
+    "y_mm": 25.7575,
     "phase": "shot_slide"
    },
    {
     "t": 0.9755,
-    "x_mm": 298.1441,
-    "y_mm": 28.8914,
+    "x_mm": 277.9385,
+    "y_mm": 25.7314,
     "phase": "shot_slide"
    },
    {
     "t": 0.976,
-    "x_mm": 298.7999,
-    "y_mm": 29.0121,
+    "x_mm": 278.4418,
+    "y_mm": 25.7053,
     "phase": "shot_slide"
    },
    {
     "t": 0.9765,
-    "x_mm": 299.4556,
-    "y_mm": 29.1328,
+    "x_mm": 278.9449,
+    "y_mm": 25.6792,
     "phase": "shot_slide"
    },
    {
     "t": 0.977,
-    "x_mm": 300.111,
-    "y_mm": 29.2535,
+    "x_mm": 279.4478,
+    "y_mm": 25.6532,
     "phase": "shot_slide"
    },
    {
     "t": 0.9775,
-    "x_mm": 300.7661,
-    "y_mm": 29.3741,
+    "x_mm": 279.9504,
+    "y_mm": 25.6271,
     "phase": "shot_slide"
    },
    {
     "t": 0.978,
-    "x_mm": 301.4211,
-    "y_mm": 29.4947,
+    "x_mm": 280.4528,
+    "y_mm": 25.601,
     "phase": "shot_slide"
    },
    {
     "t": 0.9785,
-    "x_mm": 302.0758,
-    "y_mm": 29.6152,
+    "x_mm": 280.9549,
+    "y_mm": 25.575,
     "phase": "shot_slide"
    },
    {
     "t": 0.979,
-    "x_mm": 302.7303,
-    "y_mm": 29.7357,
+    "x_mm": 281.4568,
+    "y_mm": 25.549,
     "phase": "shot_slide"
    },
    {
     "t": 0.9795,
-    "x_mm": 303.3845,
-    "y_mm": 29.8562,
+    "x_mm": 281.9585,
+    "y_mm": 25.523,
     "phase": "shot_slide"
    },
    {
     "t": 0.98,
-    "x_mm": 304.0385,
-    "y_mm": 29.9766,
+    "x_mm": 282.46,
+    "y_mm": 25.497,
     "phase": "shot_slide"
    },
    {
     "t": 0.9805,
-    "x_mm": 304.6923,
-    "y_mm": 30.097,
+    "x_mm": 282.9612,
+    "y_mm": 25.471,
     "phase": "shot_slide"
    },
    {
     "t": 0.981,
-    "x_mm": 305.3459,
-    "y_mm": 30.2173,
+    "x_mm": 283.4622,
+    "y_mm": 25.445,
     "phase": "shot_slide"
    },
    {
     "t": 0.9815,
-    "x_mm": 305.9993,
-    "y_mm": 30.3376,
+    "x_mm": 283.9629,
+    "y_mm": 25.419,
     "phase": "shot_slide"
    },
    {
     "t": 0.982,
-    "x_mm": 306.6524,
-    "y_mm": 30.4579,
+    "x_mm": 284.4635,
+    "y_mm": 25.3931,
     "phase": "shot_slide"
    },
    {
     "t": 0.9825,
-    "x_mm": 307.3053,
-    "y_mm": 30.5781,
+    "x_mm": 284.9638,
+    "y_mm": 25.3671,
     "phase": "shot_slide"
    },
    {
     "t": 0.983,
-    "x_mm": 307.9579,
-    "y_mm": 30.6983,
+    "x_mm": 285.4638,
+    "y_mm": 25.3412,
     "phase": "shot_slide"
    },
    {
     "t": 0.9835,
-    "x_mm": 308.6104,
-    "y_mm": 30.8184,
+    "x_mm": 285.9637,
+    "y_mm": 25.3153,
     "phase": "shot_slide"
    },
    {
     "t": 0.984,
-    "x_mm": 309.2626,
-    "y_mm": 30.9385,
+    "x_mm": 286.4633,
+    "y_mm": 25.2893,
     "phase": "shot_slide"
    },
    {
     "t": 0.9845,
-    "x_mm": 309.9146,
-    "y_mm": 31.0585,
+    "x_mm": 286.9627,
+    "y_mm": 25.2635,
     "phase": "shot_slide"
    },
    {
     "t": 0.985,
-    "x_mm": 310.5663,
-    "y_mm": 31.1785,
+    "x_mm": 287.4618,
+    "y_mm": 25.2376,
     "phase": "shot_slide"
    },
    {
     "t": 0.9855,
-    "x_mm": 311.2178,
-    "y_mm": 31.2985,
+    "x_mm": 287.9607,
+    "y_mm": 25.2117,
     "phase": "shot_slide"
    },
    {
     "t": 0.986,
-    "x_mm": 311.8691,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 288.4594,
+    "y_mm": 25.1858,
+    "phase": "shot_slide"
    },
    {
     "t": 0.9865,
-    "x_mm": 312.5202,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 288.9579,
+    "y_mm": 25.16,
+    "phase": "shot_slide"
    },
    {
     "t": 0.987,
-    "x_mm": 313.171,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 289.4561,
+    "y_mm": 25.1341,
+    "phase": "shot_slide"
    },
    {
     "t": 0.9875,
-    "x_mm": 313.8216,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 289.9541,
+    "y_mm": 25.1083,
+    "phase": "shot_slide"
    },
    {
     "t": 0.988,
-    "x_mm": 314.472,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 290.4518,
+    "y_mm": 25.0825,
+    "phase": "shot_slide"
    },
    {
     "t": 0.9885,
-    "x_mm": 315.1221,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 290.9493,
+    "y_mm": 25.0567,
+    "phase": "shot_slide"
    },
    {
     "t": 0.989,
-    "x_mm": 315.772,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 291.4466,
+    "y_mm": 25.0309,
+    "phase": "shot_slide"
    },
    {
     "t": 0.9895,
-    "x_mm": 316.4217,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 291.9437,
+    "y_mm": 25.0051,
+    "phase": "shot_slide"
    },
    {
     "t": 0.99,
-    "x_mm": 317.0712,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 292.4405,
+    "y_mm": 24.9794,
+    "phase": "shot_slide"
    },
    {
     "t": 0.9905,
-    "x_mm": 317.7204,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 292.9371,
+    "y_mm": 24.9536,
+    "phase": "shot_slide"
    },
    {
     "t": 0.991,
-    "x_mm": 318.3694,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 293.4335,
+    "y_mm": 24.9279,
+    "phase": "shot_slide"
    },
    {
     "t": 0.9915,
-    "x_mm": 319.0181,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 293.9296,
+    "y_mm": 24.9022,
+    "phase": "shot_slide"
    },
    {
     "t": 0.992,
-    "x_mm": 319.6666,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 294.4255,
+    "y_mm": 24.8764,
+    "phase": "shot_slide"
    },
    {
     "t": 0.9925,
-    "x_mm": 320.3149,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 294.9212,
+    "y_mm": 24.8507,
+    "phase": "shot_slide"
    },
    {
     "t": 0.993,
-    "x_mm": 320.963,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 295.4167,
+    "y_mm": 24.825,
+    "phase": "shot_slide"
    },
    {
     "t": 0.9935,
-    "x_mm": 321.6108,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 295.9119,
+    "y_mm": 24.7994,
+    "phase": "shot_slide"
    },
    {
     "t": 0.994,
-    "x_mm": 322.2584,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 296.4069,
+    "y_mm": 24.7737,
+    "phase": "shot_slide"
    },
    {
     "t": 0.9945,
-    "x_mm": 322.9057,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 296.9016,
+    "y_mm": 24.748,
+    "phase": "shot_slide"
    },
    {
     "t": 0.995,
-    "x_mm": 323.5529,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 297.3961,
+    "y_mm": 24.7224,
+    "phase": "shot_slide"
    },
    {
     "t": 0.9955,
-    "x_mm": 324.1998,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 297.8904,
+    "y_mm": 24.6968,
+    "phase": "shot_slide"
    },
    {
     "t": 0.996,
-    "x_mm": 324.8464,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 298.3845,
+    "y_mm": 24.6711,
+    "phase": "shot_slide"
    },
    {
     "t": 0.9965,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 298.8783,
+    "y_mm": 24.6455,
+    "phase": "shot_slide"
    },
    {
     "t": 0.997,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 299.3719,
+    "y_mm": 24.6199,
+    "phase": "shot_slide"
    },
    {
     "t": 0.9975,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 299.8653,
+    "y_mm": 24.5943,
+    "phase": "shot_slide"
    },
    {
     "t": 0.998,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 300.3584,
+    "y_mm": 24.5688,
+    "phase": "shot_slide"
    },
    {
     "t": 0.9985,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 300.8513,
+    "y_mm": 24.5432,
+    "phase": "shot_slide"
    },
    {
     "t": 0.999,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 301.344,
+    "y_mm": 24.5177,
+    "phase": "shot_slide"
    },
    {
     "t": 0.9995,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 301.8364,
+    "y_mm": 24.4921,
+    "phase": "shot_slide"
    },
    {
     "t": 1.0,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 302.3286,
+    "y_mm": 24.4666,
+    "phase": "shot_slide"
    },
    {
     "t": 1.0005,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 302.8206,
+    "y_mm": 24.4411,
+    "phase": "shot_slide"
    },
    {
     "t": 1.001,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 303.3123,
+    "y_mm": 24.4156,
+    "phase": "shot_slide"
    },
    {
     "t": 1.0015,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 303.8038,
+    "y_mm": 24.3901,
+    "phase": "shot_slide"
    },
    {
     "t": 1.002,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 304.2951,
+    "y_mm": 24.3646,
+    "phase": "shot_slide"
    },
    {
     "t": 1.0025,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 304.7862,
+    "y_mm": 24.3392,
+    "phase": "shot_slide"
    },
    {
     "t": 1.003,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 305.277,
+    "y_mm": 24.3137,
+    "phase": "shot_slide"
    },
    {
     "t": 1.0035,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 305.7676,
+    "y_mm": 24.2883,
+    "phase": "shot_slide"
    },
    {
     "t": 1.004,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 306.2579,
+    "y_mm": 24.2628,
+    "phase": "shot_slide"
    },
    {
     "t": 1.0045,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 306.7481,
+    "y_mm": 24.2374,
+    "phase": "shot_slide"
    },
    {
     "t": 1.005,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 307.238,
+    "y_mm": 24.212,
+    "phase": "shot_slide"
    },
    {
     "t": 1.0055,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 307.7276,
+    "y_mm": 24.1866,
+    "phase": "shot_slide"
    },
    {
     "t": 1.006,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 308.2171,
+    "y_mm": 24.1612,
+    "phase": "shot_slide"
    },
    {
     "t": 1.0065,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 308.7063,
+    "y_mm": 24.1359,
+    "phase": "shot_slide"
    },
    {
     "t": 1.007,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 309.1952,
+    "y_mm": 24.1105,
+    "phase": "shot_slide"
    },
    {
     "t": 1.0075,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 309.684,
+    "y_mm": 24.0852,
+    "phase": "shot_slide"
    },
    {
     "t": 1.008,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 310.1725,
+    "y_mm": 24.0598,
+    "phase": "shot_slide"
    },
    {
     "t": 1.0085,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 310.6608,
+    "y_mm": 24.0345,
+    "phase": "shot_slide"
    },
    {
     "t": 1.009,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 311.1488,
+    "y_mm": 24.0092,
+    "phase": "shot_slide"
    },
    {
     "t": 1.0095,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 311.6366,
+    "y_mm": 23.9839,
+    "phase": "shot_slide"
    },
    {
     "t": 1.01,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 312.1242,
+    "y_mm": 23.9586,
+    "phase": "shot_slide"
    },
    {
     "t": 1.0105,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 312.6116,
+    "y_mm": 23.9333,
+    "phase": "shot_slide"
    },
    {
     "t": 1.011,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 313.0987,
+    "y_mm": 23.9081,
+    "phase": "shot_slide"
    },
    {
     "t": 1.0115,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 313.5856,
+    "y_mm": 23.8828,
+    "phase": "shot_slide"
    },
    {
     "t": 1.012,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 314.0722,
+    "y_mm": 23.8576,
+    "phase": "shot_slide"
    },
    {
     "t": 1.0125,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 314.5587,
+    "y_mm": 23.8324,
+    "phase": "shot_slide"
    },
    {
     "t": 1.013,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 315.0448,
+    "y_mm": 23.8072,
+    "phase": "shot_slide"
    },
    {
     "t": 1.0135,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 315.5308,
+    "y_mm": 23.782,
+    "phase": "shot_slide"
    },
    {
     "t": 1.014,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 316.0165,
+    "y_mm": 23.7568,
+    "phase": "shot_slide"
    },
    {
     "t": 1.0145,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 316.502,
+    "y_mm": 23.7316,
+    "phase": "shot_slide"
    },
    {
     "t": 1.015,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 316.9873,
+    "y_mm": 23.7064,
+    "phase": "shot_slide"
    },
    {
     "t": 1.0155,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 317.4724,
+    "y_mm": 23.6813,
+    "phase": "shot_slide"
    },
    {
     "t": 1.016,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 317.9572,
+    "y_mm": 23.6561,
+    "phase": "shot_slide"
    },
    {
     "t": 1.0165,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 318.4417,
+    "y_mm": 23.631,
+    "phase": "shot_slide"
    },
    {
     "t": 1.017,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 318.9261,
+    "y_mm": 23.6059,
+    "phase": "shot_slide"
    },
    {
     "t": 1.0175,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 319.4102,
+    "y_mm": 23.5808,
+    "phase": "shot_slide"
    },
    {
     "t": 1.018,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 319.8941,
+    "y_mm": 23.5557,
+    "phase": "shot_slide"
    },
    {
     "t": 1.0185,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 320.3777,
+    "y_mm": 23.5306,
+    "phase": "shot_slide"
    },
    {
     "t": 1.019,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 320.8612,
+    "y_mm": 23.5055,
+    "phase": "shot_slide"
    },
    {
     "t": 1.0195,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 321.3444,
+    "y_mm": 23.4805,
+    "phase": "shot_slide"
    },
    {
     "t": 1.02,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 321.8273,
+    "y_mm": 23.4554,
+    "phase": "shot_slide"
    },
    {
     "t": 1.0205,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 322.31,
+    "y_mm": 23.4304,
+    "phase": "shot_slide"
    },
    {
     "t": 1.021,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 322.7925,
+    "y_mm": 23.4054,
+    "phase": "shot_slide"
    },
    {
     "t": 1.0215,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 323.2748,
+    "y_mm": 23.3804,
+    "phase": "shot_slide"
    },
    {
     "t": 1.022,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 323.7568,
+    "y_mm": 23.3554,
+    "phase": "shot_slide"
    },
    {
     "t": 1.0225,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 324.2386,
+    "y_mm": 23.3304,
+    "phase": "shot_slide"
    },
    {
     "t": 1.023,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 324.7202,
+    "y_mm": 23.3054,
+    "phase": "shot_slide"
    },
    {
     "t": 1.0235,
-    "x_mm": 325.39,
-    "y_mm": 31.3,
-    "phase": "in_goal"
+    "x_mm": 325.2016,
+    "y_mm": 23.2805,
+    "phase": "shot_slide"
    },
    {
     "t": 1.024,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0245,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.025,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0255,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.026,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0265,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.027,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0275,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.028,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0285,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.029,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0295,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.03,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0305,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.031,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0315,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.032,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0325,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.033,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0335,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.034,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0345,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.035,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0355,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.036,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0365,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.037,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0375,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.038,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0385,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.039,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0395,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.04,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0405,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.041,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0415,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.042,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0425,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.043,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0435,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.044,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0445,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.045,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0455,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.046,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0465,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.047,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0475,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.048,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0485,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.049,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0495,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.05,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0505,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.051,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0515,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.052,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0525,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.053,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0535,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.054,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0545,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.055,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0555,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.056,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0565,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.057,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0575,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.058,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0585,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.059,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0595,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.06,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0605,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.061,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0615,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.062,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0625,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.063,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0635,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.064,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0645,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.065,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0655,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.066,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0665,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.067,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0675,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.068,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0685,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.069,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0695,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.07,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0705,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.071,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0715,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.072,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0725,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.073,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0735,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.074,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0745,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.075,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0755,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.076,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0765,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.077,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0775,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.078,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0785,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.079,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0795,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.08,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0805,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.081,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0815,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.082,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0825,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.083,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0835,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.084,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0845,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.085,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0855,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.086,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0865,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.087,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0875,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.088,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0885,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.089,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0895,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.09,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0905,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.091,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0915,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.092,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0925,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.093,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0935,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.094,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0945,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.095,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0955,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.096,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0965,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.097,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0975,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.098,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0985,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.099,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.0995,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1005,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.101,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1015,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.102,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1025,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.103,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1035,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.104,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1045,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.105,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1055,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.106,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1065,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.107,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1075,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.108,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1085,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.109,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1095,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.11,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1105,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.111,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1115,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.112,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1125,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.113,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1135,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.114,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1145,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.115,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1155,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.116,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1165,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.117,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1175,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.118,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1185,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.119,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1195,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.12,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1205,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.121,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1215,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.122,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1225,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.123,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1235,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.124,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1245,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.125,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1255,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.126,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1265,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.127,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1275,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.128,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1285,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.129,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1295,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.13,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1305,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.131,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1315,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.132,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1325,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.133,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1335,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.134,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1345,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.135,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1355,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.136,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1365,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.137,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1375,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.138,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1385,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.139,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1395,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.14,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1405,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.141,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1415,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.142,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1425,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.143,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1435,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.144,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1445,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.145,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1455,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.146,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1465,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.147,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1475,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.148,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1485,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.149,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1495,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.15,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1505,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.151,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1515,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.152,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1525,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.153,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1535,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.154,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1545,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.155,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1555,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.156,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1565,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.157,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1575,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.158,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1585,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.159,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1595,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.16,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1605,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.161,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1615,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.162,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1625,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.163,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1635,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.164,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1645,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.165,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1655,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.166,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1665,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.167,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1675,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.168,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1685,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.169,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1695,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.17,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1705,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.171,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1715,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.172,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1725,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.173,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1735,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.174,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1745,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.175,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1755,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.176,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1765,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.177,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1775,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.178,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1785,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.179,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1795,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.18,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1805,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.181,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1815,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.182,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1825,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.183,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1835,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.184,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1845,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.185,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1855,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.186,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1865,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.187,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1875,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.188,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1885,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.189,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1895,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.19,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1905,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.191,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1915,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.192,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1925,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.193,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1935,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.194,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1945,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.195,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1955,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.196,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1965,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.197,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1975,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.198,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1985,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.199,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.1995,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2005,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.201,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2015,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.202,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2025,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.203,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2035,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.204,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2045,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.205,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2055,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.206,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2065,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.207,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2075,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.208,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2085,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.209,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2095,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.21,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2105,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.211,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2115,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.212,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2125,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.213,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2135,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.214,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2145,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.215,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2155,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.216,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2165,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.217,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2175,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.218,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2185,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.219,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2195,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.22,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2205,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.221,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2215,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.222,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2225,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.223,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2235,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.224,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2245,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.225,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2255,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.226,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2265,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.227,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2275,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.228,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2285,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.229,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2295,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.23,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2305,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.231,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2315,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.232,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2325,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.233,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2335,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.234,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2345,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.235,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2355,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.236,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2365,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.237,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2375,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.238,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2385,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.239,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2395,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.24,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2405,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.241,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2415,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.242,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2425,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.243,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2435,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.244,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2445,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.245,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2455,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.246,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2465,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.247,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2475,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.248,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2485,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.249,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2495,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.25,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2505,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.251,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2515,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.252,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2525,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.253,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2535,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.254,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2545,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.255,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2555,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.256,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2565,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.257,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2575,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.258,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2585,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.259,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2595,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.26,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2605,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.261,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2615,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.262,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2625,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.263,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2635,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.264,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2645,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.265,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2655,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.266,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2665,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.267,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2675,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.268,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2685,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.269,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2695,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.27,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2705,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.271,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2715,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.272,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2725,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.273,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2735,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.274,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2745,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.275,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2755,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.276,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2765,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.277,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2775,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.278,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2785,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.279,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2795,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.28,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2805,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.281,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2815,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.282,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2825,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.283,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2835,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.284,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2845,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.285,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2855,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.286,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2865,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.287,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2875,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.288,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2885,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.289,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2895,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.29,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2905,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.291,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2915,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.292,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2925,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.293,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2935,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.294,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2945,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.295,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2955,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.296,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2965,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.297,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2975,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.298,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2985,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.299,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.2995,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3005,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.301,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3015,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.302,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3025,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.303,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3035,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.304,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3045,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.305,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3055,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.306,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3065,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.307,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3075,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.308,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3085,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.309,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3095,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.31,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3105,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.311,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3115,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.312,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3125,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.313,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3135,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.314,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3145,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.315,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3155,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.316,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3165,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.317,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3175,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.318,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3185,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.319,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3195,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.32,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3205,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.321,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3215,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.322,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3225,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.323,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3235,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.324,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3245,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.325,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3255,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.326,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3265,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.327,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3275,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.328,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3285,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.329,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3295,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.33,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3305,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.331,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3315,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.332,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3325,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.333,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3335,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.334,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3345,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.335,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3355,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.336,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3365,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.337,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3375,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.338,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3385,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.339,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3395,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.34,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3405,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.341,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3415,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.342,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3425,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.343,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3435,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.344,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3445,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.345,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3455,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.346,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3465,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.347,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3475,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.348,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3485,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.349,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3495,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.35,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3505,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.351,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3515,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.352,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3525,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.353,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3535,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.354,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3545,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.355,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3555,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.356,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3565,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.357,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3575,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.358,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3585,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.359,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3595,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.36,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3605,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.361,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3615,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.362,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3625,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.363,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3635,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.364,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3645,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.365,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3655,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.366,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3665,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.367,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3675,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.368,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3685,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.369,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3695,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.37,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3705,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.371,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3715,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.372,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3725,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.373,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3735,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.374,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3745,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.375,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3755,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.376,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3765,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.377,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3775,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.378,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3785,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.379,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3795,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.38,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3805,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.381,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3815,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.382,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3825,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.383,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3835,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.384,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3845,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.385,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3855,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.386,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3865,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.387,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3875,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.388,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3885,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.389,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3895,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.39,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3905,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.391,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3915,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.392,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3925,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.393,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3935,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.394,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3945,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.395,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3955,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.396,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3965,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.397,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3975,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.398,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3985,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.399,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.3995,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    },
    {
     "t": 1.4,
     "x_mm": 325.39,
-    "y_mm": 31.3,
+    "y_mm": 23.268,
     "phase": "in_goal"
    }
   ],
@@ -24489,27 +24483,27 @@
     "id": "pass_slide",
     "t": [
      0.759,
-     0.9125
+     0.9185
     ]
    },
    {
     "id": "shovel_carry",
     "t": [
-     0.9125,
-     0.917
+     0.9185,
+     0.919
     ]
    },
    {
     "id": "shot_slide",
     "t": [
-     0.917,
-     0.986
+     0.919,
+     1.024
     ]
    },
    {
     "id": "in_goal",
     "t": [
-     0.986,
+     1.024,
      null
     ]
    }
@@ -24545,39 +24539,39 @@
   },
   {
    "id": "contact.shot",
-   "t_estimate": 0.9125,
-   "t_end": 0.91687,
+   "t_estimate": 0.9185,
+   "t_end": 0.91863,
    "part": "W-C:stick/blade",
    "contact_point_local_mm": [
-    9.959,
-    54.097
+    12.784,
+    51.518
    ],
-   "model_contact_normal_deg": 6.8,
+   "model_contact_normal_deg": 2.82,
    "end_contact_point_local_mm": [
     2.87,
     43.5
    ],
-   "peak_impact_mm_s": 468.7,
+   "peak_impact_mm_s": 31.1,
    "touches": 1,
-   "speed_mm_s": 1362.1,
-   "direction_deg": -0.91,
-   "heading_at_contact_deg": 310.57,
-   "arc_at_contact_mm": 224.47,
-   "catch_relative_normal_speed_mm_s": 468.7,
-   "catch_relative_speed_mm_s": 1441.9,
+   "speed_mm_s": 1055.3,
+   "direction_deg": -2.97,
+   "heading_at_contact_deg": 323.83,
+   "arc_at_contact_mm": 237.26,
+   "catch_relative_normal_speed_mm_s": 31.1,
+   "catch_relative_speed_mm_s": 1383.3,
    "status": "derived (the centre lunges to the front of its slot, catches the pass in the heel groove moving with it, and shovels it with a turn; hidden in the broadcast: DESIGNED)"
   },
   {
    "id": "goal_entry",
-   "t_estimate": 0.967,
-   "frame": 27722.01,
-   "goal_line_y_mm": 26.83,
+   "t_estimate": 0.9845,
+   "frame": 27722.53,
+   "goal_line_y_mm": 25.26,
    "user_goal_frame": 27723,
    "status": "derived (hidden in the broadcast; the user's goal moment is the label frame)"
   },
   {
    "id": "goal_net",
-   "t_estimate": 0.98575,
+   "t_estimate": 1.02375,
    "status": "rule: the puck stops against the back of the preview cage"
   }
  ],
@@ -24600,7 +24594,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -24615,7 +24609,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -24630,7 +24624,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -24645,7 +24639,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -24660,7 +24654,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -24675,7 +24669,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -24690,7 +24684,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -24705,7 +24699,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -24720,7 +24714,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -24735,7 +24729,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -24750,7 +24744,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -24765,7 +24759,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -24780,7 +24774,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -24795,7 +24789,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -24810,7 +24804,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -24825,7 +24819,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -24840,7 +24834,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -24855,7 +24849,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -24870,7 +24864,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -24885,7 +24879,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -24900,7 +24894,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -24915,7 +24909,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -24930,7 +24924,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -24945,7 +24939,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -24960,7 +24954,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -24975,7 +24969,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -24990,7 +24984,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -25005,7 +24999,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -25020,7 +25014,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -25035,7 +25029,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -25050,7 +25044,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -25065,7 +25059,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -25080,7 +25074,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -25095,7 +25089,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -25110,7 +25104,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -25125,7 +25119,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     15.6158,
@@ -25140,7 +25134,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     16.5434,
@@ -25155,7 +25149,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     31.6395,
@@ -25170,7 +25164,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     56.7704,
@@ -25185,7 +25179,7 @@
    },
    "W-C": {
     "arc_mm": 7.3,
-    "theta_deg": 342.6583
+    "theta_deg": 341.3328
    },
    "puck": [
     78.0083,
@@ -25199,8 +25193,8 @@
     "theta_deg": 338.2578
    },
    "W-C": {
-    "arc_mm": 7.4744,
-    "theta_deg": 342.6583
+    "arc_mm": 7.7334,
+    "theta_deg": 341.3328
    },
    "puck": [
     99.0262,
@@ -25214,8 +25208,8 @@
     "theta_deg": 364.5476
    },
    "W-C": {
-    "arc_mm": 16.3402,
-    "theta_deg": 342.6583
+    "arc_mm": 19.1046,
+    "theta_deg": 341.3328
    },
    "puck": [
     119.8239,
@@ -25229,8 +25223,8 @@
     "theta_deg": 376.5864
    },
    "W-C": {
-    "arc_mm": 45.7897,
-    "theta_deg": 339.852
+    "arc_mm": 52.3184,
+    "theta_deg": 340.367
    },
    "puck": [
     140.4015,
@@ -25244,8 +25238,8 @@
     "theta_deg": 377.9845
    },
    "W-C": {
-    "arc_mm": 94.2619,
-    "theta_deg": 322.4242
+    "arc_mm": 103.9104,
+    "theta_deg": 332.9177
    },
    "puck": [
     160.7591,
@@ -25259,8 +25253,8 @@
     "theta_deg": 377.9594
    },
    "W-C": {
-    "arc_mm": 150.882,
-    "theta_deg": 313.5934
+    "arc_mm": 161.4729,
+    "theta_deg": 328.7325
    },
    "puck": [
     180.8966,
@@ -25274,8 +25268,8 @@
     "theta_deg": 375.4516
    },
    "W-C": {
-    "arc_mm": 201.4538,
-    "theta_deg": 312.6512
+    "arc_mm": 210.061,
+    "theta_deg": 327.696
    },
    "puck": [
     200.8139,
@@ -25289,12 +25283,12 @@
     "theta_deg": 366.9998
    },
    "W-C": {
-    "arc_mm": 234.2002,
-    "theta_deg": 309.1108
+    "arc_mm": 238.6004,
+    "theta_deg": 323.4878
    },
    "puck": [
-    223.8935,
-    20.7576
+    220.6344,
+    28.7031
    ]
   },
   {
@@ -25304,12 +25298,12 @@
     "theta_deg": 354.7505
    },
    "W-C": {
-    "arc_mm": 245.7742,
-    "theta_deg": 306.6022
+    "arc_mm": 246.2932,
+    "theta_deg": 320.4539
    },
    "puck": [
-    250.996,
-    20.3253
+    241.6129,
+    27.6152
    ]
   },
   {
@@ -25319,12 +25313,12 @@
     "theta_deg": 343.7327
    },
    "W-C": {
-    "arc_mm": 246.2989,
-    "theta_deg": 306.4534
+    "arc_mm": 246.3624,
+    "theta_deg": 320.275
    },
    "puck": [
-    277.6998,
-    25.1272
+    262.2214,
+    26.5465
    ]
   },
   {
@@ -25334,12 +25328,12 @@
     "theta_deg": 338.0997
    },
    "W-C": {
-    "arc_mm": 246.2989,
-    "theta_deg": 306.4534
+    "arc_mm": 246.3624,
+    "theta_deg": 320.275
    },
    "puck": [
-    304.0385,
-    29.9766
+    282.46,
+    25.497
    ]
   },
   {
@@ -25349,12 +25343,12 @@
     "theta_deg": 337.4
    },
    "W-C": {
-    "arc_mm": 246.2989,
-    "theta_deg": 306.4534
+    "arc_mm": 246.3624,
+    "theta_deg": 320.275
    },
    "puck": [
-    325.39,
-    31.3
+    302.3286,
+    24.4666
    ]
   },
   {
@@ -25364,12 +25358,12 @@
     "theta_deg": 337.4
    },
    "W-C": {
-    "arc_mm": 246.2989,
-    "theta_deg": 306.4534
+    "arc_mm": 246.3624,
+    "theta_deg": 320.275
    },
    "puck": [
-    325.39,
-    31.3
+    321.8273,
+    23.4554
    ]
   },
   {
@@ -25379,12 +25373,12 @@
     "theta_deg": 337.4
    },
    "W-C": {
-    "arc_mm": 246.2989,
-    "theta_deg": 306.4534
+    "arc_mm": 246.3624,
+    "theta_deg": 320.275
    },
    "puck": [
     325.39,
-    31.3
+    23.268
    ]
   },
   {
@@ -25394,12 +25388,12 @@
     "theta_deg": 337.4
    },
    "W-C": {
-    "arc_mm": 246.2989,
-    "theta_deg": 306.4534
+    "arc_mm": 246.3624,
+    "theta_deg": 320.275
    },
    "puck": [
     325.39,
-    31.3
+    23.268
    ]
   },
   {
@@ -25409,12 +25403,12 @@
     "theta_deg": 337.4
    },
    "W-C": {
-    "arc_mm": 246.2989,
-    "theta_deg": 306.4534
+    "arc_mm": 246.3624,
+    "theta_deg": 320.275
    },
    "puck": [
     325.39,
-    31.3
+    23.268
    ]
   },
   {
@@ -25424,12 +25418,12 @@
     "theta_deg": 337.4
    },
    "W-C": {
-    "arc_mm": 246.2989,
-    "theta_deg": 306.4534
+    "arc_mm": 246.3624,
+    "theta_deg": 320.275
    },
    "puck": [
     325.39,
-    31.3
+    23.268
    ]
   },
   {
@@ -25439,12 +25433,12 @@
     "theta_deg": 337.4
    },
    "W-C": {
-    "arc_mm": 246.2989,
-    "theta_deg": 306.4534
+    "arc_mm": 246.3624,
+    "theta_deg": 320.275
    },
    "puck": [
     325.39,
-    31.3
+    23.268
    ]
   },
   {
@@ -25454,12 +25448,12 @@
     "theta_deg": 337.4
    },
    "W-C": {
-    "arc_mm": 246.2989,
-    "theta_deg": 306.4534
+    "arc_mm": 246.3624,
+    "theta_deg": 320.275
    },
    "puck": [
     325.39,
-    31.3
+    23.268
    ]
   },
   {
@@ -25469,12 +25463,12 @@
     "theta_deg": 337.4
    },
    "W-C": {
-    "arc_mm": 246.2989,
-    "theta_deg": 306.4534
+    "arc_mm": 246.3624,
+    "theta_deg": 320.275
    },
    "puck": [
     325.39,
-    31.3
+    23.268
    ]
   },
   {
@@ -25484,12 +25478,12 @@
     "theta_deg": 337.4
    },
    "W-C": {
-    "arc_mm": 246.2989,
-    "theta_deg": 306.4534
+    "arc_mm": 246.3624,
+    "theta_deg": 320.275
    },
    "puck": [
     325.39,
-    31.3
+    23.268
    ]
   },
   {
@@ -25499,12 +25493,12 @@
     "theta_deg": 337.4
    },
    "W-C": {
-    "arc_mm": 246.2989,
-    "theta_deg": 306.4534
+    "arc_mm": 246.3624,
+    "theta_deg": 320.275
    },
    "puck": [
     325.39,
-    31.3
+    23.268
    ]
   },
   {
@@ -25514,12 +25508,12 @@
     "theta_deg": 337.4
    },
    "W-C": {
-    "arc_mm": 246.2989,
-    "theta_deg": 306.4534
+    "arc_mm": 246.3624,
+    "theta_deg": 320.275
    },
    "puck": [
     325.39,
-    31.3
+    23.268
    ]
   },
   {
@@ -25529,12 +25523,12 @@
     "theta_deg": 337.4
    },
    "W-C": {
-    "arc_mm": 246.2989,
-    "theta_deg": 306.4534
+    "arc_mm": 246.3624,
+    "theta_deg": 320.275
    },
    "puck": [
     325.39,
-    31.3
+    23.268
    ]
   },
   {
@@ -25544,12 +25538,12 @@
     "theta_deg": 337.4
    },
    "W-C": {
-    "arc_mm": 246.2989,
-    "theta_deg": 306.4534
+    "arc_mm": 246.3624,
+    "theta_deg": 320.275
    },
    "puck": [
     325.39,
-    31.3
+    23.268
    ]
   },
   {
@@ -25559,12 +25553,12 @@
     "theta_deg": 337.4
    },
    "W-C": {
-    "arc_mm": 246.2989,
-    "theta_deg": 306.4534
+    "arc_mm": 246.3624,
+    "theta_deg": 320.275
    },
    "puck": [
     325.39,
-    31.3
+    23.268
    ]
   },
   {
@@ -25574,12 +25568,12 @@
     "theta_deg": 337.4
    },
    "W-C": {
-    "arc_mm": 246.2989,
-    "theta_deg": 306.4534
+    "arc_mm": 246.3624,
+    "theta_deg": 320.275
    },
    "puck": [
     325.39,
-    31.3
+    23.268
    ]
   },
   {
@@ -25589,12 +25583,12 @@
     "theta_deg": 337.4
    },
    "W-C": {
-    "arc_mm": 246.2989,
-    "theta_deg": 306.4534
+    "arc_mm": 246.3624,
+    "theta_deg": 320.275
    },
    "puck": [
     325.39,
-    31.3
+    23.268
    ]
   },
   {
@@ -25604,12 +25598,12 @@
     "theta_deg": 337.4
    },
    "W-C": {
-    "arc_mm": 246.2989,
-    "theta_deg": 306.4534
+    "arc_mm": 246.3624,
+    "theta_deg": 320.275
    },
    "puck": [
     325.39,
-    31.3
+    23.268
    ]
   },
   {
@@ -25619,12 +25613,12 @@
     "theta_deg": 337.4
    },
    "W-C": {
-    "arc_mm": 246.2989,
-    "theta_deg": 306.4534
+    "arc_mm": 246.3624,
+    "theta_deg": 320.275
    },
    "puck": [
     325.39,
-    31.3
+    23.268
    ]
   },
   {
@@ -25634,12 +25628,12 @@
     "theta_deg": 337.4
    },
    "W-C": {
-    "arc_mm": 246.2989,
-    "theta_deg": 306.4534
+    "arc_mm": 246.3624,
+    "theta_deg": 320.275
    },
    "puck": [
     325.39,
-    31.3
+    23.268
    ]
   },
   {
@@ -25649,12 +25643,12 @@
     "theta_deg": 337.4
    },
    "W-C": {
-    "arc_mm": 246.2989,
-    "theta_deg": 306.4534
+    "arc_mm": 246.3624,
+    "theta_deg": 320.275
    },
    "puck": [
     325.39,
-    31.3
+    23.268
    ]
   }
  ]

@@ -3,29 +3,29 @@
  "composition": "shot25-shovel-17-final",
  "route": "Remotion/Three, rendered directly (renderer decision: docs/review.md - Cycles benchmark not run, not switched)",
  "versions": {
-  "node": "v22.22.0",
+  "node": "v22.24.0",
   "remotion": "4.0.531",
   "@remotion/three": "4.0.531",
   "@remotion/renderer": "4.0.531",
   "three": "0.186.1",
   "@react-three/fiber": "9.4.0",
   "react": "19.2.0",
-  "browser": "chrome-headless-shell Chromium 141.0.7390.37",
-  "gl": "swangle (SwiftShader, CPU)"
+  "browser": "chrome-headless-shell Google Chrome for Testing 159.0.8154.112",
+  "gl": "llvmpipe (WebGL renderer not verified by this script)"
  },
  "model": {
   "geometry_version": "0.6.0",
-  "scene_glb_sha256": "cf0449beee56dc5153eb0526cb1cac1d98e56aa0b2bad8a4367f56a6880b4720",
+  "scene_glb_sha256": "e77c7c90e3702f5cf17f9f15d8731fb08f225d1fd3bc17dc447ecab296b5a9d1",
   "asset_sha256": {
-   "figure_molds_sha256": "9ee1f7bf4c0ae689d9a9102b987b581e0b8d4b641ac4ce4cb8d6a2fef3b8d4e3",
-   "skater_glb_sha256": "ae8f98b51123c8680b4d3ff1eeeb5e9eea5f195234a4320ed68408f2a8b49e30",
-   "goalie_glb_sha256": "76312ad5760356e66e8481855f07c6c3b2555a0a348dbe018c5137384c65d929"
+   "figure_molds_sha256": "65c12c4d6ef2460901dea4fb029587a4250b72747115c0be309a1d6e4cd738f1",
+   "skater_glb_sha256": "f5caa45c8903195438b67db00f5c721f903cb0d07509573b8164f88a21ab7dff",
+   "goalie_glb_sha256": "1d4e74ca12d60961542f431ec9056dfc925bbdd8a8baddec60109d46d6b0e279"
   }
  },
  "trace": {
   "trace_id": "trace.shovel-17.v2",
   "status": "accepted",
-  "sha256": "ed4de6f309d1b3b68c045fc323349c02f1cd9ffd8b6252f285f223d9265011d8",
+  "sha256": "7dac08f52a0382399fd255f27e4a5fa3f4f38547a58d35a95d4213f49e4eec12",
   "approved_exceptions": [
    "shot.W-C_right_skate_brush"
   ]
@@ -52,9 +52,9 @@
   "frames_logged": 446,
   "frames_differing_from_pure": [],
   "max_readback_diff": 2.84e-14,
-  "render_seconds": 2787,
-  "bytes": 125468,
-  "sha256": "fa4dac50867b505ab5ea4d78de99a77a857acf5b4fb9d8a3a43a995167d1aa56"
+  "render_seconds": 358,
+  "bytes": 124204,
+  "sha256": "d14990bb6638bb63f27c47f37cca67c9899baf90c162533da66a6f186de7ed89"
  },
  "final": {
   "path": "validation/25-shovel-17-final.mp4",
@@ -70,8 +70,8 @@
   "frames_logged": 446,
   "frames_differing_from_pure": [],
   "max_readback_diff": 2.84e-14,
-  "render_seconds": 2711,
-  "bytes": 1011666,
-  "sha256": "472c27580dc28df3b48e5370d61ced0e432737a301f45ad57ccb3ba219ab3a0a"
+  "render_seconds": 370,
+  "bytes": 984797,
+  "sha256": "dcbaa28012c590f892ff055a3279db5636d96e5e31a43c5aefc96a41833638b1"
  }
 }

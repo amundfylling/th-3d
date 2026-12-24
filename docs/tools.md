@@ -70,6 +70,6 @@ in a fresh session (`npm ci`; `pip install pymupdf pillow numpy` if PDF/image wo
   imageio-ffmpeg 0.6.0 (bundled ffmpeg 7.0.2 for the HLG video frames), scipy 1.14.1 (fits). Installed with
   `numpy==1.26.4` pinned so bpy keeps working:
   `/root/venvs/blender/bin/pip install pillow-heif==1.8.0 imageio-ffmpeg "scipy>=1.13,<1.15" numpy==1.26.4`.
-- Order: `players:frames` -> `players:preview` -> `players:fit` -> (optional `fit-figure-shape.py`) ->
+- Order: `players:frames` -> `players:preview` -> `players:fit` ->
   `players:overhead` -> `blender:figures` -> `players:define` -> `assembly:poses` -> `blender:assembly` ->
   `blender:materials` -> `blender:appearance` -> `remotion:stills` -> `review:20`. See docs/players.md.

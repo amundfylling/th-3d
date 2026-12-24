@@ -1,4 +1,4 @@
-# Skater from the Thingiverse STL (2026-10-12, PROPOSED)
+# Skater from the Thingiverse STL (in use)
 
 User request (2026-10-12): use the STL files of a STIGA table-hockey player that the user found on Thingiverse to make
 the skater in the 3D model as accurate as possible.
@@ -6,74 +6,47 @@ the skater in the 3D model as accurate as possible.
 Source: `references/models/thingiverse-6898521/STIGA HOCKEY PLAYER - 6898521.zip` (index id
 `thingiverse_6898521_stiga_hockey_player`). "STIGA HOCKEY PLAYER" by **MAVRIS**, https://www.thingiverse.com/thing:6898521,
 licence **CC BY-SA**. The zip holds a body STL (19 854 triangles, one closed watertight shell, 56.85 mm tall in file
-units) and a separate round printable stick. The derived assets `assets/figures/skater_stl_*` are under the same licence
-and must keep this attribution.
+units) and a separate round printable stick. The derived assets `assets/figures/skater_*` are under the same licence
+and must keep this attribution (`assets/figures/skater_LICENSE.txt`).
 
-**Status: PROPOSED, and in use since 2026-10-12** (user: "Switch now"). The skater assets
-`assets/figures/skater_{SWE,FIN}.glb`, the contact shapes in `data/geometry.json`, `data/figures/contact-footprints.json`, the
-traces and the videos use the STL body (section "Switch" below). The comparison assets `assets/figures/skater_stl_*` and
-`validation/players/stl/` stay as the record of the side-by-side check. AI review only.
+**Status: in use since 2026-10-12** (user: "Switch now"; "Use the latest players", 2026-12-23). It is the only skater in
+the repository: `assets/figures/skater_{SWE,FIN}`, the contact shapes in `data/geometry.json`, the contact footprints, the
+traces and the videos all use it. AI review only.
 
-## Result
+## Match with the photos
 
-| Check (same procedure for both shapes) | Parametric mold | STL body |
-| --- | --- | --- |
-| Turntable silhouettes, 8 fitting views (`skater-fit.json`) | mean IoU 0.819 | **0.932** |
-| 11 former held-out views (`skater-heldout-fit.json`) | 0.807 | **0.922** |
-| 4 regression-reference views (`skater-independent-fit.json`) | 0.805 | **0.904** |
-| Official overhead, 4 Sweden skaters (`overhead-fit.json`) | mean 0.773 at k 1.0814 | 0.778 at k **1.2027** |
-
-The STL is the same mold as the user's skater no. 21 (same pose, left shot, left boot on the socket, right leg pushed
-back) and fits every turntable view better; the gain is largest on the side views (t03.00: 0.72 -> 0.92, t08.50: 0.78 ->
-0.95). Cameras are refitted per shape from the stored ones (`--reuse`), the metal stick is excluded from the masks as
-before. Main artifacts: `validation/players/stl/figures-vs-photos.png` (camera-matched Cycles renders beside the photos),
-`validation/players/stl/figures-views.png` (rows: parametric Sweden, STL Sweden, STL Finland).
+Mean silhouette IoU 0.932 (8 fitting views), 0.922 (11 former held-out views) and 0.904 (4 regression frames). The STL is
+the same mold as the user's skater no. 21: same pose, left shot, left boot on the socket, right leg pushed back.
+Main artifact: `validation/players/figures-vs-photos.png` (camera-matched renders beside the photos).
 
 ## Size (user decision 2026-10-12)
 
 The user chose the STL file's own size: **56.85 mm** tall (ice to helmet top), file mm = asset mm (k = 1.19154 mm per
 mold unit). It is not a ruler measurement of the user's skater. Checks: the overhead fit rerun with the STL shape gives
-57.4 mm (k 1.2027, ASSUMED preview scale; the same fit gave 51.1 mm with the parametric mold), the catalog says approx.
+57.4 mm (k 1.2027, ASSUMED preview scale), the catalog says approx.
 57 mm; the measured goalie is 54 mm.
 
-## Method (`npm run players:stl`)
+## Method
 
-1. `scripts/stl-skater.py align`: axis = centre of the STL's round base disc (the mount socket), underside -> z = 0;
-   uniform scale and yaw fitted to the parametric mold (yaw 30.0 deg; residual median 0.85 mold units) so mold units, the
-   fitted photo cameras and the back-print projector keep their meaning. -> `data/figures/skater-stl.json` (alignment),
-   `out/figures/skater-stl.npz`.
-2. `scripts/fit-figure-views.py skater --mesh out/figures/skater-stl.npz --out validation/players/stl` (fitting,
-   `--heldout`, `--independent`), and `scripts/fit-figure-overhead.py --mesh-dir <dir with the STL npz as skater.npz>
-   --out validation/players/stl` (new `--out` option; default unchanged).
-3. `scripts/stl-skater.py finish`: scale = the STL file's size (the overhead fit is kept as a check); the wire stick keeps the traced blade in **mm**
-   (heel (3.24, 22.71), toe (2.38, 43.47), height 3.24 mm, the same as the contact blade in data/geometry.json; the overhead
-   rerun reads heel 22.5 mm lateral, blade 19.5 mm), the shaft top stays in the upper glove; a metal runner under the
-   STL's right boot (the boot floats about one runner height above the ice).
-4. `scripts/stl-skater.py paint`: colour regions (kit / blue / skin) per triangle of the once-subdivided body (79 416
-   triangles), voted from 21 turntable frames at the cameras fitted to the STL (camera IoU >= 0.85; painter's z-buffer;
-   weight = facing; skin only above z = 36 mold units), unseen triangles filled from neighbours, 20 smoothing passes ->
-   `data/figures/skater-stl-paint.json`, `validation/players/stl/paint-check.png`.
-5. `assets/blender/build_skater_stl.py`: Sweden/Finland materials and back prints as build_figures.py ->
-   `assets/figures/skater_stl_{SWE,FIN}.blend|.glb` (79.5k triangles), `validation/players/stl/figures-report.json`.
+1. **Placement** (`data/figures/skater-stl.json`, alignment; done once, kept as data): axis = centre of the STL's round
+   base disc (the mount socket), underside at z = 0, a uniform scale and a 30.0 degree yaw into the figure frame.
+2. **Stick**: the wire stick keeps the traced blade in **mm** (heel (3.24, 22.71), toe (2.38, 43.47), height 3.24 mm, from
+   the official overhead); the shaft top sits in the upper glove. A metal runner lies under the right boot. The STL's own
+   round printable stick is not used.
+3. **Paint** (`scripts/stl-skater.py paint`): kit, blue or skin per triangle of the once-subdivided body, voted from 21
+   turntable frames at the fitted cameras -> `data/figures/skater-stl-paint.json`, `validation/players/paint-check.png`.
+4. **Finish** (2026-12-23, after the user wrote "the players look off"; `surface()` in `scripts/stl-skater.py`):
+   - the sculpt's lumps are smoothed. No point moves more than 0.6 mm, the face is smoothed far less, creases where
+     smoothing would fold the surface (the glove cuff's mouth) are held, and nothing below 13 mm moves, so the part the puck can touch is unchanged (the contact footprint is identical);
+   - small stray colour islands are dropped;
+   - the mesh is cut along a smooth line where two colours meet, so borders no longer follow the triangles.
 
 ## Known defects (AI review)
 
-- Colour borders are ragged where they follow the scan's triangles (sock tops, pants hem, collar); a few small blue
-  islands on the jersey sides.
-- The STL surface is lumpy (a hand sculpt); fine moulded details of the parametric rounds (glove ridges, lettering
-  relief) are not in it.
-- The socket's key bore is not modelled on this body (hidden underside).
-- The STL's own stick is not used (round printable rod at another angle).
+- Fine moulded details (glove ridges, lettering relief) are not in the sculpt.
+- The socket's key bore is not modelled (hidden underside).
 
-## Switch (user: "Switch now", 2026-10-12)
-
-How: `data/figure-molds.json` skater gets `"mesh_source": "data/figures/skater-stl.json"`. `assets/blender/figure_molds.py`
-then builds the skater as the STL body (per-face colours from `skater-stl-paint.json`), the wire shaft, blade and runner
-from the spec; `build_figures.py` takes k from the spec and the STL camera fits; `scripts/define-figure-molds.ts` writes
-the STL contacts and sources into `data/geometry.json`; `scripts/shotlib/export_footprints.py` hashes the STL inputs.
-
-The blade is the traced one in mm (heel 22.7 mm, toe 43.5 mm lateral). The old spjass-family traces read the
-parametric mesh at k 1.0814, whose blade toe sat about 4 mm nearer the axis (39.5 mm). The body is also larger.
+## Switch to this skater (2026-10-12): what changed in the traces
 
 | Trace | Result with the STL skater | Change |
 | --- | --- | --- |
