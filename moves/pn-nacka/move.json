@@ -7,14 +7,14 @@
   "player": "Centre",
   "level": 4
  },
- "trace_id": "trace.pn-nacka.v1",
+ "trace_id": "trace.pn-nacka.v2",
  "status": "proposed",
  "kind": "designed",
  "source_text": "Center starts with the puck in the heel groove, passes with the heel a few centimeters out to the right, and shoots with the blade into the right corner",
  "references": ["references/combinations/puck-no-pictures/trick-nacka-2e6af9fd.png", "data/move-pictures/nacka.json", "data/combinations/nthf-catalogue.json"],
  "approved_reading": null,
- "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24). Every figure starts as the picture draws it; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path.",
- "window_s": [0.0, 0.91],
+ "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24), changed the same day after the user's comment on the first clip: \"The goalie can stand in the middle.\" Every figure starts as the picture draws it unless its entry says otherwise; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path.",
+ "window_s": [0.0, 0.99],
  "puck": {
   "start": {
    "against": "W-C",
@@ -29,35 +29,28 @@
    "arc": {
     "keys": [
      [0, 206.4, "waits in the start position of the picture"],
-     [0.30886, 206.4, "waits in the start position of the picture"]
+     [0.30985, 206.4, "waits in the start position of the picture"]
     ],
     "moves": [
-     [0.30896, 0.50278, 206.4, 0, 232.21006, 0, "glides up the slot to get behind the puck"],
-     [0.50378, 0.60038, 232.21006, 0, 248.94343, 0, "steps forward into the shot"]
+     [0.30995, 0.52275, 206.4, 0, 234.9851, 0, "glides up the slot to get behind the puck"],
+     [0.52718, 0.62904, 234.9851, 0, 241.35585, 0, "steps forward into the shot"]
     ]
    },
    "theta": {
     "start": 190.0,
     "turns": [
-     [0.25, 0.19653, 190.0, 120.45506, "clockwise turn: the heel pushes the puck out to the right"],
-     [0.45163, 0.05115, 120.45506, 192.41233, "turns back counter-clockwise: the blade comes in behind the puck"],
-     [0.52447, 0.07758, 192.41233, 259.99973, "the turn goes on through the shot into the right corner"]
+     [0.25, 0.19984, 190.0, 122.78765, "clockwise turn: the heel pushes the puck out to the right"],
+     [0.46557, 0.05718, 122.78765, 188.52419, "turns back counter-clockwise: the blade comes in behind the puck"],
+     [0.55581, 0.11156, 188.52419, 259.98732, "the turn goes on through the shot into the right corner"]
     ]
    }
   },
   "E-G": {
-   "status": "moving: goalie (designed)",
-   "arc": {
-    "keys": [
-     [0.0, 26.0, "stands as in the puck.no picture"],
-     [0.2499, 26.0, "holds"]
-    ],
-    "moves": [
-     [0.25, 0.41, 26.0, 0.0, 10.0, 0.0, "guesses the Spjass (same start) and slides to the attackers' left, which opens the right corner"]
-    ]
-   },
-   "theta": {
-    "start": 0.0
+   "status": "static (designed)",
+   "static": {
+    "arc_mm": 19.0,
+    "theta_deg": 0.0,
+    "why": "stands still in the middle"
    }
   },
   "W-RW": {
@@ -161,7 +154,7 @@
  ],
  "expect": {
   "goal": "E",
-  "goal_y_mm": [-28.0, -20.0]
+  "goal_y_mm": [-28.7, -21.8]
  },
- "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie's movement is ASSUMED; puck.no draws it standing still in the middle.", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace."]
+ "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie stands still in the middle of the goal, as the user asked. It stands 7 mm nearer the attackers' left than in the picture, so the puck passes its stick.", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace."]
 }

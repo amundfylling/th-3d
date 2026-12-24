@@ -7,14 +7,14 @@
   "player": "Centre",
   "level": 2
  },
- "trace_id": "trace.pn-sorenfinte.v1",
+ "trace_id": "trace.pn-sorenfinte.v2",
  "status": "proposed",
  "kind": "designed",
  "source_text": "Center starts with the puck out on the blade to the left of the slot and shoots directly into the left corner. Only works against a goalie expecting a Søren",
  "references": ["references/combinations/puck-no-pictures/trick-sørenfinte-748f5082.png", "data/move-pictures/sorenfinte.json", "data/combinations/nthf-catalogue.json"],
  "approved_reading": null,
- "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24). Every figure starts as the picture draws it; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path.",
- "window_s": [0.0, 0.79],
+ "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24), changed the same day after the user's comment on the first clip: \"The centre should be forward facing from the beginning. The goalie must cover the shot until it makes the move. It is tricking the goalie by faking a Søren.\" Every figure starts as the picture draws it unless its entry says otherwise; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path.",
+ "window_s": [0.0, 1.02],
  "puck": {
   "start": {
    "at_mm": [144.2, 22.8],
@@ -27,19 +27,20 @@
    "status": "moving (designed)",
    "arc": {
     "keys": [
-     [0, 213.9, "waits in the start position of the picture"],
-     [0.2499, 213.9, "waits in the start position of the picture"]
+     [0, 179.70254, "waits in the start position of the picture"],
+     [0.2499, 179.70254, "waits in the start position of the picture"]
     ],
     "moves": [
-     [0.25, 0.33589, 213.9, 0, 188.87356, 0, "slides back to get the blade behind the puck"],
-     [0.33689, 0.49838, 188.87356, 0, 236.96151, 0, "steps forward into the shot"]
+     [0.25, 0.36888, 179.70254, 0, 170.28714, 0, "draws back a few mm with the fake"],
+     [0.48498, 0.62606, 170.28714, 0, 241.5785, 0, "steps forward: the blade pushes the puck straight into the left corner"]
     ]
    },
    "theta": {
-    "start": 79.0,
+    "start": 0.0,
     "turns": [
-     [0.25, 0.08589, 79.0, 4.75016, "turns clockwise so the blade is behind the puck"],
-     [0.33593, 0.05899, 4.75016, -33.57617, "the turn goes on: the blade pushes the puck straight into the left corner"]
+     [0.25, 0.11888, 0.0, -22.58745, "fakes the Søren: turns clockwise, as if to carry the puck across to the right"],
+     [0.48498, 0.09335, -22.58745, 11.67536, "turns back to face forward, the blade stays behind the puck"],
+     [0.57883, 0.12, 11.67536, 4.65014, "follows through"]
     ]
    }
   },
@@ -47,11 +48,11 @@
    "status": "moving: goalie (designed)",
    "arc": {
     "keys": [
-     [0.0, 26.0, "stands as in the puck.no picture"],
-     [0.2199, 26.0, "holds"]
+     [0.0, 9.0, "covers the direct shot into the left corner"],
+     [0.3499, 9.0, "holds"]
     ],
     "moves": [
-     [0.22, 0.34, 26.0, 0.0, 45.0, 0.0, "bites on the Søren: slides to the attackers' right as the centre turns, which opens the left corner"]
+     [0.35, 0.51, 9.0, 0.0, 42.0, 0.0, "bites on the Søren: slides to the attackers' right when the centre turns that way, which opens the left corner"]
     ]
    },
    "theta": {
@@ -151,7 +152,7 @@
  ],
  "expect": {
   "goal": "E",
-  "goal_y_mm": [17.4, 25.4]
+  "goal_y_mm": [21.2, 29.2]
  },
- "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie's movement is ASSUMED; puck.no draws it standing still in the middle.", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace."]
+ "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie's place, bite and timing are ASSUMED from the user's description.", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace.", "The centre stands nearer the middle of the rink than in the picture, because it faces forward with the puck on the blade from the start (the user's correction)."]
 }

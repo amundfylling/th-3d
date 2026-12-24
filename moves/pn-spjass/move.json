@@ -7,14 +7,14 @@
   "player": "Centre",
   "level": 5
  },
- "trace_id": "trace.pn-spjass.v1",
+ "trace_id": "trace.pn-spjass.v2",
  "status": "proposed",
  "kind": "designed",
  "source_text": "Center starts with the puck in the heel groove, passes with the blade a few centimeters out to the left, spins all the way around and shoots with the blade into the left corner",
  "references": ["references/combinations/puck-no-pictures/trick-spjass-6dadefbc.png", "data/move-pictures/spjass.json", "data/combinations/nthf-catalogue.json"],
  "approved_reading": null,
- "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24). Every figure starts as the picture draws it; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path.",
- "window_s": [0.0, 1.2],
+ "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24), changed the same day after the user's comment on the first clip: \"It should not move forward. It should just flick the puck with the stick standing still. It is only the rotation that makes the power.\" Every figure starts as the picture draws it unless its entry says otherwise; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path.",
+ "window_s": [0.0, 1.43],
  "puck": {
   "start": {
    "against": "W-C",
@@ -28,37 +28,25 @@
    "status": "moving (designed)",
    "arc": {
     "keys": [
-     [0, 206.4, "waits in the start position of the picture"],
-     [0.2499, 206.4, "waits in the start position of the picture"]
+     [0, 206.4, "waits in the start position of the picture"]
     ],
-    "moves": [
-     [0.25, 0.42795, 206.4, 0, 201.67784, 0, "slides back so the blade can meet the puck"],
-     [0.42995, 0.68069, 201.67784, 0, 211.79614, 0, "moves up behind the puck again"],
-     [0.68477, 0.83598, 211.79614, 0, 249.75088, 0, "steps forward into the shot"]
-    ]
+    "moves": []
    },
    "theta": {
     "start": 190.5,
     "turns": [
-     [0.25, 0.15075, 190.5, 262.5435, "counter-clockwise turn: the back of the blade taps the puck out to the left"],
-     [0.4136, 0.26708, 262.5435, -2.37992, "spins all the way around clockwise, the blade comes in behind the puck"],
-     [0.70226, 0.06634, -2.37992, -18.22032, "the turn goes on through the shot into the left corner"]
+     [0.25, 0.39716, 190.5, 302.86581, "counter-clockwise turn on the spot: the back of the blade taps the puck out to the left"],
+     [0.66921, 0.29125, 302.86581, -18.7137, "spins all the way around clockwise on the spot, the blade comes in behind the puck"],
+     [0.98995, 0.12636, -18.7137, -24.49681, "the spin goes on: only the rotation sends the puck into the left corner"]
     ]
    }
   },
   "E-G": {
-   "status": "moving: goalie (designed)",
-   "arc": {
-    "keys": [
-     [0.0, 26.0, "stands as in the puck.no picture"],
-     [0.2499, 26.0, "holds"]
-    ],
-    "moves": [
-     [0.25, 0.41, 26.0, 0.0, 38.0, 0.0, "guesses the Näcka (same start) and slides to the attackers' right, which opens the left corner"]
-    ]
-   },
-   "theta": {
-    "start": 0.0
+   "status": "static (designed)",
+   "static": {
+    "arc_mm": 29.0,
+    "theta_deg": 0.0,
+    "why": "stands still in the middle"
    }
   },
   "W-RW": {
@@ -162,7 +150,7 @@
  ],
  "expect": {
   "goal": "E",
-  "goal_y_mm": [20.6, 28.6]
+  "goal_y_mm": [18.5, 26.5]
  },
- "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie's movement is ASSUMED; puck.no draws it standing still in the middle.", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace."]
+ "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie stands still in the middle of the goal, 3 mm to the attackers' right of where the picture draws it (ASSUMED).", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace."]
 }

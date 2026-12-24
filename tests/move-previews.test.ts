@@ -5,7 +5,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { eventTime, HOLD, motionStart, PREVIEW_FPS, previewTimeline } from "../remotion/move-preview-timeline.ts";
 
 const json = (p: string) => JSON.parse(readFileSync(p, "utf8"));
-const spec = json("data/move-previews/previews.json") as { views: Record<string, unknown>; clips: { move: string; index_id: string; replay: string; slow: number; steps: { event: string; label: string }[]; differs: string[] }[] };
+const spec = json("data/move-previews/previews.json") as { views: Record<string, unknown>; clips: { move: string; index_id: string; replay: string; slow: number; steps: { event: string; label: string }[]; differs: string[]; changed?: string[] }[] };
 const index = new Map((json("data/encyclopedia/index.json").moves as { id: string; name: string }[]).map((m) => [m.id, m.name]));
 
 test("move previews: every clip has a move that passed its checks, a picture's move id, a view and contacts in order", () => {
@@ -17,6 +17,7 @@ test("move previews: every clip has a move that passed its checks, a picture's m
     assert.equal(checks.trace_id, trace.trace_id);
     assert.ok(checks.passed, c.move);
     assert.ok(spec.views.picture && spec.views[c.replay], c.move);
+    assert.ok(c.differs.length && [...c.differs, ...(c.changed ?? [])].every((d) => d.trim()), `${c.move}: notes for the page`);
     const times = c.steps.map((s) => eventTime(trace, s.event));
     assert.deepEqual(times, [...times].sort((a, b) => a - b), c.move);
     assert.ok(motionStart(trace) < times[0]! && times[times.length - 1]! < eventTime(trace, "goal_entry"), c.move);

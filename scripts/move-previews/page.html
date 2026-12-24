@@ -24,7 +24,7 @@ nav div{display:flex;gap:4px;overflow-x:auto;padding-block:8px}
 nav a{flex:none;display:flex;align-items:center;gap:7px;min-height:44px;padding:0 12px;border-radius:6px;color:var(--ink);text-decoration:none;font-weight:600}
 nav a:hover{background:color-mix(in srgb,var(--ink) 8%,transparent)}
 nav i{width:11px;height:11px;border-radius:50%;border:2px solid var(--soft)}
-nav .ok i{background:var(--ok);border-color:var(--ok)}nav .change i{background:var(--red);border-color:var(--red)}
+nav .new i{border-color:var(--link);box-shadow:inset 0 0 0 2px var(--bg);background:var(--link)}nav .ok i{background:var(--ok);border-color:var(--ok)}nav .change i{background:var(--red);border-color:var(--red)}
 #banner{padding-block:12px;color:var(--red);font-weight:600}
 article{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:16px 28px;padding-block:32px;border-bottom:1px solid var(--line);align-items:start}
 video{display:block;width:100%;aspect-ratio:720/560;background:var(--navy);border-radius:6px}
@@ -33,6 +33,7 @@ h2{font-size:34px}
 .lvl{color:var(--soft);font-weight:500}
 ul{margin:4px 0 0;padding-left:20px}
 h3{font-size:16px;font-weight:600;margin:0}
+div.new{border:2px solid var(--link);border-radius:6px;padding:10px 12px}div.new p{margin-top:8px;color:var(--soft)}
 details{border-top:1px solid var(--line);padding-top:4px}
 summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;color:var(--link)}
 summary::before{content:"+";width:20px;font-weight:600}details[open] summary::before{content:"\2212"}
@@ -79,6 +80,7 @@ $("list").innerHTML = MOVES.map((m) => `
   <video id="v-${m.id}" src="${m.clip}" poster="${m.poster}" controls muted loop playsinline preload="none" aria-label="${esc(m.name)}, animation"></video>
   <div class="side">
     <div><h2>${esc(m.name)}</h2><p class="lvl">Level ${m.level}</p></div>
+    <div class="new" id="w-${m.id}" hidden><h3>Changed after your feedback</h3><ul>${m.changed.map((d) => `<li>${esc(d)}</li>`).join("")}</ul><p id="b-${m.id}"></p></div>
     <p>${esc(m.text)}</p>
     ${m.differs.length ? `<div><h3>Different from the picture</h3><ul>${m.differs.map((d) => `<li>${esc(d)}</li>`).join("")}</ul></div>` : ""}
     <div class="pick" role="group" aria-label="Does ${esc(m.name)} work?">
@@ -92,18 +94,25 @@ $("list").innerHTML = MOVES.map((m) => `
   </div>
 </article>`).join("");
 
+// an answer about an older clip does not count for the new one: the page says what changed and asks again. The old answer
+// is shown until the new one is given, and then kept in `earlier`.
+const older = (id) => { const r = saved[id], m = MOVES.find((x) => x.id === id); return Boolean(r?.clip && r.clip !== m.version && m.changed.length); };
+const verdict = (id) => (older(id) ? null : saved[id]?.verdict ?? null);
 const paint = (id) => {
-  const v = saved[id]?.verdict ?? null;
+  const old = older(id), v = verdict(id);
+  $(`w-${id}`).hidden = !old;
+  if (old) $(`b-${id}`).textContent = saved[id].comment ? `You wrote about the earlier clip: "${saved[id].comment.trim()}"` : "";
   $(`ok-${id}`).setAttribute("aria-pressed", String(v === "ok"));
   $(`ch-${id}`).setAttribute("aria-pressed", String(v === "change"));
-  $(`n-${id}`).className = v ?? "";
+  $(`n-${id}`).className = v ?? (old ? "new" : "");
 };
 const state = (id, text) => { $(`s-${id}`).textContent = text; };
 
 // one write at a time per move; a change made meanwhile is written after it
 async function save(id, patch) {
   const m = MOVES.find((x) => x.id === id);
-  saved[id] = { verdict: null, ...saved[id], comment: $(`c-${id}`).value, ...patch, name: m.name, clip: m.version, updatedAt: new Date().toISOString() };
+  const was = saved[id], fresh = older(id) ? { verdict: null, earlier: [...(was.earlier ?? []), { verdict: was.verdict ?? null, comment: was.comment ?? "", clip: was.clip, updatedAt: was.updatedAt ?? null }] } : {};
+  saved[id] = { verdict: null, ...was, ...fresh, comment: $(`c-${id}`).value, ...patch, name: m.name, clip: m.version, updatedAt: new Date().toISOString() };
   paint(id);
   if (!db) return;
   if (writing[id]) { writing[id] = "again"; return; }
@@ -124,7 +133,7 @@ async function save(id, patch) {
 $("list").addEventListener("click", (e) => {
   const b = e.target.closest("button");
   if (!b) return;
-  if (b.dataset.v) { clearTimeout(timers[b.dataset.m]); save(b.dataset.m, { verdict: saved[b.dataset.m]?.verdict === b.dataset.v ? null : b.dataset.v }); }
+  if (b.dataset.v) { clearTimeout(timers[b.dataset.m]); save(b.dataset.m, { verdict: verdict(b.dataset.m) === b.dataset.v ? null : b.dataset.v }); }
   if (b.dataset.time) {
     const id = b.dataset.time, box = $(`c-${id}`), at = $(`v-${id}`).currentTime;
     $(`v-${id}`).pause();
@@ -168,7 +177,7 @@ async function start(kept) {
       const box = $(`c-${d.id}`);
       if (!box || writing[d.id]) continue;
       saved[d.id] = d.data();
-      if (document.activeElement !== box && !dirty.has(d.id)) box.value = saved[d.id].comment ?? "";
+      if (document.activeElement !== box && !dirty.has(d.id)) box.value = older(d.id) ? "" : saved[d.id].comment ?? "";
       paint(d.id);
     }
     if (!first) return;

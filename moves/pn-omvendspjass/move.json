@@ -7,14 +7,14 @@
   "player": "Centre",
   "level": 5
  },
- "trace_id": "trace.pn-omvendspjass.v1",
+ "trace_id": "trace.pn-omvendspjass.v2",
  "status": "proposed",
  "kind": "designed",
  "source_text": "Center starts with the puck in the toe groove, passes with the blade a few centimeters out to the right, spins all the way around and shoots with the blade into the right corner",
  "references": ["references/combinations/puck-no-pictures/trick-omvendspjass-e0edae5c.png", "data/move-pictures/omvendspjass.json", "data/combinations/nthf-catalogue.json"],
  "approved_reading": null,
- "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24). Every figure starts as the picture draws it; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path.",
- "window_s": [0.0, 1.18],
+ "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24), changed the same day after the user's comment on the first clip: \"The player should not go back before performing the shot. It is possible from the starting position.\" Every figure starts as the picture draws it unless its entry says otherwise; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path.",
+ "window_s": [0.0, 1.43],
  "puck": {
   "start": {
    "against": "W-C",
@@ -29,36 +29,29 @@
    "arc": {
     "keys": [
      [0, 213.9, "waits in the start position of the picture"],
-     [0.2499, 213.9, "waits in the start position of the picture"]
+     [0.72361, 213.9, "waits in the start position of the picture"]
     ],
     "moves": [
-     [0.25, 0.36026, 213.9, 0, 185.29353, 0, "slides back so the blade can meet the puck"],
-     [0.5487, 0.69887, 185.29353, 0, 226.41689, 0, "moves up behind the puck again"],
-     [0.70009, 0.75061, 226.41689, 0, 246.84195, 0, "steps forward into the shot"]
+     [0.72371, 0.90538, 213.9, 0, 246.50492, 0, "follows the puck forward while it spins"],
+     [0.90638, 1.00302, 246.50492, 0, 249.37547, 0, "small step into the shot"]
     ]
    },
    "theta": {
     "start": 79.5,
     "turns": [
-     [0.25, 0.29865, 79.5, -68.32583, "clockwise turn: the front of the blade taps the puck out to the right"],
-     [0.5488, 0.15006, -68.32583, 189.81957, "spins all the way around counter-clockwise, the blade comes in behind the puck"],
-     [0.72634, 0.09781, 189.81957, 230.04529, "the turn goes on through the shot into the right corner"]
+     [0.25, 0.15457, 79.5, -53.99534, "clockwise turn on the spot: the front of the blade taps the puck out to the right"],
+     [0.40457, 0.31461, -53.99534, -98.7114, "the turn goes on, the puck glides off the blade"],
+     [0.72371, 0.18167, -98.7114, 175.07785, "spins all the way around counter-clockwise, the blade comes in behind the puck"],
+     [0.9135, 0.19752, 175.07785, 245.95184, "the spin goes on through the shot into the right corner"]
     ]
    }
   },
   "E-G": {
-   "status": "moving: goalie (designed)",
-   "arc": {
-    "keys": [
-     [0.0, 26.0, "stands as in the puck.no picture"],
-     [0.2499, 26.0, "holds"]
-    ],
-    "moves": [
-     [0.25, 0.41, 26.0, 0.0, 10.0, 0.0, "guesses the Lillstøvel (same start) and slides to the attackers' left, which opens the right corner"]
-    ]
-   },
-   "theta": {
-    "start": 0.0
+   "status": "static (designed)",
+   "static": {
+    "arc_mm": 16.0,
+    "theta_deg": 0.0,
+    "why": "stands still, a little to the attackers' left of the middle"
    }
   },
   "W-RW": {
@@ -162,7 +155,7 @@
  ],
  "expect": {
   "goal": "E",
-  "goal_y_mm": [-18.4, -10.4]
+  "goal_y_mm": [-27.5, -19.5]
  },
- "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie's movement is ASSUMED; puck.no draws it standing still in the middle.", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace."]
+ "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie stands still, 10 mm nearer the attackers' left than in the picture, so the puck passes its stick (ASSUMED).", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace."]
 }

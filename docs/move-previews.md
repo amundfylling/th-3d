@@ -19,11 +19,31 @@ the contact rule (no overlap, every 0.25 ms), the slide check and the goal expec
 - Every figure starts where and as the puck.no picture draws it (`scripts/move-pictures/build.py` `picture_poses`), and the
   puck starts in the grip the text names. Exceptions are listed per clip in `differs` in `data/move-previews/previews.json`,
   and are shown on the feedback page.
-- ASSUMED: all timing, turn speeds and slot moves (there is no recording), and everything the goalie does (the pictures draw
-  it standing in the middle, where its stick closes the attackers' right corner).
+- ASSUMED: all timing, turn speeds and slot moves (there is no recording), and what the goalie does where the user has not
+  said it (the pictures draw it standing in the middle, where its stick closes the attackers' right corner).
 - The keyframe numbers were found by a search over the puck simulation, so that the puck follows the picture's path. Most
   moves depend on small differences: with the puck 0.15 mm elsewhere some of them miss (Omvendspjass and the two Agdurs at least). Do not round the numbers. A move that
   is kept needs tuning for robustness (`build-move.py --robustness`).
+
+## The user's feedback on the first 10 (2026-12-24)
+
+Seven clips were made again (traces `.v2`). Read this before making more moves; the user's words are in each move file's
+`reading`.
+
+| Move | The user | Now |
+|---|---|---|
+| Spjass | "It should just flick the puck with the stick standing still. It is only the rotation that makes the power." | the centre stays on the spot (arc 206.4 mm) and only turns |
+| Omvendspjass | "the player should not go back before performing the shot" | passes from the start position; follows the puck 35 mm forward while it spins, because the toe-groove pass goes forward and to the right |
+| Sørenfinte | "the centre should be forward facing from the beginning. The goalie must cover the shot until it makes the move." | starts facing forward; the goalie covers the left corner and leaves it 0.1 s after the fake begins |
+| Lillstøvelfinte | "the goalie should face backwards, It looks weird that it rotates like now" | the goalie faces its own goal (theta 180) throughout and slides without turning |
+| Lillstøvel, Näcka | "the goalie can stand in the middle" | the goalie stands still |
+| Agdur | left wing "forward facing, making the pass with the other side of the stick"; the defender "all the way back, with the stick facing towards the goal" | the wing turns clockwise from facing forward and passes with the front of the blade; E-RD at arc 232 mm, stick along the goal line |
+| Fakie Agdur, Lillhæl | works | unchanged |
+| Hjerpefinte | not marked | unchanged |
+
+Working rule from this (Claude's, not the user's words): the goalie stands still in the middle unless the move is a feint; in a
+feint it covers the shot first and only then reacts. "The middle" is the middle of the goal within a few mm of the picture's
+place (arc 26 mm), moved where the puck would otherwise touch its stick; each move file says how much.
 
 ## The clip
 
@@ -47,3 +67,5 @@ The clips are not committed: they are made again from the traces.
 as the artifact "Move animations" (https://claude.ai/artifact/RvyffUMFNs6NXnDKhq2j75). Each move has "Works" / "Needs change" and a comment, kept in the page's database
 (collection `reviews`, one document per move id of `data/encyclopedia/index.json`, with `clip` = the version of the clip that
 was judged). Publish new clips to the same page, so the feedback stays with the moves.
+When a clip is newer than the one that was judged, the page shows `changed` from `previews.json` with the user's earlier
+comment and asks for a new answer; the earlier answer is kept in the review's `earlier` list.

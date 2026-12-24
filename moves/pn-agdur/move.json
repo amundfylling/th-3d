@@ -7,14 +7,14 @@
   "player": "Centre",
   "level": 6
  },
- "trace_id": "trace.pn-agdur.v1",
+ "trace_id": "trace.pn-agdur.v2",
  "status": "proposed",
  "kind": "designed",
  "source_text": "Pass from center to left wing, back to the center and into the right corner",
  "references": ["references/combinations/puck-no-pictures/trick-agdur-d68ac5fd.png", "data/move-pictures/agdur.json", "data/combinations/nthf-catalogue.json"],
  "approved_reading": null,
- "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24). Every figure starts as the picture draws it; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path.",
- "window_s": [0.0, 1.9],
+ "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24), changed the same day after the user's comment on the first clip: \"This is typically done with the left winger forward facing, making the pass with the other side of the stick. The defender should stand all the way back, with the stick facing towards the goal to catch a potential missed shot.\" Every figure starts as the picture draws it unless its entry says otherwise; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path.",
+ "window_s": [0.0, 1.72],
  "puck": {
   "start": {
    "against": "W-C",
@@ -32,25 +32,25 @@
      [0.2499, 206.4, "waits in the start position of the picture"]
     ],
     "moves": [
-     [0.25, 0.54238, 206.4, 0, 207.59449, 0, "small slide along the slot with the pass"],
-     [0.67858, 1.16193, 207.59449, 0, 201.86765, 0, "moves up the slot to meet the return pass"],
-     [1.27735, 1.3964, 201.86765, 0, 246.95759, 0, "steps forward into the shot"]
+     [0.25, 0.40169, 206.4, 0, 200.74427, 0, "small slide along the slot with the pass"],
+     [0.73488, 1.0245, 200.74427, 0, 232.37861, 0, "moves up the slot to meet the return pass"],
+     [1.26112, 1.402, 232.37861, 0, 244.14781, 0, "steps forward into the shot"]
     ]
    },
    "theta": {
     "start": 190.0,
     "turns": [
-     [0.25, 0.29869, 190.0, 340.29389, "counter-clockwise turn: the back of the blade pushes the puck across to the left wing"],
-     [0.67858, 0.48335, 340.29389, 204.99877, "turns back while the puck is with the wing"],
-     [1.32499, 0.19896, 204.99877, 239.57906, "turns with the arriving puck and pushes it into the right corner"]
+     [0.25, 0.39988, 190.0, 356.07948, "counter-clockwise turn: the back of the blade pushes the puck across to the left wing"],
+     [0.73488, 0.28963, 356.07948, 204.75379, "turns back while the puck is with the wing"],
+     [1.28932, 0.08943, 204.75379, 254.31762, "turns with the arriving puck and pushes it into the right corner"]
     ]
    }
   },
   "E-RD": {
    "static": {
-    "arc_mm": 148.0,
-    "theta_deg": -92.5,
-    "why": "32 mm nearer its own goal than in the picture: where the picture draws it, its stick lies across the passing lane"
+    "arc_mm": 232.0,
+    "theta_deg": -5.0,
+    "why": "stands all the way back with the stick towards the goal, to stop a shot that misses (the user's correction of 2026-12-24)"
    },
    "status": "static (designed)"
   },
@@ -62,31 +62,25 @@
      [0.2999, 87.9, "waits in the start position of the picture"]
     ],
     "moves": [
-     [0.3, 0.55, 87.9, 0, 98.02609, 0, "moves a few mm to meet the pass"],
-     [0.77872, 0.90939, 98.02609, 0, 70.55081, 0, "moves back along the slot with the pass"]
+     [0.3, 0.55, 87.9, 0, 98.87552, 0, "moves a few mm to meet the pass"],
+     [0.78951, 1.04279, 98.87552, 0, 80.07336, 0, "moves back along the slot with the pass"]
     ]
    },
    "theta": {
-    "start": 82.0,
+    "start": 0.0,
     "turns": [
-     [0.63496, 0.09794, 82.0, 81.74639, "small turn as the puck arrives"],
-     [0.78425, 0.23191, 81.74639, 175.77594, "counter-clockwise turn: the back of the blade pushes the puck back to the centre"]
+     [0.3, 0.25, 0.0, -58.0, "turns clockwise from facing forward, so the front of the blade meets the pass"],
+     [0.60002, 0.05141, -58.0, -56.28703, "gives way a little as the puck arrives"],
+     [0.70211, 0.24359, -56.28703, -149.913, "clockwise turn: the front of the blade pushes the puck back to the centre"]
     ]
    }
   },
   "E-G": {
-   "status": "moving: goalie (designed)",
-   "arc": {
-    "keys": [
-     [0.0, 26.0, "stands as in the puck.no picture"],
-     [0.4499, 26.0, "holds"]
-    ],
-    "moves": [
-     [0.45, 0.75, 26.0, 0.0, 10.0, 0.0, "follows the puck to the attackers' left, which opens the right corner"]
-    ]
-   },
-   "theta": {
-    "start": 0.0
+   "status": "static (designed)",
+   "static": {
+    "arc_mm": 19.0,
+    "theta_deg": 0.0,
+    "why": "stands still, a little to the attackers' left of the middle"
    }
   },
   "W-RW": {
@@ -164,18 +158,10 @@
    "after": "after_pass"
   },
   {
-   "id": "catch",
-   "figure": "W-LW",
-   "group": 0,
-   "part": "blade, back side",
-   "phase": "catch",
-   "after": "after_catch"
-  },
-  {
    "id": "return",
    "figure": "W-LW",
-   "group": 1,
-   "part": "blade, back side",
+   "group": -1,
+   "part": "blade, front side",
    "phase": "return",
    "after": "after_return"
   },
@@ -190,7 +176,7 @@
  ],
  "expect": {
   "goal": "E",
-  "goal_y_mm": [-28.7, -14.0]
+  "goal_y_mm": [-28.7, -23.9]
  },
- "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie's movement is ASSUMED; puck.no draws it standing still in the middle.", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace.", "The opponent's right defender stands 32 mm nearer its goal than in the picture, or its stick would stop both passes."]
+ "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie stands still, 7 mm nearer the attackers' left than in the picture, so the puck passes its stick (ASSUMED).", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace.", "The left wing faces forward and the opponent's right defender stands all the way back, as the user described the typical opening for an Agdur; the puck.no picture draws them differently."]
 }

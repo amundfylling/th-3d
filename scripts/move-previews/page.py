@@ -37,7 +37,7 @@ def main():
         im = Image.alpha_composite(Image.new("RGBA", im.size, "white"), im).convert("RGB")
         im.thumbnail((900, 900), Image.LANCZOS)
         im.save(OUT / f"{i}-puckno.jpg", quality=84)
-        moves.append({"id": i, "name": m["name"].split(" / ")[0], "level": m["level"], "text": m["description"], "differs": c["differs"],
+        moves.append({"id": i, "name": m["name"].split(" / ")[0], "level": m["level"], "text": m["description"], "differs": c["differs"], "changed": c.get("changed", []),
                       "clip": f"{i}.mp4", "poster": f"{i}.jpg", "picture": f"{i}-puckno.jpg",
                       "version": hashlib.sha256(clip.read_bytes()).hexdigest()[:12]})
     page = (Path(__file__).parent / "page.html").read_text()
