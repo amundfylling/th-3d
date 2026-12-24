@@ -33,15 +33,13 @@ All analysis videos share remotion/AnalysisVideo.tsx.
 Move pictures (still pictures of the NTHF moves, docs/move-pictures.md, PROPOSED): the 51 puck.no pictures are redrawn on our rink
 with every figure placed and turned as puck.no draws it (user rule 2026-11-10: the puck.no pictures are correct), read off the
 pictures by `scripts/move-pictures/detect.py`; 70 more moves are drawn from the NTHF text. `npm run pictures:moves`.
-The skater is built from a Thingiverse STL (thing:6898521 by MAVRIS, CC BY-SA, keep the attribution), 56.85 mm tall (the file's
-own size, user decision 2026-10-12). Since 2026-10-12 the assets, contacts, footprints, traces and videos all use it (user:
-"Switch now"); the parametric mold stays in data/figure-molds.json as the shape record; see docs/skater-stl.md.
+There are exactly two figures, and everything uses them (user, 2026-12-23: "Use the latest players and the resculpted goalie.
+Delete the old players"): the skater from a Thingiverse STL (thing:6898521 by MAVRIS, CC BY-SA, keep the attribution; 56.85 mm
+tall, user decision 2026-10-12; docs/skater-stl.md) and the user's resculpted goalie (assets/figures/goalie_resculpt/*.stl,
+54 mm; docs/goalie-resculpt.md). The older proxies, parametric molds and photo-warped goalie were deleted; do not rebuild
+them. How the figures are built and what to rerun after a change: docs/players.md.
 Shovel #17 is also rebuilt on the move engine with the STL skater (PROPOSED, DESIGNED: moves/shovel-17-v3/, video
 validation/moves/shovel-17-v3.mp4; no overlap exception, slide check passed); see docs/shovel-17-v3.md.
-A PROPOSED goalie bent toward the user's photo outlines (data/figures/goalie-warp.json, assets/figures/goalie_warp_*; no goalie 3D model exists online)
-sits beside the current goalie and is NOT in use; see docs/goalie-warp.md.
-A second PROPOSED goalie, resculpted from the photos by the user (assets/figures/goalie_resculpt/*.stl, not in use), scores about the
-same as the warped one; see docs/goalie-resculpt.md.
 All analysis videos share remotion/AnalysisVideo.tsx; preview, draft and export them with `scripts/video.ts` (docs/video-workflow.md;
 move text in `moves/<id>/story.json`, `build-move.py <id> --presentation`). The scene is drawn by `remotion/scene-render.ts`
 (the end screens reuse the drawn frame, about 1.7x faster per frame; `--plain-render` is the reference; docs/video-workflow.md section 8).

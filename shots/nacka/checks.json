@@ -8,14 +8,14 @@
   {
    "obstacle": "E-G",
    "phase": "shot_blade",
-   "min_clearance_mm": 24.581,
+   "min_clearance_mm": 22.965,
    "t_at_min": 4.3505
   },
   {
    "obstacle": "E-G",
    "phase": "shot_free",
-   "min_clearance_mm": 0.155,
-   "t_at_min": 4.40175
+   "min_clearance_mm": 0.433,
+   "t_at_min": 4.399
   },
   {
    "obstacle": "W-C",

@@ -5,12 +5,12 @@
  "shot": "Hjerpefinte (centre, NTHF)",
  "geometry_version": "0.6.0",
  "asset_refs": {
-  "figure_molds_sha256": "9ee1f7bf4c0ae689d9a9102b987b581e0b8d4b641ac4ce4cb8d6a2fef3b8d4e3",
-  "skater_glb_sha256": "ae8f98b51123c8680b4d3ff1eeeb5e9eea5f195234a4320ed68408f2a8b49e30",
-  "goalie_glb_sha256": "76312ad5760356e66e8481855f07c6c3b2555a0a348dbe018c5137384c65d929",
+  "figure_molds_sha256": "04fb71886852a9f429740ca578e2f35b2245cb606a437252631d82355a1fece7",
+  "skater_glb_sha256": "bb4b51c11545122bd56e64a2c3e2c5c684e819c33e66813e14992cba1785ced5",
+  "goalie_glb_sha256": "1d4e74ca12d60961542f431ec9056dfc925bbdd8a8baddec60109d46d6b0e279",
   "skater_scale_k": 1.19154,
-  "goalie_scale_k": 1.1421889791935147,
-  "git_commit": "53c32b2bebdd9d2aea1d9428c4721e5e80db50ee"
+  "goalie_scale_k": 1.14219,
+  "git_commit": "1c3bc847cb324aa92f62e5c63e324ad879dc1c03"
  },
  "source": {
   "move_file": "moves/hjerpefinte/move.json",
@@ -32,14 +32,14 @@
  "engine": {
   "path": "scripts/shotlib",
   "contact_footprints": "data/figures/contact-footprints.json",
-  "contact_footprints_sha256": "6ca7f9502a9ac3fbeb892b7d841c717af6bcabc1a0f4d1d708fdbc59769438d3",
-  "code_sha256": "aa1f0584108fed5f3142fef44005476d782789d6a0727aa2370625ff1e0f6f73",
+  "contact_footprints_sha256": "aded39d04d99adcec167597ebf2b2d96b098fd2447745f23daa87b4ccb1c140c",
+  "code_sha256": "a82f74464865004d92b84047dd6925dbf3a53370120cb62d25a143e6beb02f30",
   "inputs_sha256": {
-   "data/geometry.json": "b625d2233a62f87b1d3aa3301411774d8c94ad687e945a317e34a03e3938197f",
+   "data/geometry.json": "7342804b3fa38779826f0b0508207214aeefd23713c7c80659bd13452bb34b4f",
    "validation/12-hardware-report.json": "9922135cf1f8eef92db99d858ed75cf240642e6f9be60fc708c9dff77138602c",
    "validation/16-assembly-poses.json": "e554dab779c7771692c63b6815beaef2868681e774cbdb3c69d382638d5a3908",
-   "data/figures/contact-footprints.json": "6ca7f9502a9ac3fbeb892b7d841c717af6bcabc1a0f4d1d708fdbc59769438d3",
-   "shots/spjass/checks.json": "24eea5f569bcf940c7bc3279e05c75474ed6fb507f601be7a0384ec806e40c5b"
+   "data/figures/contact-footprints.json": "aded39d04d99adcec167597ebf2b2d96b098fd2447745f23daa87b4ccb1c140c",
+   "shots/spjass/checks.json": "49f6b6ba7805eb9b89a3836ad08b7eec41811b8896ec37d9694687bc249fe30b"
   }
  },
  "time_base": {

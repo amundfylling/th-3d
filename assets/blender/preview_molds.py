@@ -1,4 +1,4 @@
-"""Development preview of the figure molds: joined mesh -> out/figures/<kind>.npz (for fit-figure-views.py)
+"""The figures as plain meshes: joined mesh -> out/figures/<kind>.npz (for fit-figure-views.py)
 and four quick views -> out/figures/<kind>-views.png.
 
     /root/venvs/blender/bin/python assets/blender/preview_molds.py [skater|goalie ...]
@@ -34,14 +34,14 @@ def join(parts, name):
     return ob
 
 
-def dump(ob, path, ratio=0.06, max_tris=None):
-    """Decimated copy (fitting only needs the silhouette) -> npz."""
+def dump(ob, path, max_tris):
+    """Decimated copy -> npz: for the photo fits, the contact footprints and the reach of a figure."""
     tmp = ob.copy()
     tmp.data = ob.data.copy()
     bpy.context.scene.collection.objects.link(tmp)
     mod = tmp.modifiers.new("dec", "DECIMATE")
     ob.data.calc_loop_triangles()
-    mod.ratio = min(1.0, max_tris / len(ob.data.loop_triangles)) if max_tris else ratio
+    mod.ratio = min(1.0, max_tris / len(ob.data.loop_triangles))
     bpy.ops.object.select_all(action="DESELECT")
     bpy.context.view_layer.objects.active = tmp
     tmp.select_set(True)
@@ -60,16 +60,9 @@ def dump(ob, path, ratio=0.06, max_tris=None):
 
 for kind in (sys.argv[1:] or ["skater", "goalie"]):
     sb.reset_scene()
-    parts = fm.build_skater() if kind == "skater" else fm.build_goalie()
+    parts = fm.build_skater(finished=False) if kind == "skater" else fm.build_goalie()
     ob = join(parts, f"Mold.{kind}")
-    m_ = fm.load_molds()[kind]
-    if m_.get("paint"):
-        for k in KEYS:
-            if f"prev_{k}" not in [m.name for m in ob.data.materials]:
-                ob.data.materials.append(bpy.data.materials[f"prev_{k}"])
-        fm.apply_paint(ob, m_, lambda k: f"prev_{k}")
-    # the STL skater body is already coarse: keep about as many triangles as the decimated parametric mold had
-    v = dump(ob, OUT / f"{kind}.npz", max_tris=22000 if (kind == "skater" and m_.get("stl")) else None)
+    v = dump(ob, OUT / f"{kind}.npz", {"skater": 22000, "goalie": 40000}[kind])
     print(kind, "verts", len(v), "bbox mm", v.min(0).round(2), v.max(0).round(2))
     sb.set_world(0.6)
     sb.add_sun(3.0, (40, 10, 30))

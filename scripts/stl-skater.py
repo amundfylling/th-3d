@@ -1,20 +1,13 @@
-"""Skater body from the Thingiverse STL (thing:6898521, MAVRIS, CC BY-SA) in the mold frame, and its colour regions.
-PROPOSED, beside the parametric skater (docs/skater-stl.md). Steps (npm run players:stl runs them in order):
+"""Skater body from the Thingiverse STL (thing:6898521, MAVRIS, CC BY-SA) in the mold frame (docs/skater-stl.md).
 
-    /root/venvs/blender/bin/python scripts/stl-skater.py align    # needs out/figures/skater.npz (preview_molds.py skater)
-    (fit-figure-views.py x3 and fit-figure-overhead.py with out/figures/skater-stl.npz, --out validation/players/stl)
-    /root/venvs/blender/bin/python scripts/stl-skater.py finish   # scale, stick, runner
-    /root/venvs/blender/bin/python scripts/stl-skater.py paint    # colour regions
+    node scripts/py.ts scripts/stl-skater.py paint    # colour regions; needs scipy and OpenCV
 
-align: the body STL (file mm) is placed in the mold frame (origin = fixture axis at the socket underside, +x facing, +y
-  the figure's left). The axis is the centre of the STL's round base disc (the mount socket), the base underside is
-  z = 0. Uniform scale and yaw are fitted to the parametric mold, so mold units and the fitted photo cameras keep their
-  meaning. Writes data/figures/skater-stl.json (source, alignment) and out/figures/skater-stl.npz (for the fits).
-finish: k from the overhead fit of the STL body; the wire stick with the traced blade kept in mm; a runner under the
-  STL's right boot. The STL's own stick (a round printable rod at another angle) is not used.
+The alignment, the scale, the wire stick and the runner are data (data/figures/skater-stl.json). They were fitted once, in
+October 2026, against the first hand-built skater, which is no longer in the repository (last version: git 1a05c4d).
 paint: kit / blue / skin per triangle of the once-subdivided body, voted from the user's turntable frames at the cameras
   fitted to the STL (painter's z-buffer, weight = facing), skin only on the head, unseen triangles filled from
-  neighbours, then smoothed. Writes data/figures/skater-stl-paint.json and validation/players/stl/paint-check.png.
+  neighbours, then smoothed. Writes data/figures/skater-stl-paint.json and validation/players/paint-check.png.
+surface: the body as the assets use it: hand-sculpt lumps smoothed, colour borders cut as smooth curves.
 """
 import base64
 import json
@@ -27,8 +20,6 @@ from pathlib import Path
 
 import numpy as np
 from PIL import Image
-from scipy.optimize import minimize
-from scipy.spatial import cKDTree
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import figure_views as fv  # noqa: E402
@@ -37,13 +28,11 @@ REPO = fv.REPO
 ZIP = REPO / "references" / "models" / "thingiverse-6898521" / "STIGA HOCKEY PLAYER - 6898521.zip"
 BODY = "files/STIGA_HOCKEY_PLAYER.stl"
 SPEC_JSON = REPO / "data" / "figures" / "skater-stl.json"
-MOLDS_JSON = REPO / "data" / "figure-molds.json"
 PAINT_JSON = REPO / "data" / "figures" / "skater-stl-paint.json"
 OUT = REPO / "out" / "figures"
-VAL = REPO / "validation" / "players" / "stl"
+VAL = REPO / "validation" / "players"
 SMOOTH_ITERS = 20
 SKIN_MIN_Z = 36.0  # mold units: skin (face) only on the head
-BASE_H = 0.2  # file mm: vertices this close to the lowest point form the base disc underside
 
 
 def load_stl(name=BODY):
@@ -123,111 +112,6 @@ def write_npz(spec, stick):
     return P
 
 
-def align():
-    """Axis, yaw and a provisional scale (mold units) from the parametric mold; writes the spec's source and alignment."""
-    molds = json.loads(MOLDS_JSON.read_text())
-    v, t = load_stl()
-    z0 = v[:, 2].min()
-    disc = v[v[:, 2] < z0 + BASE_H]
-    axis = [(disc[:, 0].min() + disc[:, 0].max()) / 2, (disc[:, 1].min() + disc[:, 1].max()) / 2, z0]
-    d = np.load(OUT / "skater.npz")
-    keys = [str(k) for k in d["keys"]]
-    mv = d["verts"][np.unique(d["tris"][d["labels"] != keys.index("stick_metal")])]
-    tree = cKDTree(mv)
-    h0 = (mv[:, 2].max() - mv[:, 2].min()) / (v[:, 2].max() - z0)
-    samp = v[::3]
-
-    def place(p, pts):
-        return to_mold(pts, {"alignment": {"axis_file_mm": axis, "yaw_deg": p[1], "scale_mold_units_per_file_mm": p[0]}})
-
-    def cost(p):
-        q = place(p, samp)
-        d1, _ = tree.query(q)
-        d2, _ = cKDTree(q).query(mv[::2])
-        return float(np.mean(np.minimum(d1, 3) ** 2) + np.mean(np.minimum(d2, 3) ** 2))
-    best = min((minimize(cost, [h0, y0], method="Powell") for y0 in (-30, 0, 30, 60)), key=lambda r: r.fun)
-    s, yaw = float(best.x[0]), float(best.x[1])
-    P = place(best.x, v)
-    d1, _ = tree.query(P)
-    d2, _ = cKDTree(P).query(mv)
-    spec = {
-        "schema": "skater-stl/1",
-        "description": "Skater body from a third-party STL in the mold frame (scripts/stl-skater.py): origin = fixture axis at the socket "
-                       "underside, +x facing, +y the figure's left; mold units x scale.k_mm_per_mold_unit = mm. PROPOSED: the assets "
-                       "assets/figures/skater_stl_*.glb sit beside the parametric skater; contacts, footprints and traces still use the parametric mold.",
-        "source": {"reference_id": "thingiverse_6898521_stiga_hockey_player", "file": str(ZIP.relative_to(REPO)), "member": BODY,
-                   "license": "CC BY-SA", "attribution": "STIGA HOCKEY PLAYER by MAVRIS, https://www.thingiverse.com/thing:6898521",
-                   "status": "traced",
-                   "note": "A sculpt of the STIGA skater mold: same pose and handedness as the user's skater no. 21. Used for the body only; "
-                           "its round printable stick is replaced by the traced wire stick."},
-        "alignment": {"axis_file_mm": [round(c, 4) for c in axis], "yaw_deg": round(yaw, 3), "scale_mold_units_per_file_mm": round(s, 5),
-                      "method": "axis = centre of the base disc (file z < min + 0.2 mm), underside -> z = 0; scale and yaw fitted to the "
-                                "parametric mold (symmetric nearest-point distance clipped at 3 units, stick excluded), so mold units and "
-                                "the fitted photo cameras keep their meaning",
-                      "residual_mold_units": {"stl_to_mold_median": round(float(np.median(d1)), 3), "stl_to_mold_p90": round(float(np.percentile(d1, 90)), 3),
-                                              "mold_to_stl_median": round(float(np.median(d2)), 3), "mold_to_stl_p90": round(float(np.percentile(d2, 90)), 3)},
-                      "file_height_mm": round(float(v[:, 2].max() - z0), 3), "body_height_mold_units": round(float(P[:, 2].max()), 3)}}
-    SPEC_JSON.write_text(json.dumps(spec, indent=1) + "\n")
-    write_npz(spec, molds["skater"]["stick"])
-    print(json.dumps(spec["alignment"], indent=1))
-
-
-def finish():
-    """Scale = the STL file's own size (user decision 2026-10-12), the wire stick with the traced blade kept in mm
-    (data/geometry.json contact blade) and a runner under the STL's right boot; rewrites the fitting mesh. The overhead fit
-    of the STL body (validation/players/stl/overhead-fit.json) is kept as a check."""
-    spec = load_spec()
-    molds = json.loads(MOLDS_JSON.read_text())
-    g = json.loads((REPO / "data" / "geometry.json").read_text())
-    ov = json.loads((VAL / "overhead-fit.json").read_text())
-    k_old = json.loads((REPO / "validation" / "players" / "overhead-fit.json").read_text())["scale_k_mm_per_mold_unit"]
-    k_ov = ov["scale_k_mm_per_mold_unit"]
-    k = round(1.0 / spec["alignment"]["scale_mold_units_per_file_mm"], 5)  # file mm = asset mm
-    a = next(x for x in g["figure_assets"] if x["kind"] == "skater")
-    blade_mm = next(c for c in a["contact_shapes"] if c["kind"] == "blade")["geometry"]["points_mm"]
-    heel, toe = np.array(blade_mm[0][:2]), np.array(blade_mm[1][:2])
-    old = molds["skater"]["stick"]
-    h_old = np.array(old["blade"][0])
-    r = k_old / k  # parametric mold units -> STL mold units for lengths given in mm
-    heel_u, toe_u = heel / k, toe / k
-    shaft = [old["shaft"][0]] + [[*(heel_u + (np.array(p[:2]) - h_old) * r), p[2] * r] for p in old["shaft"][1:]]
-    stick = {"shaft": [[round(float(c), 4) for c in p] for p in shaft], "shaft_r": round(old["shaft_r"] * r, 4),
-             "blade": [[round(float(c), 4) for c in heel_u], [round(float(c), 4) for c in toe_u]],
-             "blade_h": round(float(blade_mm[2][2]) / k, 4), "blade_t": round(old["blade_t"] * r, 4),
-             "note": "Blade heel/toe and height kept in mm from the traced contact blade (data/geometry.json, official overhead); "
-                     "shaft top in the upper glove (parametric mold point, same mold units); wire radius and blade thickness kept in mm."}
-    v, _t = load_stl()
-    P = to_mold(v, spec)
-    far = P[np.hypot(P[:, 0], P[:, 1]) > 8]  # the right (pushing) boot, away from the socket
-    z0 = float(far[:, 2].min())
-    b = far[far[:, 2] < z0 + 0.6][:, :2]
-    c = b.mean(0)
-    dirn = np.linalg.svd(b - c)[2][0]
-    tt = (b - c) @ dirn
-    ends = sorted([c + dirn * tt.min(), c + dirn * tt.max()], key=lambda p: p[0])
-    runner = {"a": [round(float(x), 3) for x in ends[0]], "b": [round(float(x), 3) for x in ends[1]],
-              "height": round(z0 + 0.3, 3), "thickness": molds["skater"]["runner"]["thickness"],
-              "note": "Metal runner from the ice up into the STL's right boot (boot underside z0 + 0.3 units overlap); ends from the boot "
-                      "underside (vertices within 0.6 units of its lowest point, principal axis). The STL boot floats above the ice by about "
-                      "the runner height."}
-    spec["scale"] = {"k_mm_per_mold_unit": k, "status": "traced",
-                     "source": "user decision 2026-10-12 ('Use the measurement from thingiverse, 57 mm'): the STL file's own size, file mm = asset mm",
-                     "body_height_mm": round(float(P[:, 2].max() * k), 2), "file_scale": round(spec["alignment"]["scale_mold_units_per_file_mm"] * k, 4),
-                     "uncertainty_mm": None,
-                     "checks": {"overhead_fit_k": k_ov, "overhead_fit_body_height_mm": round(float(P[:, 2].max() * k_ov), 2),
-                                "parametric_overhead_k": k_old, "catalog_height": "approx. 57 mm (datum unspecified)"},
-                     "note": "Not a ruler measurement of the user's skater. The overhead fit with the STL shape (ASSUMED preview scale) gives "
-                             f"{P[:, 2].max() * k_ov:.1f} mm, within 1% of the file; the parametric mold gave 51.1 mm."}
-    base = P[(P[:, 2] < 0.05) & (np.hypot(P[:, 0], P[:, 1]) < 9)]
-    socket = {"r_bottom": round(float(np.hypot(base[:, 0], base[:, 1]).max()), 3), "height": 3.0,
-              "note": "The STL's round base disc (the mount socket) at the ice; height read from its radius profile (the boot starts "
-                      "about 3 units up). The key bore is not modelled on the STL body."}
-    spec["stick"], spec["runner"], spec["socket"] = stick, runner, socket
-    SPEC_JSON.write_text(json.dumps(spec, indent=1) + "\n")
-    write_npz(spec, stick)
-    print(json.dumps({"scale": spec["scale"], "stick": stick, "runner": runner}, indent=1))
-
-
 def paint_classes(rgb):
     """Colour classes for painting: wider than fv.colour_classes (which are tuned for clean silhouettes) so that shaded
     yellow (lower back, under the arms) and the face still vote; hues as in figure_views.py."""
@@ -249,6 +133,7 @@ def fitted_cameras():
 
 def paint(min_iou=0.85):
     import cv2
+    write_npz(load_spec(), load_spec()["stick"])
     v, t = load_stl()
     V, T = subdivide(to_mold(v, load_spec()), t)
     d = np.load(OUT / "skater-stl.npz")
@@ -350,5 +235,140 @@ def paint_labels():
     return np.frombuffer(zlib.decompress(base64.b64decode(d["labels_b64_zlib"])), np.uint8)
 
 
+# ---- Surface for the assets: smoothed sculpt marks and clean colour borders (2026-12-23) -----------------------
+SMOOTH = {"passes": 120, "lam": 0.6, "mu": -0.61, "keep_below_mm": 13.0, "full_above_mm": 18.0, "face_weight": 0.1, "max_move_mm": 0.6, "fold_cos": 0.3, "fold_rounds": 12}  # Taubin; the puck is 12 mm high
+PAINT_BLUR = {"passes": 14, "min_island_mm2": 6.0}
+
+
+def _vertex_average(V, T):
+    """Sparse matrix: each vertex -> the mean of its edge neighbours."""
+    from scipy.sparse import coo_matrix, diags
+    e = np.r_[T[:, :2], T[:, 1:], T[:, [2, 0]]]
+    e = np.r_[e, e[:, ::-1]]
+    A = coo_matrix((np.ones(len(e)), (e[:, 0], e[:, 1])), (len(V),) * 2).tocsr()
+    A.data[:] = 1
+    return diags(1 / np.maximum(np.asarray(A.sum(1)).ravel(), 1)) @ A
+
+
+def _face_normals(V, T):
+    n = np.cross(V[T[:, 1]] - V[T[:, 0]], V[T[:, 2]] - V[T[:, 0]])
+    return n / (np.linalg.norm(n, axis=1, keepdims=True) + 1e-15)
+
+
+def smooth_shape(V, T, k, lab):
+    """Taubin smoothing (no shrinkage) of the hand-sculpted lumps. Everything the puck can touch (below keep_below_mm) keeps
+    its exact shape, so contacts and traces do not depend on it."""
+    s = SMOOTH
+    A = _vertex_average(V, T)
+    w = np.clip((V[:, 2] * k - s["keep_below_mm"]) / (s["full_above_mm"] - s["keep_below_mm"]), 0, 1)[:, None]
+    face = np.zeros((len(V), 1))  # the face keeps its features
+    face[np.unique(T[lab == 2])] = 1
+    for _ in range(6):
+        face = A @ face
+    w = w * (1 - (1 - s["face_weight"]) * np.clip(face, 0, 1))
+    n0, lim = _face_normals(V, T), s["max_move_mm"] / k
+    for _ in range(s["fold_rounds"]):
+        P = V.copy()
+        for _ in range(s["passes"]):
+            for f in (s["lam"], s["mu"]):
+                P = P + f * w * (A @ P - P)
+        D = P - V
+        d = np.linalg.norm(D, axis=1, keepdims=True)
+        P = V + D * np.tanh(d / lim) * lim / (d + 1e-12)
+        # smoothing folds the surface inside narrow creases (the mouth of the glove cuff): hold those triangles, try again
+        fold = (n0 * _face_normals(P, T)).sum(1) < s["fold_cos"]
+        if not fold.any():
+            return P
+        hold = np.zeros((len(V), 1))
+        hold[np.unique(T[fold])] = 1
+        for _ in range(2):
+            hold = np.maximum(hold, (A @ hold > 0) * 1.0)
+        for _ in range(3):  # a soft edge, so that the held part does not stand out
+            hold = np.maximum(hold, A @ hold)
+        w = w * (1 - hold)
+    raise RuntimeError(f"smoothing still folds {fold.sum()} triangles")
+
+
+def _drop_islands(V, T, lab, k):
+    """Colour patches smaller than min_island_mm2 take the colour around them."""
+    from scipy.sparse import coo_matrix
+    from scipy.sparse.csgraph import connected_components
+    lab = lab.copy()
+    e = np.sort(np.r_[T[:, :2], T[:, 1:], T[:, [2, 0]]], 1)
+    f = np.tile(np.arange(len(T)), 3)
+    o = np.lexsort((e[:, 1], e[:, 0]))
+    e, f = e[o], f[o]
+    same = (e[1:] == e[:-1]).all(1)
+    a, b = f[:-1][same], f[1:][same]
+    area = np.linalg.norm(np.cross(V[T[:, 1]] - V[T[:, 0]], V[T[:, 2]] - V[T[:, 0]]), axis=1) / 2 * k * k
+    for _ in range(4):
+        m = lab[a] == lab[b]
+        n, c = connected_components(coo_matrix((np.ones(m.sum()), (a[m], b[m])), (len(T),) * 2), directed=False)
+        small = np.bincount(c, area, n) < PAINT_BLUR["min_island_mm2"]
+        if not small.any():
+            break
+        votes = np.zeros((n, 3))
+        x = ~m
+        np.add.at(votes, (c[a[x]], lab[b[x]]), 1)
+        np.add.at(votes, (c[b[x]], lab[a[x]]), 1)
+        hit = small[c] & (votes[c].sum(1) > 0)
+        lab[hit] = votes.argmax(1)[c[hit]]
+    return lab
+
+
+def cut_borders(V, T, lab, k):
+    """Colour borders as smooth curves: the per-triangle regions become blurred per-vertex shares, and every triangle that a
+    border crosses is split along it. New vertices lie on existing edges or faces, so the shape does not change."""
+    lab = _drop_islands(V, T, lab, k)
+    A = _vertex_average(V, T)
+    F, n = np.zeros((len(V), 3)), np.zeros(len(V))
+    for j in range(3):
+        np.add.at(F, (T[:, j], lab), 1)
+        np.add.at(n, T[:, j], 1)
+    F /= n[:, None]
+    for _ in range(PAINT_BLUR["passes"]):
+        F = 0.5 * F + 0.5 * (A @ F)
+    L = F.argmax(1)
+    verts, cut = list(map(tuple, V)), {}
+
+    def crossing(a, b):
+        key = (min(a, b), max(a, b))
+        if key not in cut:
+            a, b = key
+            da, db = F[a, L[a]] - F[a, L[b]], F[b, L[b]] - F[b, L[a]]
+            t = min(max(da / (da + db + 1e-12), 0.02), 0.98)
+            cut[key] = len(verts)
+            verts.append(tuple(V[a] + t * (V[b] - V[a])))
+        return cut[key]
+    tris, labs = [], []
+    for a, b, c in T.tolist():
+        la, lb, lc = L[a], L[b], L[c]
+        if la == lb == lc:
+            tris.append((a, b, c)); labs.append(la)
+        elif la != lb and lb != lc and lc != la:
+            ab, bc, ca = crossing(a, b), crossing(b, c), crossing(c, a)
+            m = len(verts)
+            verts.append(tuple((np.array(verts[ab]) + verts[bc] + verts[ca]) / 3))
+            for p, q, r in ((a, ab, ca), (b, bc, ab), (c, ca, bc)):
+                tris += [(p, q, m), (p, m, r)]; labs += [L[p]] * 2
+        else:
+            while not (L[b] == L[c] != L[a]):  # rotate: a is the odd one out
+                a, b, c = b, c, a
+            ab, ca = crossing(a, b), crossing(c, a)
+            tris += [(a, ab, ca), (ab, b, c), (ab, c, ca)]; labs += [L[a], L[b], L[b]]
+    return np.array(verts), np.array(tris, np.int32), np.array(labs)
+
+
+def surface(spec, finished=True):
+    """(vertices in mold units, triangles, colour region per triangle) of the skater body: with the sculpt marks smoothed and
+    the colour borders cut clean, or the raw sculpt."""
+    v, t = load_stl()
+    V, T = subdivide(to_mold(v, spec), t)
+    lab = paint_labels()
+    assert len(lab) == len(T), "paint labels do not match the subdivided STL; rerun scripts/stl-skater.py paint"
+    k = spec["scale"]["k_mm_per_mold_unit"]
+    return cut_borders(smooth_shape(V, T, k, lab), T, lab.astype(int), k) if finished else (V, T, lab)
+
+
 if __name__ == "__main__":
-    {"align": align, "finish": finish, "paint": paint}[sys.argv[1]]()
+    {"paint": paint}[sys.argv[1]]()

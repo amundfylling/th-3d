@@ -24,7 +24,7 @@ These are the existing npm scripts, in dependency order. Each iteration's doc ha
 | --- | --- | --- | --- |
 | 1 | Geometry checks | `npm run check` (typecheck, validate, test) | docs/geometry.md |
 | 2 | Traces from the references | `npm run trace:board`, `trace:slots`, `trace:goals` and their `render:*` overlays | docs/board-trace.md, docs/tracks.md, docs/goals.md |
-| 3 | Figures | `players:frames`, `players:preview`, `players:fit`, `players:overhead`, `players:define`, `blender:figures` | docs/players.md, docs/figures.md |
+| 3 | Figures | `players:frames`, `players:preview`, `players:fit`, `players:overhead`, `players:define`, `blender:figures` | docs/players.md |
 | 4 | Blender scene | `blender:rink`, `blender:hardware`, `assembly:poses`, `blender:assembly`, `blender:materials`, `blender:appearance` | docs/blender.md, docs/materials.md |
 | 5 | Remotion | `remotion:assets`, `remotion:stills` | docs/remotion.md |
 | 6 | Shots | `shot:21` ... `shot:24`, `video:shovel-17` | docs/shot21.md ... docs/shot25.md |

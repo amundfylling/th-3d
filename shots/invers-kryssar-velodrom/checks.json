@@ -8,8 +8,8 @@
   {
    "obstacle": "E-G",
    "phase": "shot_free",
-   "min_clearance_mm": 0.24,
-   "t_at_min": 2.216
+   "min_clearance_mm": 1.646,
+   "t_at_min": 2.2145
   },
   {
    "obstacle": "E-RD",

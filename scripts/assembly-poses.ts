@@ -1,6 +1,6 @@
 // Static poses for all 12 figures from the pure pose functions (iteration 16; figure molds 2026-09-30).
 // Each figure stands where it stands in the official overhead: where the mold fit on the overhead exists
-// (validation/players/overhead-fit.json: socket on the slot centreline, heading fitted) its pivot and
+// (data/figures/rest-poses.json: socket on the slot centreline, heading fitted) its pivot and
 // heading are used; otherwise the iteration-16 rule (midpoint of the hidden slot stretch), theta 0.
 import { readFileSync, writeFileSync } from "node:fs";
 import type { GeometryFile } from "../src/model/geometry.ts";
@@ -10,7 +10,7 @@ import { goaliePose, linearDeterminant, skaterPose, type Pose } from "../src/mod
 type EndCheck = { pid: string; end: string; observed: [number, number]; predicted: [number, number]; occluder: string | null };
 const g = JSON.parse(readFileSync("data/geometry.json", "utf8")) as GeometryFile;
 const slots = JSON.parse(readFileSync("validation/slots-report.json", "utf8")) as { end_checks: EndCheck[] };
-const fit = JSON.parse(readFileSync("validation/players/overhead-fit.json", "utf8")) as { figures: Record<string, { pivot_mm: [number, number]; heading_deg: number }> };
+const fit = JSON.parse(readFileSync("data/figures/rest-poses.json", "utf8")) as { figures: Record<string, { pivot_mm: [number, number]; heading_deg: number }> };
 const map = g.image_to_world.find((m) => m.id === "map.overhead.preview")!.matrix;
 const toW = ([u, v]: [number, number]): [number, number] => [map[0] * u + map[1] * v + map[2], map[3] * u + map[4] * v + map[5]];
 const det = map[0] * map[4] - map[1] * map[3];

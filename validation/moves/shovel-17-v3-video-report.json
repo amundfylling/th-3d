@@ -13,16 +13,16 @@
  },
  "model": {
   "geometry_version": "0.6.0",
-  "scene_glb_sha256": "cf0449beee56dc5153eb0526cb1cac1d98e56aa0b2bad8a4367f56a6880b4720"
+  "scene_glb_sha256": "9c5e1355e676f5ada07b9ab34f247a4f181c157cf936c3b857fa2f25a029c101"
  },
  "trace": {
   "trace_id": "trace.shovel-17-v3.v1",
   "status": "proposed",
-  "sha256": "da4d43dfd288665f9eb73c23aa411b87f28b308ab21f1215802548de335d568b"
+  "sha256": "7cef101bb65e1c7aef1461414ad63182719c384a483a0431c23692d313e6381d"
  },
  "analysis_spec": {
   "analysis_id": "analysis.shovel-17-v3.v1",
-  "sha256": "bfaaef3a96040b27eda0e012f6c0ca752a15bdb47919f3a0e8ba8b2ac64b163d",
+  "sha256": "b2012084b28d7ccad17c7492420162e92761e8f52d71e26056a8da2c0817f1aa",
   "composition_files": [
    "remotion/EncyclopediaAnalysis.tsx",
    "remotion/encyclopedia-registry.ts",
@@ -65,10 +65,10 @@
     "duration": "29.333333"
    }
   },
-  "bytes": 10811361,
+  "bytes": 10807166,
   "megabytes": 10.81,
   "below_25_mb": true,
-  "sha256": "a826f768cd8bbf2c5973ca8b3efd41f0e2ee22823f284b7a42896bebe06f7091"
+  "sha256": "fda398f3d8ef1784b41d23ebb9409d1174e8bf69a51b07d6f4eec77426e21342"
  },
  "checks": {
   "frames_logged": 0,
@@ -84,12 +84,12 @@
    "entries_max_readback_diff": 2.84e-14,
    "entries_camera_max_diff_mm": 0.005,
    "stats": {
-    "namespace": "c49ccdc2625402e49d7f523e",
+    "namespace": "6d56009a4bb00cf6ab2b03c7",
     "frames": 880,
     "unique_scene_states": 390,
     "cache_hits": 0,
     "scene_renders": 390,
-    "scene_render_seconds": 214.9,
+    "scene_render_seconds": 283.9,
     "scene_draws": {
      "reuse": 390
     },
@@ -113,5 +113,5 @@
   "webgl_renderers": [],
   "probe_renderer": "ANGLE (Mesa, llvmpipe (LLVM 20.1.2 256 bits), OpenGL ES 3.2) (Google Inc. (Mesa); WebGL 2.0 (OpenGL ES 3.0 Chromium))"
  },
- "render_seconds": 37
+ "render_seconds": 48
 }
