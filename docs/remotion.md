@@ -23,7 +23,8 @@ npm run remotion:studio   # interactive studio (not used in the cloud container)
 
 - **Browser.** Chosen by `scripts/video/render-env.ts` (docs/video-workflow.md "Browser and GL"): `--browser` /
   `REMOTION_BROWSER_EXECUTABLE`, else Remotion's own chrome-headless-shell, else a Playwright chrome-headless-shell found by
-  search. A full Chromium refuses Remotion's headless mode ("Old Headless mode has been removed"); use a headless shell.
+  search. A full Chromium refuses Remotion's default headless mode ("Old Headless mode has been removed"); use a headless shell,
+  or pass `chromeMode: "chrome-for-testing"` as `scripts/video.ts` does for llvmpipe.
   (Before 2026-10-12 the cloud container's `/opt/pw-browsers/chromium_headless_shell-1194` was hard-coded.)
 - **WebGL.** `--gl=swangle` gives WebGL through SwiftShader (CPU), about 25 s per 1920 × 1080 still.
 

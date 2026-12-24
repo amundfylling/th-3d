@@ -2,14 +2,14 @@
  "analysis": "Invers Kryssar med Velodrom - sports-analysis video",
  "composition": "analysis-ikv",
  "versions": {
-  "node": "v22.23.4",
+  "node": "v22.24.0",
   "remotion": "4.0.531",
   "@remotion/three": "4.0.531",
   "three": "0.186.1",
   "@react-three/fiber": "9.4.0",
   "react": "19.2.0",
-  "browser": "Chromium 149.0.7790.0",
-  "gl": "--gl=swangle; WebGL renderer reported: ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver) (Google Inc. (Google); WebGL 2.0 (OpenGL ES 3.0 Chromium))"
+  "browser": "Google Chrome for Testing 159.0.8154.112",
+  "gl": "--gl=llvmpipe; WebGL renderer reported: ANGLE (Mesa, llvmpipe (LLVM 20.1.2 256 bits), OpenGL ES 3.2) (Google Inc. (Mesa); WebGL 2.0 (OpenGL ES 3.0 Chromium))"
  },
  "model": {
   "geometry_version": "0.6.0",
@@ -29,9 +29,10 @@
    "remotion/SceneLayer.tsx",
    "remotion/ShotScene.tsx",
    "remotion/scene-render.ts",
+   "remotion/figure-detail.ts",
    "remotion/theme.ts"
   ],
-  "composition_sha256": "bc055bbdaf3c23d8f1fee0064d429ca7a0c859686b1ea413d4f00a71d7a0560e"
+  "composition_sha256": "f6b1e70d6d32f7a27bac72e35d11b6f43306997a32602c4d1d732af865fdf842"
  },
  "output": {
   "path": "validation/analysis-ikv.mp4",
@@ -63,10 +64,10 @@
     "duration": "30.000000"
    }
   },
-  "bytes": 11106352,
-  "megabytes": 11.11,
+  "bytes": 10259546,
+  "megabytes": 10.26,
   "below_25_mb": true,
-  "sha256": "54aea6a51c9a72dd3c222b3c60db8866a4f8e7c2829d416bdeab87f1546e8e2e"
+  "sha256": "a47f4e165fa542b204060191f8e5919598bca5bf889b53f7e8537df998a33b78"
  },
  "checks": {
   "frames_logged": 0,
@@ -76,37 +77,40 @@
   "camera_max_diff_vs_track": null,
   "scene_cache": {
    "checked": 900,
+   "composited": 665,
    "entries_used": 509,
    "errors": [],
    "entries_max_readback_diff": 2.84e-14,
    "entries_camera_max_diff_mm": 0.005,
    "stats": {
-    "namespace": "dd1dadde738afce275c5bf68",
+    "namespace": "c49ccdc2625402e49d7f523e",
     "frames": 900,
     "unique_scene_states": 509,
     "cache_hits": 0,
     "scene_renders": 509,
-    "scene_render_seconds": 1215.2,
+    "scene_render_seconds": 240.4,
     "scene_draws": {
      "reuse": 509
     },
     "frames_without_a_new_render": 391,
-    "entries_in_namespace": 1562
+    "entries_in_namespace": 1952
    }
   }
  },
  "render": {
   "mode": "cached",
   "scene_render": "reuse",
+  "figure_meshes": "simplified within 0.02 mm (remotion/figure-detail.ts)",
   "concurrency": {
    "live": 1,
    "composite": 4
   },
   "scale": 1,
-  "browser": "/home/user/th-3d/node_modules/.remotion/chrome-headless-shell/linux64/chrome-headless-shell-linux64/chrome-headless-shell",
-  "gl_flag": "swangle",
+  "browser": "/opt/pw-browsers/chromium-1243/chrome-linux64/chrome",
+  "gl_flag": "llvmpipe",
+  "composite_browser": "Chromium 149.0.7790.0",
   "webgl_renderers": [],
-  "probe_renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver) (Google Inc. (Google); WebGL 2.0 (OpenGL ES 3.0 Chromium))"
+  "probe_renderer": "ANGLE (Mesa, llvmpipe (LLVM 20.1.2 256 bits), OpenGL ES 3.2) (Google Inc. (Mesa); WebGL 2.0 (OpenGL ES 3.0 Chromium))"
  },
- "render_seconds": 91
+ "render_seconds": 41
 }

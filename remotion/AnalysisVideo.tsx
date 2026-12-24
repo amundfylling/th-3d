@@ -6,6 +6,7 @@
 // The physical state comes only from the trace evaluator; graphics read it and never feed back. No useFrame, no clock.
 // Per-shot wording and graphic defaults come from an AnalysisConfig (remotion/ShotAnalysis.tsx, remotion/SpjassAnalysis.tsx).
 import { useLayoutEffect, useMemo, useState } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
 import { AbsoluteFill, cancelRender, staticFile, useCurrentFrame, useDelayRender, useVideoConfig } from "remotion";
 import * as THREE from "three";
 import geometry from "../data/geometry.json" with { type: "json" };
@@ -53,6 +54,10 @@ export type AnalysisProps = {
   sceneSrc?: string[] | null;
   /** draw the scene with the plain single three.js call instead of remotion/scene-render.ts (read there with getInputProps) */
   plainRender?: boolean;
+  /** draw the figures with about half the triangles (remotion/figure-detail.ts; read in ShotScene) */
+  lightFigures?: boolean;
+  /** draw nothing; log which output frames have exactly the same captions and graphics (`[<tag>-overlays]`, see OverlayIds) */
+  overlayIds?: boolean;
 };
 
 /** Duration override for frameMap renders (Composition calculateMetadata). */
@@ -384,7 +389,27 @@ export function createAnalysisVideo(cfg: AnalysisConfig): { ANALYSIS: Analysis; 
     );
   };
 
-  const Component: React.FC<AnalysisProps> = ({ graphics, frameMap, sceneSrc }) => {
+  /**
+   * Logs one number per output frame: frames with the same number have the same overlay markup, character for character.
+   * The overlays are a pure function of the frame, so together with the same scene image they are the same picture, and
+   * scripts/video.ts composites that picture once (a freeze is mostly such frames).
+   */
+  const OverlayIds: React.FC = () => {
+    const { width, height } = useVideoConfig();
+    useMemo(() => {
+      const seen = new Map<string, number>();
+      const ids = Array.from({ length: ANALYSIS.durationInFrames }, (_, frame) => {
+        const af = analysisFrame(ANALYSIS, frame);
+        const markup = renderToStaticMarkup(<Graphics frame={frame} state={stateAt(af.t, frame)} cam={makeCamera(af.camera, width, height)} width={width} height={height} />);
+        if (!seen.has(markup)) seen.set(markup, seen.size);
+        return seen.get(markup)!;
+      });
+      console.log(`[${cfg.logTag}-overlays] ${JSON.stringify(ids)}`);
+    }, [width, height]);
+    return null;
+  };
+
+  const Video: React.FC<AnalysisProps> = ({ graphics, frameMap, sceneSrc }) => {
     const { width, height } = useVideoConfig();
     const index = useCurrentFrame();
     const frame = frameMap ? frameMap[index]! : index;
@@ -409,5 +434,6 @@ export function createAnalysisVideo(cfg: AnalysisConfig): { ANALYSIS: Analysis; 
       </AbsoluteFill>
     );
   };
+  const Component: React.FC<AnalysisProps> = (props) => (props.overlayIds ? <OverlayIds /> : <Video {...props} />);
   return { ANALYSIS, Component };
 }

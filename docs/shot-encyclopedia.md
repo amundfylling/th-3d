@@ -37,7 +37,7 @@ Changed shared files (small): `remotion/Root.tsx` (registers the `move-*` compos
    only when the contact, slide and expectation checks pass.
 5. **Review and render** (docs/video-workflow.md). `npm run video:stills -- move:<id>` (automatic review stills and a
    contact sheet), `npm run video:draft -- move:<id> --segment shot_in,shot_freeze` (low-resolution clip), then
-   `npm run video:final -- move:<id> --cache` → `validation/moves/<id>.mp4` and its report. Video text, pauses, slow-motion
+   `npm run video:final -- move:<id>` → `validation/moves/<id>.mp4` and its report. Video text, pauses, slow-motion
    rates, camera offsets and theme live in `moves/<id>/story.json`; after editing it, `python3 scripts/build-move.py <id>
    --presentation` regenerates the presentation only (no simulation; refused if the motion, engine, model or checks are
    stale).
@@ -100,7 +100,7 @@ pushes the puck from rest straight into the right corner it is leaving (goal lin
 - Robust in 18 of 18 variants; the goal-line crossing stays at y = −17.4 to −17.7 mm. Seven of them are the move's own
   (`moves/hjerpefinte/robustness-variants.json`, ported 2026-10-13 from the 2026-10-11 version): the goalie reacting
   0.05 s earlier or up to 0.10 s later, sliding in 0.09 or 0.18 s, starting 6 mm either side.
-- Video `validation/moves/hjerpefinte.mp4` (`npm run video:final -- move:hjerpefinte --cache`): set-up (goalie covers
+- Video `validation/moves/hjerpefinte.mp4` (`npm run video:final -- move:hjerpefinte`): set-up (goalie covers
   right), the feint (goalie bites), the shot, goal with the right corner open, replay.
 - Reading approved by the user (2026-10-10, `approved_reading`) and revised by the user (2026-10-12, `user_revision`):
   the goalie must cover the side first and open it only as the centre shoots; start further back. The blue line

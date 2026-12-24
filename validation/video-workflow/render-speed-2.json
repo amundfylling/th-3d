@@ -1,0 +1,228 @@
+{
+ "note": "Measured 2026-12-22 in the cloud container (4 cores, no GPU), one run each, nothing extrapolated. 'previous code' is origin/main before this change (ffdc003), run on the same machine the same evening (SwiftShader, one tab, headless shell). seconds of an export exclude bundling and opening the browser; total_seconds include them.",
+ "machine": {
+  "cores": 4,
+  "gpu": null,
+  "new": {
+   "browser": "Google Chrome for Testing 159.0.8154.112",
+   "webgl": "ANGLE (Mesa, llvmpipe (LLVM 20.1.2 256 bits), OpenGL ES 3.2) (Google Inc. (Mesa); WebGL 2.0 (OpenGL ES 3.0 Chromium))",
+   "composite_browser": "Chromium 149.0.7790.0"
+  },
+  "previous": {
+   "browser": "Chromium 149.0.7790.0",
+   "webgl": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver) (Google Inc. (Google); WebGL 2.0 (OpenGL ES 3.0 Chromium))"
+  }
+ },
+ "hjerpefinte_same_machine": {
+  "previous_total_seconds": 874.3,
+  "previous": {
+   "prepare_assets": 0.1,
+   "gates": 0.1,
+   "resolve_browser": 0.1,
+   "bundle": 9.2,
+   "open_browser": 0.1,
+   "probe_renderer": 0.7,
+   "move:hjerpefinte:scene_renders(313)": 791.4,
+   "move:hjerpefinte:final": 70.3
+  },
+  "new_seconds_first_of_the_seven_run": 202.6
+ },
+ "exports_empty_cache": [
+  {
+   "target": "move:hjerpefinte",
+   "frames": 807,
+   "scene_states": 313,
+   "scene_renders": 313,
+   "pictures_composited": 442,
+   "scene_render_seconds": 171.7,
+   "composite_encode_seconds": 28.4,
+   "seconds": 202.6,
+   "megabytes": 9.83,
+   "accounting_ok": true,
+   "mapping_errors": 0,
+   "previous_code_2026_11_10_seconds": 937.5
+  },
+  {
+   "target": "move:shovel-17-v3",
+   "frames": 880,
+   "scene_states": 390,
+   "scene_renders": 390,
+   "pictures_composited": 564,
+   "scene_render_seconds": 214.9,
+   "composite_encode_seconds": 36.8,
+   "seconds": 255.7,
+   "megabytes": 10.81,
+   "accounting_ok": true,
+   "mapping_errors": 0,
+   "previous_code_2026_11_10_seconds": null
+  },
+  {
+   "target": "shovel-17",
+   "frames": 748,
+   "scene_states": 405,
+   "scene_renders": 405,
+   "pictures_composited": 524,
+   "scene_render_seconds": 232.6,
+   "composite_encode_seconds": 34.1,
+   "seconds": 270.3,
+   "megabytes": 11.21,
+   "accounting_ok": true,
+   "mapping_errors": 0,
+   "previous_code_2026_11_10_seconds": 1255.1
+  },
+  {
+   "target": "spjass",
+   "frames": 742,
+   "scene_states": 335,
+   "scene_renders": 335,
+   "pictures_composited": 464,
+   "scene_render_seconds": 171.7,
+   "composite_encode_seconds": 29.3,
+   "seconds": 204.3,
+   "megabytes": 9.74,
+   "accounting_ok": true,
+   "mapping_errors": 0,
+   "previous_code_2026_11_10_seconds": 957.5
+  },
+  {
+   "target": "ikv",
+   "frames": 900,
+   "scene_states": 509,
+   "scene_renders": 509,
+   "pictures_composited": 665,
+   "scene_render_seconds": 240.4,
+   "composite_encode_seconds": 40.7,
+   "seconds": 285.9,
+   "megabytes": 10.26,
+   "accounting_ok": true,
+   "mapping_errors": 0,
+   "previous_code_2026_11_10_seconds": 1309.4
+  },
+  {
+   "target": "defence-lw",
+   "frames": 1061,
+   "scene_states": 154,
+   "scene_renders": 154,
+   "pictures_composited": 494,
+   "scene_render_seconds": 76.5,
+   "composite_encode_seconds": 29.1,
+   "seconds": 108.9,
+   "megabytes": 3.45,
+   "accounting_ok": true,
+   "mapping_errors": 0,
+   "previous_code_2026_11_10_seconds": 427.1
+  },
+  {
+   "target": "nacka",
+   "frames": 744,
+   "scene_states": 316,
+   "scene_renders": 316,
+   "pictures_composited": 464,
+   "scene_render_seconds": 162.2,
+   "composite_encode_seconds": 30.9,
+   "seconds": 196.1,
+   "megabytes": 8.98,
+   "accounting_ok": true,
+   "mapping_errors": 0,
+   "previous_code_2026_11_10_seconds": 825.6
+  }
+ ],
+ "all_seven_total_seconds": 1528.8,
+ "review_stills_19_half_size": {
+  "previous_seconds": 37.4,
+  "new_seconds": 20.1
+ },
+ "draft_clip": {
+  "what": "move:hjerpefinte --segment shot_in,shot_freeze, half size, empty scene cache (previous code with --cache)",
+  "previous_seconds": 43.8,
+  "new_seconds": 19.5
+ },
+ "new_code_without_llvmpipe": {
+  "what": "36 scene pictures, frames 430-465, --gl swangle",
+  "seconds": {
+   "prepare_assets": 0.1,
+   "gates": 0.1,
+   "bundle": 1.6,
+   "resolve_browser": 0.2,
+   "open_browser": 0.1,
+   "probe_renderer": 0.7,
+   "move:hjerpefinte:scene_renders(36)": 67.2
+  }
+ },
+ "pictures_previous_vs_new_all_313_hjerpefinte_scenes": {
+  "a": "/tmp/base/out/scene-cache/dd1dadde738afce275c5bf68",
+  "b": "out/scene-cache/c49ccdc2625402e49d7f523e",
+  "in_a": 313,
+  "in_b": 2422,
+  "matched": 313,
+  "mean": {
+   "min": 0.19342238940329218,
+   "median": 0.261147762345679,
+   "max": 0.28829218106995885
+  },
+  "gt3": {
+   "min": 13122,
+   "median": 19473.0,
+   "max": 21066
+  },
+  "gt16": {
+   "min": 6427,
+   "median": 8371.0,
+   "max": 10325
+  },
+  "gt64": {
+   "min": 37,
+   "median": 82.0,
+   "max": 307
+  },
+  "max": {
+   "min": 98,
+   "median": 108.0,
+   "max": 159
+  },
+  "psnr": {
+   "min": 41.225994722240806,
+   "median": 42.201331539444915,
+   "max": 43.250197142169824
+  }
+ },
+ "shovel_17_close_ups": {
+  "light_vs_original_figures_same_renderer": {
+   "426": {
+    "gt3": 1493,
+    "gt16": 155,
+    "gt64": 6,
+    "max": 89
+   },
+   "380": {
+    "gt3": 1525,
+    "gt16": 143,
+    "gt64": 1,
+    "max": 100
+   }
+  },
+  "previous_vs_new": {
+   "Hjerpefinte, frame 677 (the picture that differs most)": {
+    "mean": 0.4793754822530864,
+    "gt3": 20512,
+    "gt16": 10325,
+    "gt64": 155,
+    "max": 109
+   },
+   "Shovel #17, frame 426 (the closest camera of all videos)": {
+    "mean": 0.3280367476851852,
+    "gt3": 13671,
+    "gt16": 7808,
+    "gt64": 69,
+    "max": 105
+   },
+   "Shovel #17, frame 380": {
+    "mean": 0.3301056134259259,
+    "gt3": 13147,
+    "gt16": 7266,
+    "gt64": 131,
+    "max": 101
+   }
+  }
+ }
+}

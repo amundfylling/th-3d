@@ -16,27 +16,31 @@
 // Options
 //   --frames 100-160,200    output frames (inclusive ranges)      --segment shot_in,shot_freeze   named segments
 //   --scale 0.5             resolution factor (stills, draft: 0.5; final: 1)
-//   --cache                 scene layer from the scene cache (misses rendered and verified first); default: direct WebGL
+//   --direct                draw every frame's scene live in WebGL. Default: the scene cache, which draws each distinct scene
+//                           once, verified (docs/video-workflow.md section 4). --cache is still accepted and changes nothing
 //   --browser <path>        browser executable (else REMOTION_BROWSER_EXECUTABLE, else Remotion's own, else Playwright's)
-//   --gl <backend>          swangle (default, CPU) | angle | angle-egl | egl | vulkan | swiftshader
+//   --gl <backend>          auto (default: llvmpipe if installed, `npm run video:setup`, else swangle; both CPU) | llvmpipe |
+//                           swangle | angle | angle-egl | egl | vulkan | swiftshader
 //   --concurrency n         browser tabs rendering in parallel (default: 1 for WebGL on a software renderer, which
 //                           already uses every core; 2 on a GPU; one per core, at most 8, for cached composites)
-//   --plain-render          draw the scene with the plain single three.js call (the reference of remotion/scene-render.ts)
+//   --full-detail           draw the figures' original meshes (default: with about half the triangles, within 0.02 mm, figure-detail.ts)
+//   --plain-render          draw the scene with the plain single three.js call (the reference of remotion/scene-render.ts) and
+//                           the original figure meshes
 //   --out <dir>             output directory (stills, draft, partial final)
 //   --cold                  delete the bundler cache first (benchmarks)    --report <file>   timings as JSON
 //
 // One invocation copies the assets, bundles and opens the browser once for all targets.
 import { bundle } from "@remotion/bundler";
-import { openBrowser, renderFrames, renderMedia, renderStill, selectComposition } from "@remotion/renderer";
+import { openBrowser, renderFrames, renderMedia, renderStill, selectComposition, stitchFramesToVideo } from "@remotion/renderer";
 import { execFileSync, spawnSync } from "node:child_process";
-import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync } from "node:fs";
+import { copyFileSync, existsSync, linkSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { availableParallelism } from "node:os";
 import path from "node:path";
 import { analysisFrame, resolveAnalysis, type AnalysisSpec } from "../src/model/analysis.ts";
 import { checkTraceCompatibility, shotTimeEvaluator, type AssetManifest } from "../src/model/shot-pose.ts";
 import type { ShotTrace } from "../src/model/trace.ts";
-import { framesOf, reviewStills, selectRanges, type Range } from "./video/plan.ts";
-import { backendLabel, resolveRenderEnv, type RenderEnv } from "./video/render-env.ts";
+import { framesOf, reviewStills, samePictures, selectRanges, type Range } from "./video/plan.ts";
+import { backendLabel, llvmpipeSetup, resolveRenderEnv, type RenderEnv } from "./video/render-env.ts";
 import { namespaceId, namespaceInputs, SceneCache, sceneState, serveCache, stateKey, type Entry } from "./video/scene-cache.ts";
 import { allTargets, compositionSha, resolveTarget, sha, type Target } from "./video/targets.ts";
 
@@ -45,7 +49,7 @@ const argv = process.argv.slice(2);
 const cmd = argv[0];
 const COMMANDS = ["list", "stills", "draft", "final", "scene-cache", "probe-scenes"];
 if (!cmd || !COMMANDS.includes(cmd)) {
-  console.error(`usage: node scripts/video.ts <${COMMANDS.join("|")}> <target...> [--frames a-b] [--segment id] [--scale s] [--cache] [--browser path] [--gl backend] [--concurrency n] [--out dir]`);
+  console.error(`usage: node scripts/video.ts <${COMMANDS.join("|")}> <target...> [--frames a-b] [--segment id] [--scale s] [--direct] [--browser path] [--gl backend] [--concurrency n] [--out dir]`);
   process.exit(2);
 }
 const opt: Record<string, string | true> = {};
@@ -53,13 +57,16 @@ const names: string[] = [];
 for (let i = 1; i < argv.length; i++) {
   const a = argv[i]!;
   if (!a.startsWith("--")) names.push(a);
-  else if (["--cache", "--cold", "--no-graphics", "--plain-render"].includes(a)) opt[a.slice(2)] = true;
+  else if (["--cache", "--cold", "--no-graphics", "--plain-render", "--full-detail", "--direct"].includes(a)) opt[a.slice(2)] = true;
   else opt[a.slice(2)] = argv[++i] ?? "";
 }
 const str = (k: string): string | null => (typeof opt[k] === "string" ? (opt[k] as string) : null);
 const PLAIN_RENDER = opt["plain-render"] === true;
-const USE_CACHE = opt.cache === true;
+const USE_CACHE = opt.direct !== true;
 const GRAPHICS = opt["no-graphics"] !== true;
+// figures drawn with about half the triangles, within 0.02 mm (remotion/figure-detail.ts); the reference draws the original meshes
+const LIGHT_FIGURES = opt["full-detail"] !== true && !PLAIN_RENDER;
+const FIGURE_MESHES = LIGHT_FIGURES ? "simplified within 0.02 mm (remotion/figure-detail.ts)" : "original";
 
 if (cmd === "list") {
   for (const t of allTargets()) console.log(`${t.name.padEnd(22)} ${t.composition.padEnd(24)} ${t.final.out}`);
@@ -182,23 +189,76 @@ const targets = cmd === "probe-scenes" ? [] : names.map(resolveTarget);
 mkdirSync("out", { recursive: true });
 await timed("prepare_assets", prepareAssets);
 const gates = await timed("gates", () => Object.fromEntries(targets.map((t) => [t.name, gate(t)])));
-const env: RenderEnv = await timed("resolve_browser", () => resolveRenderEnv({ browser: str("browser"), gl: str("gl") }));
-console.error(`[video] browser ${env.browserExecutable} (${env.browserSource}, ${env.browserVersion}); --gl=${env.gl}`);
 if (opt.cold) for (const d of ["node_modules/.cache"]) rmSync(d, { recursive: true, force: true });
 const serveUrl = await timed("bundle", () => bundle({ entryPoint: path.resolve("remotion/index.ts") }));
-const browser = await timed("open_browser", () => openBrowser("chrome", { browserExecutable: env.browserExecutable, chromiumOptions: env.chromiumOptions }));
-const base = { serveUrl, browserExecutable: env.browserExecutable, chromiumOptions: env.chromiumOptions, puppeteerInstance: browser, timeoutInMilliseconds: Number(str("timeout") ?? 180000) };
 
-// the WebGL implementation these flags give (cheap page, no scene): part of the scene-cache namespace and every report
-const probe = await timed("probe_renderer", async () => {
-  const sink = logSink("gl-probe");
-  const comp = await selectComposition({ ...base, id: "gl-probe", inputProps: {} });
-  const tmp = mkdtempSync("out/.probe-");
-  await renderStill({ ...base, composition: comp, frame: 0, output: path.join(tmp, "p.png"), inputProps: {}, onBrowserLog: sink.onBrowserLog });
-  rmSync(tmp, { recursive: true, force: true });
-  return [...sink.renderers][0] ?? "unknown";
-});
+// Browser and WebGL backend. --gl auto (the default) is Mesa's llvmpipe where it is installed, else swangle; what the page
+// reports decides, not the flag (render-env.ts).
+const GL = str("gl") ?? process.env.REMOTION_GL ?? "auto";
+async function open(gl: string) {
+  const env: RenderEnv = await timed("resolve_browser", () => resolveRenderEnv({ browser: str("browser"), gl, fullChromium: true }));
+  console.error(`[video] browser ${env.browserExecutable} (${env.browserSource}, ${env.browserVersion}); --gl=${env.gl}`);
+  const launch = { browserExecutable: env.browserExecutable, chromiumOptions: env.chromiumOptions, chromeMode: env.chromeMode };
+  const browser = await timed("open_browser", () => openBrowser("chrome", launch));
+  const base = { serveUrl, ...launch, puppeteerInstance: browser, timeoutInMilliseconds: Number(str("timeout") ?? 180000) };
+  try {
+    // the WebGL implementation these flags give (cheap page, no scene): part of the scene-cache namespace and every report
+    const probe = await timed("probe_renderer", async () => {
+      const sink = logSink("gl-probe");
+      const comp = await selectComposition({ ...base, id: "gl-probe", inputProps: {} });
+      const tmp = mkdtempSync("out/.probe-");
+      await renderStill({ ...base, composition: comp, frame: 0, output: path.join(tmp, "p.png"), inputProps: {}, onBrowserLog: sink.onBrowserLog });
+      rmSync(tmp, { recursive: true, force: true });
+      return [...sink.renderers][0] ?? "unknown";
+    });
+    if (gl === "llvmpipe" && !/llvmpipe/i.test(probe)) throw new Error(`--gl llvmpipe: the page reports ${probe}`);
+    return { env, browser, base, probe };
+  } catch (e) {
+    await browser.close({ silent: true });
+    throw e;
+  }
+}
+async function openBest() {
+  if (GL !== "auto") return open(GL);
+  const fast = llvmpipeSetup(str("browser") ?? process.env.REMOTION_BROWSER_EXECUTABLE ?? null);
+  if ("missing" in fast) console.error(`[video] the fast CPU renderer is not used: ${fast.missing}`);
+  else {
+    try {
+      return await open("llvmpipe");
+    } catch (e) {
+      console.error(`[video] the fast CPU renderer does not work here (${String(e instanceof Error ? e.message : e).split("\n")[0]}); using swangle`);
+    }
+  }
+  return open("swangle");
+}
+const { env, browser, base, probe } = await openBest();
 console.error(`[video] WebGL renderer: ${probe}`);
+// llvmpipe rasterises on every core but prepares each draw on one, and the screenshot of a finished picture is one core's
+// work too: a second browser (its own GPU process; tabs of one browser share one) fills those gaps. Measured: 0.54 s per
+// picture with one browser, 0.43 s with two, 0.42 s with three. Not worth its own scene load (5 s) for a few pictures.
+const TWO_BROWSERS_FROM = 24;
+let second: typeof base | null = null;
+async function liveBases(pictures: number): Promise<(typeof base)[]> {
+  if (env.gl !== "llvmpipe" || pictures < TWO_BROWSERS_FROM || str("concurrency") || availableParallelism() < 4) return [base];
+  second ??= { ...base, puppeteerInstance: await openBrowser("chrome", { browserExecutable: env.browserExecutable, chromiumOptions: env.chromiumOptions, chromeMode: env.chromeMode }) };
+  return [base, second];
+}
+// Composites over cached scene images draw no WebGL, only a picture, text and lines. They get a browser of their own: the
+// headless shell without a GL flag, which paints pages on the CPU directly. With a GL flag every tab's page goes through
+// the one (software) GPU process, which is slower and made fading text differ by a few steps from run to run.
+let compositor: { browserVersion: string; base: typeof base } | null = null;
+async function compositeBase() {
+  if (compositor) return compositor;
+  try {
+    const shell = env.chromeMode === "headless-shell" ? env : await resolveRenderEnv({ gl: "swangle", quiet: true });
+    const launch = { browserExecutable: shell.browserExecutable, chromiumOptions: { gl: null }, chromeMode: shell.chromeMode };
+    const b = await timed("open_compositor", () => openBrowser("chrome", launch));
+    return (compositor = { browserVersion: shell.browserVersion, base: { ...base, ...launch, puppeteerInstance: b } });
+  } catch (e) {
+    console.error(`[video] no headless shell for the composites (${String(e instanceof Error ? e.message : e).split("\n")[0]}); using ${env.browserExecutable}`);
+    return (compositor = { browserVersion: env.browserVersion, base });
+  }
+}
 // Tabs in parallel. A software WebGL renderer (SwiftShader, llvmpipe) rasterises on every core by itself: a second tab
 // only adds its own scene load (measured: 12 frames in 32 s with 1 tab, 36 s with 2, 44 s with 4). Composites over cached
 // scene images draw no WebGL and do scale with the cores.
@@ -217,7 +277,7 @@ try {
     const scale = Number(str("scale") ?? (cmd === "final" ? 1 : 0.5));
     const ranges = selectRanges(L.analysis, str("frames"), str("segment"));
     const full = ranges.length === 1 && ranges[0]!.from === 0 && ranges[0]!.to === L.analysis.durationInFrames - 1;
-    const res: Record<string, unknown> = { target: t.name, composition: t.composition, command: cmd, gate: gates[t.name], scale, concurrency: CONCURRENCY, mode: USE_CACHE ? "cached" : "direct", scene_render: PLAIN_RENDER ? "plain" : "reuse" };
+    const res: Record<string, unknown> = { target: t.name, composition: t.composition, command: cmd, gate: gates[t.name], scale, concurrency: CONCURRENCY, mode: USE_CACHE ? "cached" : "direct", scene_render: PLAIN_RENDER ? "plain" : "reuse", figure_meshes: FIGURE_MESHES };
     const tt = Date.now();
     if (cmd === "stills") res.stills = await stills(L, scale);
     else if (cmd === "scene-cache") res.cache = await fillCache(L, framesOf(ranges), scale);
@@ -226,10 +286,13 @@ try {
     results.push(res);
   }
 } finally {
+  const extra = (compositor as { base: typeof base } | null)?.base.puppeteerInstance;
+  if (extra && extra !== browser) await extra.close({ silent: true });
+  await (second as typeof base | null)?.puppeteerInstance.close({ silent: true });
   await browser.close({ silent: true });
   if (server) await (server as { close: () => Promise<void> }).close();
 }
-const summary = { command: cmd, targets: names, backend: backendLabel(env, [probe]), browser: { path: env.browserExecutable, source: env.browserSource, version: env.browserVersion }, gl: env.gl, webgl_renderer: probe, concurrency: CONCURRENCY, scene_render: PLAIN_RENDER ? "plain" : "reuse", timings, total_seconds: Math.round((Date.now() - T0) / 100) / 10, results };
+const summary = { command: cmd, targets: names, backend: backendLabel(env, [probe]), browser: { path: env.browserExecutable, source: env.browserSource, version: env.browserVersion }, composite_browser: (compositor as { browserVersion: string } | null)?.browserVersion ?? null, gl: env.gl, webgl_renderer: probe, concurrency: CONCURRENCY, scene_render: PLAIN_RENDER ? "plain" : "reuse", figure_meshes: FIGURE_MESHES, timings, total_seconds: Math.round((Date.now() - T0) / 100) / 10, results };
 if (str("report")) writeFileSync(str("report")!, JSON.stringify(summary, null, 1) + "\n");
 console.log(JSON.stringify(summary, null, 1));
 
@@ -238,23 +301,27 @@ async function composition(L: Loaded, inputProps: Record<string, unknown>) {
   return selectComposition({ ...base, id: L.t.composition, inputProps });
 }
 
-/** Renders the given output frames as PNGs (one tab per concurrency slot); live WebGL or the cached scene layer. */
+/** Renders the given output frames as PNGs; live WebGL (in as many browsers as pay off) or the cached scene layer. */
 async function renderPngs(L: Loaded, frames: number[], scale: number, outDir: string, graphics: boolean, sceneSrc: string[] | null) {
-  const inputProps = { graphics, frameMap: frames, sceneSrc, plainRender: PLAIN_RENDER };
-  const comp = await composition(L, inputProps);
   const sink = logSink(L.t.tag);
-  const tmp = mkdtempSync(path.join("out", ".frames-"));
-  await renderFrames({ ...base, composition: comp, inputProps, imageFormat: "png", scale, concurrency: sceneSrc ? CONCURRENCY.composite : CONCURRENCY.live, outputDir: tmp, onStart: () => undefined, onFrameUpdate: () => undefined, onBrowserLog: sink.onBrowserLog });
-  const files = readdirSync(tmp).filter((f) => f.endsWith(".png")).sort((a, b) => Number(/(\d+)\.png$/.exec(a)![1]) - Number(/(\d+)\.png$/.exec(b)![1]));
-  if (files.length !== frames.length) throw new Error(`rendered ${files.length} images for ${frames.length} frames`);
   mkdirSync(outDir, { recursive: true });
-  const out = files.map((f, i) => {
-    const dst = path.join(outDir, `f${String(frames[i]).padStart(4, "0")}.png`);
-    renameSync(path.join(tmp, f), dst);
-    return dst;
-  });
-  rmSync(tmp, { recursive: true, force: true });
-  return { out, sink };
+  const target = (f: number): string => path.join(outDir, `f${String(f).padStart(4, "0")}.png`);
+  const part = async (at: typeof base, list: number[]): Promise<void> => {
+    const inputProps = { graphics, frameMap: list, sceneSrc, plainRender: PLAIN_RENDER, lightFigures: LIGHT_FIGURES };
+    const comp = await selectComposition({ ...at, id: L.t.composition, inputProps });
+    const tmp = mkdtempSync(path.join("out", ".frames-"));
+    await renderFrames({ ...at, composition: comp, inputProps, imageFormat: "png", scale, concurrency: sceneSrc ? CONCURRENCY.composite : CONCURRENCY.live, outputDir: tmp, onStart: () => undefined, onFrameUpdate: () => undefined, onBrowserLog: sink.onBrowserLog });
+    const files = readdirSync(tmp).filter((f) => f.endsWith(".png")).sort((a, b) => Number(/(\d+)\.png$/.exec(a)![1]) - Number(/(\d+)\.png$/.exec(b)![1]));
+    if (files.length !== list.length) throw new Error(`rendered ${files.length} images for ${list.length} frames`);
+    files.forEach((f, i) => renameSync(path.join(tmp, f), target(list[i]!)));
+    rmSync(tmp, { recursive: true, force: true });
+  };
+  if (sceneSrc) await part((await compositeBase()).base, frames);
+  else {
+    const at = await liveBases(frames.length);
+    await Promise.all(at.map((x, k) => part(x, frames.filter((_, i) => i % at.length === k))));
+  }
+  return { out: frames.map(target), sink };
 }
 
 async function stills(L: Loaded, scale: number) {
@@ -286,15 +353,19 @@ async function clips(L: Loaded, ranges: Range[], scale: number, full: boolean) {
     const suffix = full ? "" : `-${r.from}-${r.to}`;
     const file = exportFull ? L.t.final.out : path.join(dir, `${L.t.name.replace(":", "-")}-${cmd}${suffix}${scale !== 1 ? `-x${scale}` : ""}.mp4`);
     const src = USE_CACHE ? await cachedSources(L, frames, scale) : null;
-    const inputProps = { graphics: GRAPHICS, sceneSrc: src?.urls ?? null, plainRender: PLAIN_RENDER };
+    const inputProps = { graphics: GRAPHICS, sceneSrc: src?.urls ?? null, plainRender: PLAIN_RENDER, lightFigures: LIGHT_FIGURES };
     const comp = await composition(L, inputProps);
     const sink = logSink(L.t.tag);
     const t0 = Date.now();
-    await timed(`${L.t.name}:${cmd}${suffix}`, () => renderMedia({
-      ...base, composition: comp, inputProps, codec: "h264", crf: 20, pixelFormat: "yuv420p", outputLocation: file, scale, concurrency: src ? CONCURRENCY.composite : CONCURRENCY.live,
-      frameRange: [r.from, r.to], onBrowserLog: sink.onBrowserLog,
-      onProgress: ({ renderedFrames }) => { if (renderedFrames % 100 === 0 && renderedFrames) console.error(`${file}: ${renderedFrames}/${frames.length}`); },
-    }));
+    let shownAs: Map<number, number> | null = null;
+    await timed(`${L.t.name}:${cmd}${suffix}`, async () => {
+      if (src) shownAs = await composite(L, frames, src, scale, file, sink);
+      else await renderMedia({
+        ...base, composition: comp, inputProps, codec: "h264", crf: 20, pixelFormat: "yuv420p", outputLocation: file, scale, concurrency: CONCURRENCY.live,
+        frameRange: [r.from, r.to], onBrowserLog: sink.onBrowserLog,
+        onProgress: ({ renderedFrames }) => { if (renderedFrames % 100 === 0 && renderedFrames) console.error(`${file}: ${renderedFrames}/${frames.length}`); },
+      });
+    });
     const seconds = Math.round((Date.now() - t0) / 100) / 10;
     // frame accounting: every requested frame rendered exactly once, at the composition's frame rate and size
     const probeOut = JSON.parse(execFileSync(process.execPath, [path.resolve("node_modules/@remotion/cli/remotion-cli.js"), "ffprobe", "-v", "error", "-show_entries", "stream=codec_name,width,height,r_frame_rate,nb_frames,pix_fmt:format=duration", "-of", "json", file], { encoding: "utf8" }));
@@ -305,7 +376,7 @@ async function clips(L: Loaded, ranges: Range[], scale: number, full: boolean) {
     };
     const accountingOk = accounting.encoded === frames.length && accounting.fps === accounting.expected.fps && accounting.width === accounting.expected.width && accounting.height === accounting.expected.height;
     const live = verifyLive(L, sink, src ? [] : frames);
-    const mapping = src ? verifyMapping(L, sink, frames, src) : null;
+    const mapping = src ? verifyMapping(L, sink, frames, src, shownAs) : null;
     const bytes = statSync(file).size;
     const row = { file, frames: [r.from, r.to], frames_count: frames.length, seconds, bytes, megabytes: Math.round(bytes / 1e4) / 100, accounting, accounting_ok: accountingOk, renderers: [...sink.renderers], scene_draws: sink.drawModes(), live, mapping, cache: src?.stats ?? null };
     out.push(row);
@@ -314,6 +385,56 @@ async function clips(L: Loaded, ranges: Range[], scale: number, full: boolean) {
     if (failed) throw new Error(`${L.t.name}: ${cmd} check FAILED ${JSON.stringify({ accounting, live, mapping })}`);
   }
   return out;
+}
+
+/** For every output frame the number of its overlay markup (equal numbers: equal captions and graphics), from the page. */
+async function overlayIds(L: Loaded): Promise<number[]> {
+  if (!GRAPHICS) return new Array(L.analysis.durationInFrames).fill(0);
+  let ids: number[] | null = null;
+  const inputProps = { graphics: true, overlayIds: true };
+  const { base } = await compositeBase();
+  const comp = await selectComposition({ ...base, id: L.t.composition, inputProps });
+  const tag = `[${L.t.tag}-overlays] `;
+  const tmp = mkdtempSync("out/.overlays-");
+  await renderStill({ ...base, composition: comp, frame: 0, scale: 0.1, output: path.join(tmp, "o.png"), inputProps, onBrowserLog: (l) => { if (l.text.startsWith(tag)) ids = JSON.parse(l.text.slice(tag.length)); } });
+  rmSync(tmp, { recursive: true, force: true });
+  const got = ids as number[] | null;
+  if (got?.length !== L.analysis.durationInFrames) throw new Error(`${L.t.name}: overlay numbers for ${got?.length ?? 0} of ${L.analysis.durationInFrames} frames`);
+  return got;
+}
+
+/**
+ * Encodes a clip from cached scene images with the overlays drawn above them. Output frames with the same scene image and the
+ * same overlay markup are one picture: it is composited once and given to the encoder for each of them. Returns, for every
+ * output frame, the frame whose composite it shows.
+ */
+async function composite(L: Loaded, frames: number[], src: Awaited<ReturnType<typeof cachedSources>>, scale: number, file: string, sink: ReturnType<typeof logSink>): Promise<Map<number, number>> {
+  const overlay = await overlayIds(L);
+  const shownAs = samePictures(frames, (f) => src.keyOf.get(f)!, overlay);
+  const drawn = [...new Set(shownAs.values())];
+  console.error(`[video] ${L.t.name}: ${drawn.length} different pictures for ${frames.length} frames`);
+  const inputProps = { graphics: GRAPHICS, frameMap: drawn, sceneSrc: src.urls };
+  const { base } = await compositeBase();
+  const comp = await selectComposition({ ...base, id: L.t.composition, inputProps });
+  const tmp = mkdtempSync(path.join("out", ".composite-"));
+  try {
+    const { assetsInfo } = await renderFrames({
+      ...base, composition: comp, inputProps, imageFormat: "jpeg", scale, concurrency: CONCURRENCY.composite, outputDir: tmp, muted: true, onStart: () => undefined, onBrowserLog: sink.onBrowserLog,
+      onFrameUpdate: (n) => { if (n % 100 === 0 && n) console.error(`${file}: ${n}/${drawn.length}`); },
+    });
+    const files = readdirSync(tmp).filter((f) => /\d+\.jpeg$/.test(f)).sort((a, b) => Number(/(\d+)\.jpeg$/.exec(a)![1]) - Number(/(\d+)\.jpeg$/.exec(b)![1]));
+    if (files.length !== drawn.length) throw new Error(`composited ${files.length} pictures of ${drawn.length}`);
+    const at = new Map(drawn.map((f, i) => [f, files[i]!]));
+    frames.forEach((f, i) => linkSync(path.join(tmp, at.get(shownAs.get(f)!)!), path.join(tmp, `out-${String(i).padStart(6, "0")}.jpg`)));
+    const { width, height, fps } = L.analysis.spec;
+    await stitchFramesToVideo({
+      fps, width: Math.round(width * scale), height: Math.round(height * scale), codec: "h264", crf: 20, pixelFormat: "yuv420p", outputLocation: path.resolve(file), force: true, muted: true,
+      assetsInfo: { ...assetsInfo, assets: frames.map((frame) => ({ ...assetsInfo.assets[0]!, frame })), imageSequenceName: path.resolve(tmp, "out-%06d.jpg"), firstFrameIndex: 0, chunkLengthInSeconds: frames.length / fps },
+    });
+  } finally {
+    rmSync(tmp, { recursive: true, force: true });
+  }
+  return shownAs;
 }
 
 function writeExportReport(L: Loaded, file: string, comp: { width: number; height: number; fps: number; durationInFrames: number }, row: Record<string, unknown>, seconds: number) {
@@ -343,7 +464,7 @@ function writeExportReport(L: Loaded, file: string, comp: { width: number; heigh
       camera_frames_logged: comp.durationInFrames - (mapping ? mapping.checked : 0), camera_max_diff_vs_track: mapping && mapping.checked === comp.durationInFrames ? null : live.camWorst,
       scene_cache: mapping ? { ...mapping, stats: row.cache } : null,
     },
-    render: { mode: USE_CACHE ? "cached" : "direct", scene_render: PLAIN_RENDER ? "plain" : "reuse", concurrency: USE_CACHE ? CONCURRENCY : CONCURRENCY.live, scale: 1, browser: env.browserExecutable, gl_flag: env.gl, webgl_renderers: row.renderers, probe_renderer: probe },
+    render: { mode: USE_CACHE ? "cached" : "direct", scene_render: PLAIN_RENDER ? "plain" : "reuse", figure_meshes: FIGURE_MESHES, concurrency: USE_CACHE ? CONCURRENCY : CONCURRENCY.live, scale: 1, browser: env.browserExecutable, gl_flag: env.gl, composite_browser: compositor?.browserVersion ?? null, webgl_renderers: row.renderers, probe_renderer: probe },
     render_seconds: Math.round(seconds),
   };
   writeFileSync(L.t.final.report, JSON.stringify(report, null, 1) + "\n");
@@ -353,7 +474,7 @@ function writeExportReport(L: Loaded, file: string, comp: { width: number; heigh
 // ---------------------------------------------------------------- scene cache
 async function openCache(L: Loaded, scale: number) {
   const background = sceneBackground(L);
-  const inputs = namespaceInputs({ browserVersion: env.browserVersion, gl: env.gl, webglRenderer: probe, width: L.analysis.spec.width, height: L.analysis.spec.height, scale, background, plainRender: PLAIN_RENDER });
+  const inputs = namespaceInputs({ browserVersion: env.browserVersion, gl: env.gl, webglRenderer: probe, width: L.analysis.spec.width, height: L.analysis.spec.height, scale, background, plainRender: PLAIN_RENDER, lightFigures: LIGHT_FIGURES });
   const ns = namespaceId(inputs);
   return new SceneCache(ns, inputs);
 }
@@ -421,12 +542,13 @@ async function cachedSources(L: Loaded, frames: number[], scale: number) {
 }
 
 /** Every composited frame showed the image of its own scene state, and that image's verified record matches it. */
-function verifyMapping(L: Loaded, sink: ReturnType<typeof logSink>, frames: number[], src: Awaited<ReturnType<typeof cachedSources>>) {
+function verifyMapping(L: Loaded, sink: ReturnType<typeof logSink>, frames: number[], src: Awaited<ReturnType<typeof cachedSources>>, shownAs: Map<number, number> | null = null) {
   const errors: string[] = [];
   const entries = new Set<string>();
   let readback = 0, camWorst = 0;
   for (const f of frames) {
-    const shown = sink.cached.get(f);
+    // a repeated picture was composited for another frame: its scene image must still be this frame's own (checked below)
+    const shown = sink.cached.get(shownAs?.get(f) ?? f);
     if (shown === undefined) { errors.push(`frame ${f}: no cached-scene log`); continue; }
     const k = src.keyOf.get(f)!;
     if (!shown.endsWith(`/${k}.png`)) { errors.push(`frame ${f}: showed ${shown.slice(-20)}, expected ${k.slice(0, 12)}`); continue; }
@@ -440,7 +562,7 @@ function verifyMapping(L: Loaded, sink: ReturnType<typeof logSink>, frames: numb
   }
   if (sink.states.size) errors.push(`${sink.states.size} frames drew WebGL during a cached composite`);
   // the worst differences recorded when the reused entries were rendered (their own scene renders, not new readbacks)
-  return { checked: frames.length, entries_used: entries.size, errors, entries_max_readback_diff: readback, entries_camera_max_diff_mm: camWorst };
+  return { checked: frames.length, composited: shownAs ? new Set(shownAs.values()).size : frames.length, entries_used: entries.size, errors, entries_max_readback_diff: readback, entries_camera_max_diff_mm: camWorst };
 }
 
 // ---------------------------------------------------------------- scene isolation probe

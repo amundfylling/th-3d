@@ -34,7 +34,7 @@ These are the existing npm scripts, in dependency order. Each iteration's doc ha
 | 10 | Shot encyclopedia moves | `scripts/build-move.py <id> --robustness --video-spec`, `python3 scripts/encyclopedia-index.py`, `node scripts/analysis-render.ts move:<id>` | docs/shot-encyclopedia.md |
 
 Remotion renders find their browser and GL backend through `scripts/video/render-env.ts` (default `--gl=swangle`;
-docs/video-workflow.md). Not re-verified in this workstream: steps 2-8 (they predate it and have their own
+`scripts/video.ts` picks the faster llvmpipe when `npm run video:setup` has been run; docs/video-workflow.md). Not re-verified in this workstream: steps 2-8 (they predate it and have their own
 checks in `npm test`).
 
 ## 2. NM26 semi-final: one runner

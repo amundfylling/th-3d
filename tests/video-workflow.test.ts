@@ -8,7 +8,7 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { analysisFrame, resolveAnalysis, type AnalysisSpec } from "../src/model/analysis.ts";
 import { shotTimeEvaluator } from "../src/model/shot-pose.ts";
-import { framesOf, reviewStills, segmentRange, selectRanges } from "../scripts/video/plan.ts";
+import { framesOf, reviewStills, samePictures, segmentRange, selectRanges } from "../scripts/video/plan.ts";
 import { namespaceId, namespaceInputs, sceneState, stateKey } from "../scripts/video/scene-cache.ts";
 import { testPython } from "../scripts/py.ts";
 
@@ -100,14 +100,23 @@ test("scene cache: the namespace changes with the renderer, model, backend, size
   const ns = namespaceInputs(b);
   const id = namespaceId(ns);
   assert.equal(namespaceId(namespaceInputs(b)), id);
-  for (const k of ["remotion/SceneLayer.tsx", "remotion/ShotScene.tsx", "public/full_static_appearance.glb", "remotion/asset-manifest.json"]) {
+  for (const k of ["remotion/SceneLayer.tsx", "remotion/ShotScene.tsx", "remotion/figure-detail.ts", "public/full_static_appearance.glb", "remotion/asset-manifest.json"]) {
     assert.ok(k in ns.files, k);
     assert.notEqual(namespaceId({ ...ns, files: { ...ns.files, [k]: "0".repeat(64) } }), id, k);
   }
-  for (const [k, v] of [["gl", "angle"], ["webglRenderer", "ANGLE (NVIDIA)"], ["scale", 0.5], ["background", "nbhf:y"], ["browserVersion", "Chromium 142"]] as const) {
+  for (const [k, v] of [["gl", "angle"], ["webglRenderer", "ANGLE (NVIDIA)"], ["scale", 0.5], ["background", "nbhf:y"], ["browserVersion", "Chromium 142"], ["lightFigures", true], ["plainRender", true]] as const) {
     assert.notEqual(namespaceId(namespaceInputs({ ...b, [k]: v })), id, k);
   }
   assert.notEqual(namespaceId({ ...ns, packages: { ...ns.packages, three: "0.187.0" } }), id);
+});
+
+test("composites: frames share a picture only with the same scene AND the same overlays, wherever they are", () => {
+  const scene = ["a", "a", "b", "a", "a", "b"], overlay = [0, 0, 0, 1, 0, 0];
+  const shown = samePictures([0, 1, 2, 3, 4, 5], (f) => scene[f]!, overlay);
+  assert.deepEqual([...shown], [[0, 0], [1, 0], [2, 2], [3, 3], [4, 0], [5, 2]]);
+  // a clip refers only to its own frames
+  assert.deepEqual([...samePictures([4, 5], (f) => scene[f]!, overlay)], [[4, 4], [5, 5]]);
+  assert.throws(() => samePictures([6], () => "a", overlay));
 });
 
 test("presentation-only route: the gate passes today and refuses stale motion, engine or checks", () => {
