@@ -18,6 +18,9 @@
 //   --scale 0.5             resolution factor (stills, draft: 0.5; final: 1)
 //   --direct                draw every frame's scene live in WebGL. Default: the scene cache, which draws each distinct scene
 //                           once, verified (docs/video-workflow.md section 4). --cache is still accepted and changes nothing
+//   --look realistic        draw the scenes with Blender's path tracer: reflections, soft shadows, lens and motion blur
+//                           (docs/realistic-render.md; needs Blender, best with a GPU). Files get "-realistic" in their name
+//                           and never replace the committed exports. --samples n, --blender <path>
 //   --browser <path>        browser executable (else REMOTION_BROWSER_EXECUTABLE, else Remotion's own, else Playwright's)
 //   --gl <backend>          auto (default: llvmpipe if installed, `npm run video:setup`, else swangle; both CPU) | llvmpipe |
 //                           swangle | angle | angle-egl | egl | vulkan | swiftshader
@@ -38,10 +41,12 @@ import { availableParallelism } from "node:os";
 import path from "node:path";
 import { analysisFrame, resolveAnalysis, type AnalysisSpec } from "../src/model/analysis.ts";
 import { checkTraceCompatibility, shotTimeEvaluator, type AssetManifest } from "../src/model/shot-pose.ts";
+import { exposure } from "../src/model/shutter.ts";
 import type { ShotTrace } from "../src/model/trace.ts";
 import { framesOf, reviewStills, samePictures, selectRanges, type Range } from "./video/plan.ts";
 import { backendLabel, llvmpipeSetup, resolveRenderEnv, type RenderEnv } from "./video/render-env.ts";
-import { namespaceId, namespaceInputs, SceneCache, sceneState, serveCache, stateKey, type Entry } from "./video/scene-cache.ts";
+import { namespaceId, namespaceInputs, SceneCache, sceneState, serveCache, stateKey, type CachedState, type Entry } from "./video/scene-cache.ts";
+import { findBlender, readLook, realisticInputs, renderStates, type StateReport } from "./video/realistic.ts";
 import { allTargets, compositionSha, resolveTarget, sha, type Target } from "./video/targets.ts";
 
 // ---------------------------------------------------------------- arguments
@@ -63,6 +68,11 @@ for (let i = 1; i < argv.length; i++) {
 const str = (k: string): string | null => (typeof opt[k] === "string" ? (opt[k] as string) : null);
 const PLAIN_RENDER = opt["plain-render"] === true;
 const USE_CACHE = opt.direct !== true;
+const REALISTIC = str("look") === "realistic";
+if (str("look") && !REALISTIC && str("look") !== "standard") throw new Error(`--look ${str("look")}: only "standard" (default) or "realistic"`);
+if (REALISTIC && !USE_CACHE) throw new Error("--look realistic always uses the scene cache; leave out --direct");
+const BLENDER = REALISTIC && cmd !== "list" ? findBlender(str("blender")) : null;
+const SAMPLES = REALISTIC ? Number(str("samples") ?? readLook().samples[cmd === "draft" ? "draft" : "final"]) : 0;
 const GRAPHICS = opt["no-graphics"] !== true;
 // figures drawn with about half the triangles, within 0.02 mm (remotion/figure-detail.ts); the reference draws the original meshes
 const LIGHT_FIGURES = opt["full-detail"] !== true && !PLAIN_RENDER;
@@ -277,7 +287,7 @@ try {
     const scale = Number(str("scale") ?? (cmd === "final" ? 1 : 0.5));
     const ranges = selectRanges(L.analysis, str("frames"), str("segment"));
     const full = ranges.length === 1 && ranges[0]!.from === 0 && ranges[0]!.to === L.analysis.durationInFrames - 1;
-    const res: Record<string, unknown> = { target: t.name, composition: t.composition, command: cmd, gate: gates[t.name], scale, concurrency: CONCURRENCY, mode: USE_CACHE ? "cached" : "direct", scene_render: PLAIN_RENDER ? "plain" : "reuse", figure_meshes: FIGURE_MESHES };
+    const res: Record<string, unknown> = { target: t.name, composition: t.composition, command: cmd, gate: gates[t.name], scale, look: REALISTIC ? { name: "realistic", blender: BLENDER!.version, samples: SAMPLES } : "standard", concurrency: CONCURRENCY, mode: USE_CACHE ? "cached" : "direct", scene_render: PLAIN_RENDER ? "plain" : "reuse", figure_meshes: FIGURE_MESHES };
     const tt = Date.now();
     if (cmd === "stills") res.stills = await stills(L, scale);
     else if (cmd === "scene-cache") res.cache = await fillCache(L, framesOf(ranges), scale);
@@ -327,7 +337,7 @@ async function renderPngs(L: Loaded, frames: number[], scale: number, outDir: st
 async function stills(L: Loaded, scale: number) {
   const auto = !str("frames") && !str("segment");
   const list = auto ? reviewStills(L.analysis, L.trace.events) : framesOf(selectRanges(L.analysis, str("frames"), str("segment"))).map((frame) => ({ frame, reasons: ["requested"] }));
-  const dir = str("out") ?? path.join("out/review", L.t.name.replace(":", "-"));
+  const dir = str("out") ?? path.join("out/review", `${L.t.name.replace(":", "-")}${REALISTIC ? "-realistic" : ""}`);
   rmSync(dir, { recursive: true, force: true });
   const frames = list.map((s) => s.frame);
   const src = USE_CACHE ? await cachedSources(L, frames, scale) : null;
@@ -349,9 +359,9 @@ async function clips(L: Loaded, ranges: Range[], scale: number, full: boolean) {
   mkdirSync(dir, { recursive: true });
   for (const r of ranges) {
     const frames = framesOf([r]);
-    const exportFull = cmd === "final" && full && scale === 1 && !str("out");
+    const exportFull = cmd === "final" && full && scale === 1 && !str("out") && !REALISTIC;
     const suffix = full ? "" : `-${r.from}-${r.to}`;
-    const file = exportFull ? L.t.final.out : path.join(dir, `${L.t.name.replace(":", "-")}-${cmd}${suffix}${scale !== 1 ? `-x${scale}` : ""}.mp4`);
+    const file = exportFull ? L.t.final.out : path.join(dir, `${L.t.name.replace(":", "-")}${REALISTIC ? "-realistic" : ""}-${cmd}${suffix}${scale !== 1 ? `-x${scale}` : ""}.mp4`);
     const src = USE_CACHE ? await cachedSources(L, frames, scale) : null;
     const inputProps = { graphics: GRAPHICS, sceneSrc: src?.urls ?? null, plainRender: PLAIN_RENDER, lightFigures: LIGHT_FIGURES };
     const comp = await composition(L, inputProps);
@@ -473,6 +483,10 @@ function writeExportReport(L: Loaded, file: string, comp: { width: number; heigh
 
 // ---------------------------------------------------------------- scene cache
 async function openCache(L: Loaded, scale: number) {
+  if (BLENDER) {
+    const inputs = realisticInputs({ blenderVersion: BLENDER.version, width: Math.round(L.analysis.spec.width * scale), height: Math.round(L.analysis.spec.height * scale), samples: SAMPLES });
+    return new SceneCache(namespaceId(inputs), inputs);
+  }
   const background = sceneBackground(L);
   const inputs = namespaceInputs({ browserVersion: env.browserVersion, gl: env.gl, webglRenderer: probe, width: L.analysis.spec.width, height: L.analysis.spec.height, scale, background, plainRender: PLAIN_RENDER, lightFigures: LIGHT_FIGURES });
   const ns = namespaceId(inputs);
@@ -489,15 +503,50 @@ function sceneBackground(L: Loaded): string {
   return `${id}:${bg}`;
 }
 
+/** What a cached picture of this frame shows: the scene state, with the frame's whole exposure in the realistic look. */
+function cachedState(L: Loaded, frame: number): CachedState {
+  const { af, s } = pure(L, frame);
+  const st = sceneState(s, af.camera);
+  if (!REALISTIC) return st;
+  const [open, middle, close] = exposure(L.analysis, L.stateAt, frame, readLook().camera.shutter_frames);
+  if (JSON.stringify(middle) !== JSON.stringify(st)) throw new Error(`${L.t.name}: frame ${frame}: the middle of the exposure is not the frame's own state`);
+  return { ...st, exposure: [open, close] };
+}
+
+/** Draws the missing states with Blender; each goes into the cache once the pose and camera Blender used match the pure ones. */
+async function renderRealistic(L: Loaded, cache: SceneCache, scale: number, missing: string[], stateOf: Map<string, CachedState>, firstFrame: Map<string, number>): Promise<string> {
+  const { width, height } = L.analysis.spec;
+  const tmp = mkdtempSync(path.join("out", ".realistic-"));
+  const file = (k: string): string => path.join(tmp, `${k}.png`);
+  const states = missing.map((k) => {
+    const { exposure: ends, ...middle } = stateOf.get(k)!;
+    return { key: k, out: file(k), poses: [ends![0], middle, ends![1]] as Parameters<typeof renderStates>[0]["states"][number]["poses"] };
+  });
+  try {
+    return await renderStates({
+      blender: BLENDER!.path, dir: cache.dir, width: Math.round(width * scale), height: Math.round(height * scale), samples: SAMPLES, states,
+      onState: (r: StateReport) => {
+        if (!(r.readback_max_diff <= 1e-3) || !(r.camera_max_diff_mm <= 0.02)) throw new Error(`${L.t.name}: Blender drew another pose or camera than asked ${JSON.stringify(r)}; not cached`);
+        cache.put(r.key, file(r.key), {
+          rendered: { target: L.t.name, composition: L.t.composition, frame: firstFrame.get(r.key)!, at: new Date().toISOString(), render_seconds_batch: r.seconds },
+          verification: { state_equal_to_pure: true, readback_max_diff: r.readback_max_diff, camera_max_diff_mm: r.camera_max_diff_mm, webgl_renderer: `none: Blender ${BLENDER!.version} Cycles` },
+          state: stateOf.get(r.key)!,
+        });
+      },
+    });
+  } finally {
+    rmSync(tmp, { recursive: true, force: true });
+  }
+}
+
 /** Scene state key of every frame; the cache entries they need; renders and verifies the missing ones. */
 async function fillCache(L: Loaded, frames: number[], scale: number) {
   const cache = await openCache(L, scale);
   const keyOf = new Map<number, string>();
-  const stateOf = new Map<string, ReturnType<typeof sceneState>>();
+  const stateOf = new Map<string, CachedState>();
   const firstFrame = new Map<string, number>();
   for (const f of frames) {
-    const { af, s } = pure(L, f);
-    const st = sceneState(s, af.camera);
+    const st = cachedState(L, f);
     const k = stateKey(cache.ns, st);
     keyOf.set(f, k);
     if (!stateOf.has(k)) { stateOf.set(k, st); firstFrame.set(k, f); }
@@ -506,7 +555,12 @@ async function fillCache(L: Loaded, frames: number[], scale: number) {
   let renderSeconds = 0;
   let drawModes: Record<string, number> = {};
   const renderers = new Set<string>();
-  if (missing.length) {
+  if (missing.length && REALISTIC) {
+    const t0 = Date.now();
+    renderers.add(await timed(`${L.t.name}:realistic_renders(${missing.length})`, () => renderRealistic(L, cache, scale, missing, stateOf, firstFrame)));
+    renderSeconds = Math.round((Date.now() - t0) / 100) / 10;
+    drawModes = { blender: missing.length };
+  } else if (missing.length) {
     const reps = missing.map((k) => firstFrame.get(k)!);
     const t0 = Date.now();
     const tmp = mkdtempSync(path.join("out", ".scene-"));
@@ -554,8 +608,7 @@ function verifyMapping(L: Loaded, sink: ReturnType<typeof logSink>, frames: numb
     if (!shown.endsWith(`/${k}.png`)) { errors.push(`frame ${f}: showed ${shown.slice(-20)}, expected ${k.slice(0, 12)}`); continue; }
     const e = src.cache.entry(k) as Entry | null;
     if (!e) { errors.push(`frame ${f}: entry ${k.slice(0, 12)} missing or unverified`); continue; }
-    const { af, s } = pure(L, f);
-    if (JSON.stringify(e.state) !== JSON.stringify(sceneState(s, af.camera))) errors.push(`frame ${f}: entry state differs from the frame's pure state`);
+    if (JSON.stringify(e.state) !== JSON.stringify(cachedState(L, f))) errors.push(`frame ${f}: entry state differs from the frame's pure state`);
     entries.add(k);
     readback = Math.max(readback, e.verification.readback_max_diff);
     camWorst = Math.max(camWorst, e.verification.camera_max_diff_mm);

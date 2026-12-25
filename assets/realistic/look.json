@@ -1,0 +1,150 @@
+{
+ "schema": "realistic-look/1",
+ "note": "Every number that shapes the picture and nothing else. Colours are sRGB. ASSUMED by eye against the official photos and the user's figure photos.",
+ "colours_srgb": {
+  "frame_black": [
+   16,
+   16,
+   18
+  ],
+  "red_plastic": [
+   186,
+   18,
+   28
+  ],
+  "board_white": [
+   236,
+   238,
+   240
+  ],
+  "puck": [
+   15,
+   15,
+   16
+  ],
+  "runner": [
+   34,
+   34,
+   37
+  ]
+ },
+ "ice": {
+  "roughness": 0.05,
+  "scratch_roughness": 0.5,
+  "scratch_mm": 0.006,
+  "wave_mm": 0.1,
+  "coat": 0.6,
+  "tint": 0.86
+ },
+ "figures": {
+  "roughness": {
+   "kit": 0.34,
+   "blue": 0.32,
+   "skin": 0.42,
+   "tan": 0.42
+  },
+  "subsurface": {
+   "kit": 0.22,
+   "blue": 0.06,
+   "skin": 0.3,
+   "tan": 0.15
+  },
+  "subsurface_mm": 1.4,
+  "coat": 0.12,
+  "relief_mm": 0.012,
+  "soften_mm": {
+   "skater": 1.5,
+   "goalie": 0.0
+  }
+ },
+ "table": {
+  "size_mm": [
+   2200,
+   1300,
+   40
+  ],
+  "at_mm": [
+   0,
+   0
+  ],
+  "dark_srgb": [
+   58,
+   44,
+   34
+  ],
+  "light_srgb": [
+   122,
+   96,
+   72
+  ]
+ },
+ "light": {
+  "hdri": "assets/realistic/hdri/brown_photostudio_02_2k.hdr",
+  "bundled_hdri": "interior.exr",
+  "hdri_strength": 0.5,
+  "hdri_turn_deg": 150,
+  "areas": [
+   {
+    "name": "Lamp",
+    "size_m": [
+     0.55,
+     0.3
+    ],
+    "watt": 30,
+    "colour": [
+     1.0,
+     0.94,
+     0.86
+    ],
+    "at_m": [
+     -0.75,
+     0.55,
+     1.25
+    ],
+    "aim_m": [
+     0.05,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "Window",
+    "size_m": [
+     1.4,
+     1.0
+    ],
+    "watt": 10,
+    "colour": [
+     0.84,
+     0.92,
+     1.0
+    ],
+    "at_m": [
+     1.9,
+     0.9,
+     1.1
+    ],
+    "aim_m": [
+     0.1,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ "camera": {
+  "f_number": 9.0,
+  "sensor_height_mm": 24,
+  "shutter_frames": 0.5
+ },
+ "film": {
+  "view_transform": "Khronos PBR Neutral",
+  "look": "None",
+  "exposure": -0.3
+ },
+ "samples": {
+  "final": 128,
+  "draft": 32,
+  "noise_threshold": 0.02
+ }
+}

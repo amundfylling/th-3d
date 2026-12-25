@@ -56,7 +56,7 @@ export function namespaceInputs(o: { browserVersion: string; gl: string; webglRe
 }
 
 const h = (s: string): string => createHash("sha256").update(s).digest("hex");
-export const namespaceId = (ns: NamespaceInputs): string => h(JSON.stringify({ schema: SCHEMA, ...ns })).slice(0, 24);
+export const namespaceId = (ns: object): string => h(JSON.stringify({ schema: SCHEMA, ...ns })).slice(0, 24);
 
 /** The scene state of a frame: what the scene layer draws, nothing else (full precision; JSON keeps doubles exact). */
 export function sceneState(s: ShotFrameState, cam: CameraView): { figures: Record<string, number[]>; puck: number[]; camera: CameraView } {
@@ -65,7 +65,10 @@ export function sceneState(s: ShotFrameState, cam: CameraView): { figures: Recor
   return { figures, puck: [...s.puckMm], camera: { positionMm: [...cam.positionMm], targetMm: [...cam.targetMm], fovDeg: cam.fovDeg } };
 }
 
-export const stateKey = (ns: string, state: ReturnType<typeof sceneState>): string => h(ns + "\n" + JSON.stringify(state));
+/** A cached scene state; the realistic look adds the opening and closing of the frame's exposure (src/model/shutter.ts). */
+export type CachedState = ReturnType<typeof sceneState> & { exposure?: object[] };
+
+export const stateKey = (ns: string, state: CachedState): string => h(ns + "\n" + JSON.stringify(state));
 
 export interface Entry {
   schema: string;
@@ -76,13 +79,13 @@ export interface Entry {
   rendered: { target: string; composition: string; frame: number; at: string; render_seconds_batch: number };
   /** the scene render's own checks: logged state and camera equal to the pure evaluation of that frame */
   verification: { state_equal_to_pure: boolean; readback_max_diff: number; camera_max_diff_mm: number; webgl_renderer: string };
-  state: ReturnType<typeof sceneState>;
+  state: CachedState;
 }
 
 export class SceneCache {
   readonly dir: string;
   readonly ns: string;
-  constructor(ns: string, inputs: NamespaceInputs, root = CACHE_ROOT) {
+  constructor(ns: string, inputs: object, root = CACHE_ROOT) {
     this.ns = ns;
     this.dir = path.join(root, ns);
     mkdirSync(this.dir, { recursive: true });
