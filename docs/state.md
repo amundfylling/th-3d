@@ -6,7 +6,7 @@
   significantly improve the look of the animations. It should look really realistic. Use my computer for rendering".
   `scripts/video.ts ... --look realistic` draws the scenes with Blender's path tracer (Cycles, on the M1's GPU): glossy ice, slots
   with depth, moulded plastic, clear end screens, a room's light, soft shadows, lens and motion blur. Same traces, cameras,
-  captions and scene cache; no trace, asset or committed export changed. About 40 s per 1080p picture on the user's MacBook Air (328
+  captions and scene cache; no trace, asset or committed export changed. About 25 to 40 s per 1080p picture on the user's MacBook Air (328
   different pictures for Hjerpefinte). Not done yet: a full video in this look; the user's judgement of it. Type check and the tests that can run
   in the user's small copy pass; the others need files that copy does not have.
 - **Two figures, and only two (user request, 2026-12-23, `docs/players.md`):** "Use the latest players and the resculpted

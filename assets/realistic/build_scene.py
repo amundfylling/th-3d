@@ -305,7 +305,7 @@ for im in D.images:  # the committed scene names its pictures by the path of the
 for o in [o for o in D.objects if o.type in ("LIGHT", "CAMERA") or o.name in ("InnerBoards", "HousingBase", "HousingRim")]:
     D.objects.remove(o)
 
-black = moulded("real_black_plastic", C["frame_black"], 0.34, relief_mm=0.02)
+black = moulded("real_black_plastic", C["frame_black"], 0.34, relief_mm=0.012, vary=0.045)
 red_plastic = moulded("real_red_plastic", C["red_plastic"], 0.28, sss=0.12, sss_mm=1.2, coat=0.2)
 white_strip = moulded("real_board_strip", C["board_white"], 0.22, coat=0.4, relief_mm=0.004, vary=0.04)
 steel = Mat("real_steel", (0.62, 0.62, 0.63), 0.22, Metallic=1.0).m
@@ -405,7 +405,7 @@ for p in me.polygons:
     p.material_index = 0 if p.normal.z > 0.9 else 1
     p.use_smooth = p.normal.z < 0.999 and p.normal.z > -0.999
 # the black runner plate just under the slots, and the moulded tray under each goal
-runner = moulded("real_runner", C["runner"], 0.32, relief_mm=0.015)
+runner = moulded("real_runner", C["runner"], 0.34, relief_mm=0.003, vary=0.03)
 sheet("Real.Runner", rim, goal_holes, -2.6, 1.5, 0.1).data.materials.append(runner)
 for s in (1, -1):
     x = lambda v: s * v
@@ -414,7 +414,7 @@ for s in (1, -1):
     for y in (-49.2, 49.2):  # the pegs that hold the goal
         o = lathe(f"Real.GoalPeg.{s}.{y}", [(0, -1), (3.3, -1), (3.3, 1.1), (2.9, 1.5), (1.7, 1.5), (1.5, 1.1), (0, 1.1)], black)
         o.location = (s * 317.3 * MM, y * MM, 0)
-box("UnderIce", (840, 465, 2), (0, 0, -20), dark, 0)
+sheet("UnderIce", rim, [], -20, 2, 0.1).data.materials.append(dark)
 
 # the frame, one moulding: white strip, black lip, rounded rail, outer wall, foot
 H, M = 30.0, 16.0  # rail height above the ice and housing margin: data/geometry.json preview_parameters
