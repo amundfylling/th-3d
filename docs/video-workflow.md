@@ -65,6 +65,9 @@ set-up freeze, every contact just before / at / just after it in the slowest pla
 explanation freeze once its camera has arrived, the middle of every camera move, the goal at full speed and the end card.
 Frames closer than 3 apart merge, keeping all reasons.
 
+`--look realistic` draws the scenes with Blender's path tracer instead of WebGL, through the same cache and captions:
+docs/realistic-render.md.
+
 ## 2. A new combination without new TSX
 
 1. `moves/<id>/move.json`: the motion (figures, puck start, contacts, expectations). See docs/shot-encyclopedia.md.
