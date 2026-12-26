@@ -1,0 +1,160 @@
+{
+ "schema": "move-spec/1",
+ "id": "pn-lillhael",
+ "name": "Lillhæl (puck.no picture, preview)",
+ "nthf": {
+  "name": "Lillhæl",
+  "player": "Centre",
+  "level": 5
+ },
+ "trace_id": "trace.pn-lillhael.v2",
+ "status": "proposed",
+ "kind": "designed",
+ "source_text": "Center starts with the puck in the heel groove, passes with the blade about one centimeter out to the left, and shoots with the heel into the left corner",
+ "references": ["references/combinations/puck-no-pictures/trick-lillhæl-92398556.png", "data/move-pictures/lillhael.json", "data/combinations/nthf-catalogue.json"],
+ "approved_reading": null,
+ "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24). Every figure starts as the picture draws it; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path. Changed on 2026-12-26 on the user's request (\"do a loop on the 10 moves we created earlier, use your judgement to improve it until you believe it is accurate\"): quicker (0.34 s from the first turn to the goal line instead of 0.66 s), the pass is the \"about one centimeter\" of the text, and the goalie stands still in the middle of the goal, as the user asked for in the Lillstøvel and the Näcka.",
+ "window_s": [0.0, 0.89],
+ "puck": {
+  "start": {
+   "against": "W-C",
+   "local_mm": [-20.0, -0.75],
+   "why": "heel groove: behind the figure, between the skate and the heel of the rear foot (user rule 2026-11-27)"
+  },
+  "start_phase": "at_rest"
+ },
+ "figures": {
+  "W-C": {
+   "status": "moving (designed)",
+   "arc": {
+    "keys": [
+     [0, 206.4, "waits in the start position of the picture"],
+     [0.35129, 206.4, "waits in the start position of the picture"]
+    ],
+    "moves": [
+     [0.35139, 0.44739, 206.4, 0, 208.96172, 0, "moves up a few mm behind the puck"],
+     [0.44839, 0.49861, 208.96172, 0, 228.88169, 0, "steps forward: the heel pushes the puck into the left corner"]
+    ]
+   },
+   "theta": {
+    "start": 190.5,
+    "turns": [
+     [0.25, 0.10009, 190.5, 255.10636, "counter-clockwise turn: the back of the blade nudges the puck out to the left"],
+     [0.41145, 0.03594, 255.10636, 227.31372, "turns back clockwise: the heel comes in behind the puck"],
+     [0.44945, 0.06572, 227.31372, 214.39391, "the turn goes on through the shot"]
+    ]
+   }
+  },
+  "E-G": {
+   "status": "static (designed)",
+   "static": {
+    "arc_mm": 35.0,
+    "theta_deg": 0.0,
+    "why": "stands still in the middle of the goal"
+   }
+  },
+  "W-RW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 273.4,
+    "theta_deg": 17.0,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-LW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 87.9,
+    "theta_deg": 81.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-RD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 116.2,
+    "theta_deg": -92.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-LD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 180.1,
+    "theta_deg": -60.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-C": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 249.8,
+    "theta_deg": -116.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-RW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 433.1,
+    "theta_deg": -92.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-LW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 445.6,
+    "theta_deg": -79.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-LD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 216.7,
+    "theta_deg": 178.0,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-RD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 135.5,
+    "theta_deg": -63.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-G": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 66.6,
+    "theta_deg": 15.8,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  }
+ },
+ "contacts": [
+  {
+   "id": "pass",
+   "figure": "W-C",
+   "group": -2,
+   "part": "blade, back side",
+   "phase": "pass",
+   "after": "after_pass"
+  },
+  {
+   "id": "shot",
+   "figure": "W-C",
+   "group": -1,
+   "part": "heel of the rear foot",
+   "phase": "shot",
+   "after": "after_shot"
+  }
+ ],
+ "expect": {
+  "goal": "E",
+  "goal_y_mm": [23.0, 29.8]
+ },
+ "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie stands still in the middle of the goal, 9 mm to the attackers' right of where the picture draws it (ASSUMED, from what the user said about the Lillstøvel and the Näcka).", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace."]
+}

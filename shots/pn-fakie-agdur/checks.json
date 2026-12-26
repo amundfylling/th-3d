@@ -1,0 +1,1355 @@
+{
+ "trace_id": "trace.pn-fakie-agdur.v2",
+ "passed": true,
+ "sampling_s": 0.00025,
+ "max_puck_step_mm": 0.214,
+ "penetration_tolerance_mm": 0.1,
+ "contact_rule": "CLAUDE.md 'Contact physics': the puck may touch figures, boards and goal but never overlap them (every 0.25 ms, whole trace, all 12 figures, boards, posts, cages; no phase exemptions)",
+ "min_clearance_by_obstacle_and_phase": [
+  {
+   "obstacle": "E-G",
+   "phase": "after_return",
+   "min_clearance_mm": 18.679,
+   "t_at_min": 1.38075
+  },
+  {
+   "obstacle": "E-G",
+   "phase": "after_shot",
+   "min_clearance_mm": 0.161,
+   "t_at_min": 1.602
+  },
+  {
+   "obstacle": "E-G",
+   "phase": "shot",
+   "min_clearance_mm": 10.251,
+   "t_at_min": 1.57425
+  },
+  {
+   "obstacle": "W-C",
+   "phase": "after_pass",
+   "min_clearance_mm": 0.094,
+   "t_at_min": 0.602
+  },
+  {
+   "obstacle": "W-C",
+   "phase": "after_return",
+   "min_clearance_mm": 0.088,
+   "t_at_min": 1.52475
+  },
+  {
+   "obstacle": "W-C",
+   "phase": "after_shot",
+   "min_clearance_mm": 0.235,
+   "t_at_min": 1.5745
+  },
+  {
+   "obstacle": "W-C",
+   "phase": "at_rest",
+   "min_clearance_mm": 0.056,
+   "t_at_min": 0.43075
+  },
+  {
+   "obstacle": "W-C",
+   "phase": "pass",
+   "min_clearance_mm": 0.05,
+   "t_at_min": 0.5925
+  },
+  {
+   "obstacle": "W-C",
+   "phase": "shot",
+   "min_clearance_mm": 0.05,
+   "t_at_min": 1.567
+  },
+  {
+   "obstacle": "W-RW",
+   "phase": "after_catch",
+   "min_clearance_mm": 0.076,
+   "t_at_min": 1.08375
+  },
+  {
+   "obstacle": "W-RW",
+   "phase": "after_pass",
+   "min_clearance_mm": 0.077,
+   "t_at_min": 1.01125
+  },
+  {
+   "obstacle": "W-RW",
+   "phase": "after_return",
+   "min_clearance_mm": 0.101,
+   "t_at_min": 1.1305
+  },
+  {
+   "obstacle": "W-RW",
+   "phase": "catch",
+   "min_clearance_mm": 0.069,
+   "t_at_min": 1.0115
+  },
+  {
+   "obstacle": "W-RW",
+   "phase": "return",
+   "min_clearance_mm": 0.05,
+   "t_at_min": 1.118
+  },
+  {
+   "obstacle": "goal_E_cage",
+   "phase": "after_shot",
+   "min_clearance_mm": 2.105,
+   "t_at_min": 1.6475
+  },
+  {
+   "obstacle": "goal_E_post_pos_y",
+   "phase": "after_shot",
+   "min_clearance_mm": 0.559,
+   "t_at_min": 1.649
+  },
+  {
+   "obstacle": "goal_E_post_pos_y",
+   "phase": "in_goal",
+   "min_clearance_mm": 15.834,
+   "t_at_min": 1.683
+  }
+ ],
+ "unexpected_penetrations": [],
+ "approved_exceptions": [],
+ "slide_check": {
+  "rule": "CLAUDE.md 'Slide or bounce': every contact must leave the puck flat on the ice; the net catching the puck is exempt",
+  "figure_impact_max_mm_s": 500.0,
+  "wall_impact_max_mm_s": 300.0,
+  "limits_status": "assumed (CLAUDE.md 'Slide or bounce', user rule 2026-10-06)",
+  "per_contact": [
+   {
+    "contact": "pass",
+    "figure": "W-C",
+    "t": [
+     0.43075,
+     0.59775
+    ],
+    "touches": 112,
+    "peak_impact_mm_s": 118.8
+   },
+   {
+    "contact": "catch",
+    "figure": "W-RW",
+    "t": [
+     1.01125,
+     1.01125
+    ],
+    "touches": 1,
+    "peak_impact_mm_s": 156.1
+   },
+   {
+    "contact": "return",
+    "figure": "W-RW",
+    "t": [
+     1.084,
+     1.12625
+    ],
+    "touches": 14,
+    "peak_impact_mm_s": 160.7
+   },
+   {
+    "contact": "shot",
+    "figure": "W-C",
+    "t": [
+     1.525,
+     1.57025
+    ],
+    "touches": 31,
+    "peak_impact_mm_s": 187.4
+   }
+  ],
+  "peak_board_impact_mm_s": 0.0,
+  "peak_post_impact_mm_s": 0.0,
+  "peak_cage_impact_mm_s": 0.0,
+  "figure_violations": [],
+  "wall_violations": [],
+  "passed": true
+ },
+ "unexplained_velocity_changes": [],
+ "unexplained_count": 0,
+ "contact_sequence": [
+  "W-C:stick/blade",
+  "W-RW:stick/blade",
+  "W-RW:stick/blade",
+  "W-C:stick/blade",
+  "goal_net"
+ ],
+ "contact_sequence_merged": [
+  "W-C:stick/blade",
+  "W-RW:stick/blade",
+  "W-C:stick/blade",
+  "goal_net"
+ ],
+ "contact_episodes": [
+  {
+   "obstacle": "W-C:stick/blade",
+   "t": [
+    0.43075,
+    0.59775
+   ]
+  },
+  {
+   "obstacle": "W-RW:stick/blade",
+   "t": [
+    1.01125,
+    1.01125
+   ]
+  },
+  {
+   "obstacle": "W-RW:stick/blade",
+   "t": [
+    1.084,
+    1.12625
+   ]
+  },
+  {
+   "obstacle": "W-C:stick/blade",
+   "t": [
+    1.525,
+    1.57025
+   ]
+  },
+  {
+   "obstacle": "goal_net",
+   "t": [
+    1.68275,
+    1.6985
+   ]
+  }
+ ],
+ "expectations": [
+  {
+   "what": "goal",
+   "expected": "E",
+   "got": "E",
+   "passed": true
+  },
+  {
+   "what": "goal_y_mm",
+   "expected": [
+    22.7,
+    29.8
+   ],
+   "got": 29.21,
+   "passed": true
+  }
+ ],
+ "problems": [],
+ "impulses": [
+  {
+   "t": 0.43075,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 43.1,
+   "dv": 64.6
+  },
+  {
+   "t": 0.4905,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 118.8,
+   "dv": 178.2
+  },
+  {
+   "t": 0.5125,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 64.6,
+   "dv": 96.9
+  },
+  {
+   "t": 0.52525,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 33.4,
+   "dv": 50.0
+  },
+  {
+   "t": 0.5315,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 14.2,
+   "dv": 21.3
+  },
+  {
+   "t": 0.53425,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 7.5,
+   "dv": 11.3
+  },
+  {
+   "t": 0.5345,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.1,
+   "dv": 1.6
+  },
+  {
+   "t": 0.5355,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.6,
+   "dv": 0.9
+  },
+  {
+   "t": 0.53625,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 3.5,
+   "dv": 5.3
+  },
+  {
+   "t": 0.5365,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.3,
+   "dv": 2.0
+  },
+  {
+   "t": 0.53775,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.9,
+   "dv": 1.3
+  },
+  {
+   "t": 0.53825,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 3.9,
+   "dv": 5.8
+  },
+  {
+   "t": 0.5385,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.8,
+   "dv": 2.7
+  },
+  {
+   "t": 0.54,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.9,
+   "dv": 1.4
+  },
+  {
+   "t": 0.54025,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 3.4,
+   "dv": 5.2
+  },
+  {
+   "t": 0.5405,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.9,
+   "dv": 2.9
+  },
+  {
+   "t": 0.54225,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 4.8,
+   "dv": 7.2
+  },
+  {
+   "t": 0.5425,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.2,
+   "dv": 1.8
+  },
+  {
+   "t": 0.5435,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.7,
+   "dv": 1.0
+  },
+  {
+   "t": 0.54425,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 4.9,
+   "dv": 7.4
+  },
+  {
+   "t": 0.5445,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.8,
+   "dv": 2.8
+  },
+  {
+   "t": 0.54625,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 4.0,
+   "dv": 5.9
+  },
+  {
+   "t": 0.5465,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.5,
+   "dv": 0.7
+  },
+  {
+   "t": 0.547,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.4,
+   "dv": 0.6
+  },
+  {
+   "t": 0.5475,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.5,
+   "dv": 0.7
+  },
+  {
+   "t": 0.548,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.4,
+   "dv": 0.7
+  },
+  {
+   "t": 0.54825,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 3.7,
+   "dv": 5.5
+  },
+  {
+   "t": 0.5485,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.3,
+   "dv": 1.9
+  },
+  {
+   "t": 0.54975,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.1,
+   "dv": 1.6
+  },
+  {
+   "t": 0.55025,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 3.6,
+   "dv": 5.4
+  },
+  {
+   "t": 0.5505,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.3,
+   "dv": 1.9
+  },
+  {
+   "t": 0.55175,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.1,
+   "dv": 1.6
+  },
+  {
+   "t": 0.55225,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 4.5,
+   "dv": 6.8
+  },
+  {
+   "t": 0.5525,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.5,
+   "dv": 2.3
+  },
+  {
+   "t": 0.55375,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.1,
+   "dv": 1.7
+  },
+  {
+   "t": 0.55425,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 2.6,
+   "dv": 3.9
+  },
+  {
+   "t": 0.5545,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.7,
+   "dv": 1.0
+  },
+  {
+   "t": 0.55525,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.8,
+   "dv": 1.2
+  },
+  {
+   "t": 0.556,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.8,
+   "dv": 1.1
+  },
+  {
+   "t": 0.55625,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 3.4,
+   "dv": 5.0
+  },
+  {
+   "t": 0.5565,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.0,
+   "dv": 1.4
+  },
+  {
+   "t": 0.55725,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.8,
+   "dv": 1.1
+  },
+  {
+   "t": 0.558,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.9,
+   "dv": 1.3
+  },
+  {
+   "t": 0.55825,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 3.2,
+   "dv": 4.9
+  },
+  {
+   "t": 0.5585,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.0,
+   "dv": 1.5
+  },
+  {
+   "t": 0.55925,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.8,
+   "dv": 1.2
+  },
+  {
+   "t": 0.56,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.9,
+   "dv": 1.4
+  },
+  {
+   "t": 0.56025,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 4.3,
+   "dv": 6.4
+  },
+  {
+   "t": 0.5605,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.2,
+   "dv": 1.8
+  },
+  {
+   "t": 0.5615,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.3,
+   "dv": 2.0
+  },
+  {
+   "t": 0.56225,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 2.7,
+   "dv": 4.1
+  },
+  {
+   "t": 0.56275,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.7,
+   "dv": 1.1
+  },
+  {
+   "t": 0.5635,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.2,
+   "dv": 1.7
+  },
+  {
+   "t": 0.56425,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 4.0,
+   "dv": 6.0
+  },
+  {
+   "t": 0.56475,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.8,
+   "dv": 1.2
+  },
+  {
+   "t": 0.5655,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.0,
+   "dv": 1.6
+  },
+  {
+   "t": 0.56625,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 3.5,
+   "dv": 5.3
+  },
+  {
+   "t": 0.56675,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.0,
+   "dv": 1.5
+  },
+  {
+   "t": 0.5675,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.2,
+   "dv": 1.8
+  },
+  {
+   "t": 0.56825,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 3.9,
+   "dv": 5.9
+  },
+  {
+   "t": 0.56875,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.8,
+   "dv": 1.2
+  },
+  {
+   "t": 0.56925,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.8,
+   "dv": 1.2
+  },
+  {
+   "t": 0.56975,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.8,
+   "dv": 1.3
+  },
+  {
+   "t": 0.57025,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 4.8,
+   "dv": 7.2
+  },
+  {
+   "t": 0.57075,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.2,
+   "dv": 1.7
+  },
+  {
+   "t": 0.5715,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.5,
+   "dv": 2.2
+  },
+  {
+   "t": 0.57225,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 2.4,
+   "dv": 3.7
+  },
+  {
+   "t": 0.573,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.4,
+   "dv": 2.1
+  },
+  {
+   "t": 0.57375,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.5,
+   "dv": 2.2
+  },
+  {
+   "t": 0.57425,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 3.2,
+   "dv": 4.7
+  },
+  {
+   "t": 0.57475,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.1,
+   "dv": 1.6
+  },
+  {
+   "t": 0.57525,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.0,
+   "dv": 1.5
+  },
+  {
+   "t": 0.57575,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.1,
+   "dv": 1.6
+  },
+  {
+   "t": 0.57625,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 3.3,
+   "dv": 4.9
+  },
+  {
+   "t": 0.577,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.8,
+   "dv": 2.7
+  },
+  {
+   "t": 0.57775,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.6,
+   "dv": 2.3
+  },
+  {
+   "t": 0.57825,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 4.5,
+   "dv": 6.7
+  },
+  {
+   "t": 0.57875,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.2,
+   "dv": 1.8
+  },
+  {
+   "t": 0.57925,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.4,
+   "dv": 2.1
+  },
+  {
+   "t": 0.5795,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.8,
+   "dv": 1.1
+  },
+  {
+   "t": 0.58,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.5,
+   "dv": 2.2
+  },
+  {
+   "t": 0.5805,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.5,
+   "dv": 2.2
+  },
+  {
+   "t": 0.58125,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 2.2,
+   "dv": 3.2
+  },
+  {
+   "t": 0.582,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.8,
+   "dv": 2.7
+  },
+  {
+   "t": 0.58225,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.8,
+   "dv": 2.7
+  },
+  {
+   "t": 0.5825,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.8,
+   "dv": 1.2
+  },
+  {
+   "t": 0.583,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.6,
+   "dv": 2.4
+  },
+  {
+   "t": 0.58375,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 2.3,
+   "dv": 3.4
+  },
+  {
+   "t": 0.58425,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 2.4,
+   "dv": 3.7
+  },
+  {
+   "t": 0.58475,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.5,
+   "dv": 2.2
+  },
+  {
+   "t": 0.58525,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.4,
+   "dv": 2.1
+  },
+  {
+   "t": 0.58575,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.5,
+   "dv": 2.2
+  },
+  {
+   "t": 0.58625,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 4.5,
+   "dv": 6.8
+  },
+  {
+   "t": 0.587,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 2.3,
+   "dv": 3.4
+  },
+  {
+   "t": 0.58775,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 2.3,
+   "dv": 3.5
+  },
+  {
+   "t": 0.58875,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 2.5,
+   "dv": 3.8
+  },
+  {
+   "t": 0.5895,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 2.4,
+   "dv": 3.7
+  },
+  {
+   "t": 0.59025,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 3.4,
+   "dv": 5.1
+  },
+  {
+   "t": 0.591,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 2.5,
+   "dv": 3.7
+  },
+  {
+   "t": 0.59175,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 2.7,
+   "dv": 4.1
+  },
+  {
+   "t": 0.59225,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.9,
+   "dv": 2.8
+  },
+  {
+   "t": 0.5925,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 0.9,
+   "dv": 1.4
+  },
+  {
+   "t": 0.59275,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.3,
+   "dv": 1.9
+  },
+  {
+   "t": 0.59325,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 2.1,
+   "dv": 3.2
+  },
+  {
+   "t": 0.59375,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.7,
+   "dv": 2.6
+  },
+  {
+   "t": 0.59425,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 2.2,
+   "dv": 3.4
+  },
+  {
+   "t": 0.59475,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.8,
+   "dv": 2.7
+  },
+  {
+   "t": 0.59525,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 2.0,
+   "dv": 3.0
+  },
+  {
+   "t": 0.59575,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 1.9,
+   "dv": 2.9
+  },
+  {
+   "t": 0.59625,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 4.0,
+   "dv": 6.0
+  },
+  {
+   "t": 0.597,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 3.1,
+   "dv": 4.7
+  },
+  {
+   "t": 0.59775,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 3.0,
+   "dv": 4.6
+  },
+  {
+   "t": 1.01125,
+   "figure": "W-RW",
+   "part": "stick/blade",
+   "impact_mm_s": 156.1,
+   "dv": 234.1
+  },
+  {
+   "t": 1.084,
+   "figure": "W-RW",
+   "part": "stick/blade",
+   "impact_mm_s": 160.7,
+   "dv": 241.0
+  },
+  {
+   "t": 1.1015,
+   "figure": "W-RW",
+   "part": "stick/blade",
+   "impact_mm_s": 80.8,
+   "dv": 121.2
+  },
+  {
+   "t": 1.1085,
+   "figure": "W-RW",
+   "part": "stick/blade",
+   "impact_mm_s": 43.6,
+   "dv": 65.5
+  },
+  {
+   "t": 1.11275,
+   "figure": "W-RW",
+   "part": "stick/blade",
+   "impact_mm_s": 30.6,
+   "dv": 45.9
+  },
+  {
+   "t": 1.11575,
+   "figure": "W-RW",
+   "part": "stick/blade",
+   "impact_mm_s": 15.2,
+   "dv": 22.9
+  },
+  {
+   "t": 1.11625,
+   "figure": "W-RW",
+   "part": "stick/blade",
+   "impact_mm_s": 8.3,
+   "dv": 12.5
+  },
+  {
+   "t": 1.1175,
+   "figure": "W-RW",
+   "part": "stick/blade",
+   "impact_mm_s": 5.2,
+   "dv": 7.7
+  },
+  {
+   "t": 1.118,
+   "figure": "W-RW",
+   "part": "stick/blade",
+   "impact_mm_s": 3.2,
+   "dv": 4.8
+  },
+  {
+   "t": 1.11825,
+   "figure": "W-RW",
+   "part": "stick/blade",
+   "impact_mm_s": 10.6,
+   "dv": 15.9
+  },
+  {
+   "t": 1.11975,
+   "figure": "W-RW",
+   "part": "stick/blade",
+   "impact_mm_s": 6.7,
+   "dv": 10.1
+  },
+  {
+   "t": 1.12025,
+   "figure": "W-RW",
+   "part": "stick/blade",
+   "impact_mm_s": 15.4,
+   "dv": 23.1
+  },
+  {
+   "t": 1.12225,
+   "figure": "W-RW",
+   "part": "stick/blade",
+   "impact_mm_s": 19.0,
+   "dv": 28.5
+  },
+  {
+   "t": 1.12425,
+   "figure": "W-RW",
+   "part": "stick/blade",
+   "impact_mm_s": 20.8,
+   "dv": 31.1
+  },
+  {
+   "t": 1.12625,
+   "figure": "W-RW",
+   "part": "stick/blade",
+   "impact_mm_s": 23.9,
+   "dv": 35.9
+  },
+  {
+   "t": 1.525,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 187.4,
+   "dv": 281.1
+  },
+  {
+   "t": 1.53825,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 143.8,
+   "dv": 215.7
+  },
+  {
+   "t": 1.547,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 72.8,
+   "dv": 109.2
+  },
+  {
+   "t": 1.55125,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 41.1,
+   "dv": 61.7
+  },
+  {
+   "t": 1.55425,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 25.4,
+   "dv": 38.1
+  },
+  {
+   "t": 1.5555,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 13.6,
+   "dv": 20.3
+  },
+  {
+   "t": 1.557,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 13.1,
+   "dv": 19.7
+  },
+  {
+   "t": 1.55725,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 4.3,
+   "dv": 6.5
+  },
+  {
+   "t": 1.55775,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 3.8,
+   "dv": 5.7
+  },
+  {
+   "t": 1.55825,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 4.0,
+   "dv": 6.0
+  },
+  {
+   "t": 1.55875,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 3.9,
+   "dv": 5.8
+  },
+  {
+   "t": 1.559,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 4.0,
+   "dv": 6.0
+  },
+  {
+   "t": 1.55925,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 8.7,
+   "dv": 13.1
+  },
+  {
+   "t": 1.56025,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 7.5,
+   "dv": 11.3
+  },
+  {
+   "t": 1.561,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 7.4,
+   "dv": 11.1
+  },
+  {
+   "t": 1.56125,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 6.8,
+   "dv": 10.2
+  },
+  {
+   "t": 1.562,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 5.7,
+   "dv": 8.5
+  },
+  {
+   "t": 1.5625,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 3.6,
+   "dv": 5.4
+  },
+  {
+   "t": 1.563,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 6.4,
+   "dv": 9.5
+  },
+  {
+   "t": 1.56325,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 7.1,
+   "dv": 10.6
+  },
+  {
+   "t": 1.564,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 6.2,
+   "dv": 9.3
+  },
+  {
+   "t": 1.56475,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 6.5,
+   "dv": 9.8
+  },
+  {
+   "t": 1.56525,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 10.7,
+   "dv": 16.1
+  },
+  {
+   "t": 1.56625,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 7.5,
+   "dv": 11.2
+  },
+  {
+   "t": 1.567,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 6.7,
+   "dv": 10.1
+  },
+  {
+   "t": 1.56725,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 5.7,
+   "dv": 8.5
+  },
+  {
+   "t": 1.56775,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 4.2,
+   "dv": 6.3
+  },
+  {
+   "t": 1.56825,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 4.9,
+   "dv": 7.3
+  },
+  {
+   "t": 1.56875,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 4.5,
+   "dv": 6.8
+  },
+  {
+   "t": 1.56925,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 9.6,
+   "dv": 14.4
+  },
+  {
+   "t": 1.57025,
+   "figure": "W-C",
+   "part": "stick/blade",
+   "impact_mm_s": 9.1,
+   "dv": 13.7
+  }
+ ],
+ "walls": [],
+ "goal_line": {
+  "goal": "E",
+  "crossing_y_mm": 29.21,
+  "inside_mouth_window_y_mm": [
+   -28.7,
+   29.8
+  ]
+ }
+}

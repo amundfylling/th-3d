@@ -1,0 +1,182 @@
+{
+ "schema": "move-spec/1",
+ "id": "pn-agdur",
+ "name": "Agdur (puck.no picture, preview)",
+ "nthf": {
+  "name": "Agdur",
+  "player": "Centre",
+  "level": 6
+ },
+ "trace_id": "trace.pn-agdur.v2",
+ "status": "proposed",
+ "kind": "designed",
+ "source_text": "Pass from center to left wing, back to the center and into the right corner",
+ "references": ["references/combinations/puck-no-pictures/trick-agdur-d68ac5fd.png", "data/move-pictures/agdur.json", "data/combinations/nthf-catalogue.json"],
+ "approved_reading": null,
+ "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24), changed the same day after the user's comment on the first clip: \"This is typically done with the left winger forward facing, making the pass with the other side of the stick. The defender should stand all the way back, with the stick facing towards the goal to catch a potential missed shot.\" Every figure starts as the picture draws it unless its entry says otherwise; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path.",
+ "window_s": [0.0, 1.72],
+ "puck": {
+  "start": {
+   "against": "W-C",
+   "local_mm": [-20.0, -0.75],
+   "why": "heel groove: behind the figure, between the skate and the heel of the rear foot (user rule 2026-11-27)"
+  },
+  "start_phase": "at_rest"
+ },
+ "figures": {
+  "W-C": {
+   "status": "moving (designed)",
+   "arc": {
+    "keys": [
+     [0, 206.4, "waits in the start position of the picture"],
+     [0.2499, 206.4, "waits in the start position of the picture"]
+    ],
+    "moves": [
+     [0.25, 0.40169, 206.4, 0, 200.74427, 0, "small slide along the slot with the pass"],
+     [0.73488, 1.0245, 200.74427, 0, 232.37861, 0, "moves up the slot to meet the return pass"],
+     [1.26112, 1.402, 232.37861, 0, 244.14781, 0, "steps forward into the shot"]
+    ]
+   },
+   "theta": {
+    "start": 190.0,
+    "turns": [
+     [0.25, 0.39988, 190.0, 356.07948, "counter-clockwise turn: the back of the blade pushes the puck across to the left wing"],
+     [0.73488, 0.28963, 356.07948, 204.75379, "turns back while the puck is with the wing"],
+     [1.28932, 0.08943, 204.75379, 254.31762, "turns with the arriving puck and pushes it into the right corner"]
+    ]
+   }
+  },
+  "E-RD": {
+   "static": {
+    "arc_mm": 232.0,
+    "theta_deg": -5.0,
+    "why": "stands all the way back with the stick towards the goal, to stop a shot that misses (the user's correction of 2026-12-24)"
+   },
+   "status": "static (designed)"
+  },
+  "W-LW": {
+   "status": "moving (designed)",
+   "arc": {
+    "keys": [
+     [0, 87.9, "waits in the start position of the picture"],
+     [0.2999, 87.9, "waits in the start position of the picture"]
+    ],
+    "moves": [
+     [0.3, 0.55, 87.9, 0, 98.87552, 0, "moves a few mm to meet the pass"],
+     [0.78951, 1.04279, 98.87552, 0, 80.07336, 0, "moves back along the slot with the pass"]
+    ]
+   },
+   "theta": {
+    "start": 0.0,
+    "turns": [
+     [0.3, 0.25, 0.0, -58.0, "turns clockwise from facing forward, so the front of the blade meets the pass"],
+     [0.60002, 0.05141, -58.0, -56.28703, "gives way a little as the puck arrives"],
+     [0.70211, 0.24359, -56.28703, -149.913, "clockwise turn: the front of the blade pushes the puck back to the centre"]
+    ]
+   }
+  },
+  "E-G": {
+   "status": "static (designed)",
+   "static": {
+    "arc_mm": 19.0,
+    "theta_deg": 0.0,
+    "why": "stands still, a little to the attackers' left of the middle"
+   }
+  },
+  "W-RW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 273.4,
+    "theta_deg": 17.0,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-LD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 180.1,
+    "theta_deg": -60.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-C": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 249.8,
+    "theta_deg": -116.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-RW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 433.1,
+    "theta_deg": -92.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-LW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 445.6,
+    "theta_deg": -79.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-LD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 216.7,
+    "theta_deg": 178.0,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-RD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 135.5,
+    "theta_deg": -63.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-G": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 66.6,
+    "theta_deg": 15.8,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  }
+ },
+ "contacts": [
+  {
+   "id": "pass",
+   "figure": "W-C",
+   "group": -2,
+   "part": "blade, back side",
+   "phase": "pass",
+   "after": "after_pass"
+  },
+  {
+   "id": "return",
+   "figure": "W-LW",
+   "group": -1,
+   "part": "blade, front side",
+   "phase": "return",
+   "after": "after_return"
+  },
+  {
+   "id": "shot",
+   "figure": "W-C",
+   "group": -1,
+   "part": "blade, back side",
+   "phase": "shot",
+   "after": "after_shot"
+  }
+ ],
+ "expect": {
+  "goal": "E",
+  "goal_y_mm": [-28.7, -23.9]
+ },
+ "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie stands still, 7 mm nearer the attackers' left than in the picture, so the puck passes its stick (ASSUMED).", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace.", "The left wing faces forward and the opponent's right defender stands all the way back, as the user described the typical opening for an Agdur; the puck.no picture draws them differently."]
+}

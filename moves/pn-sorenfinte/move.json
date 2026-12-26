@@ -1,0 +1,175 @@
+{
+ "schema": "move-spec/1",
+ "id": "pn-sorenfinte",
+ "name": "Sørenfinte (puck.no picture, preview)",
+ "nthf": {
+  "name": "Sørenfinte",
+  "player": "Centre",
+  "level": 2
+ },
+ "trace_id": "trace.pn-sorenfinte.v3",
+ "status": "proposed",
+ "kind": "designed",
+ "source_text": "Center starts with the puck out on the blade to the left of the slot and shoots directly into the left corner. Only works against a goalie expecting a Søren",
+ "references": ["references/combinations/puck-no-pictures/trick-sørenfinte-748f5082.png", "data/move-pictures/sorenfinte.json", "data/combinations/nthf-catalogue.json", "references/coaching/bordshockeyskolan-pages-2026-10-08.json"],
+ "approved_reading": null,
+ "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24), changed the same day after the user's comment on the first clip: \"The centre should be forward facing from the beginning. The goalie must cover the shot until it makes the move. It is tricking the goalie by faking a Søren.\" Every figure starts as the picture draws it unless its entry says otherwise; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path. Changed on 2026-12-26 on the user's request (\"do a loop on the 10 moves we created earlier, use your judgement to improve it until you believe it is accurate\"): it now starts like the Søren it fakes (Bordshockeyskolan lessons 33 and 37: push the centre forward while turning the puck towards the other side), the goalie covers the shot until it bites, and only then does the centre push the puck straight in.",
+ "window_s": [0.0, 0.9],
+ "puck": {
+  "start": {
+   "at_mm": [144.2, 22.8],
+   "why": "point 1 of the puck.no picture"
+  },
+  "start_phase": "at_rest"
+ },
+ "figures": {
+  "W-C": {
+   "status": "moving (designed)",
+   "arc": {
+    "keys": [
+     [0, 186.7492, "waits with the puck on the blade"],
+     [0.2499, 186.7492, "waits with the puck on the blade"]
+    ],
+    "moves": [
+     [0.25, 0.45579, 186.7492, 0, 200.76954, 279.37036, "starts as the Søren: pushes slowly forward with the puck on the blade"],
+     [0.45579, 0.52114, 200.76954, 279.37036, 245.72972, 23.89839, "pushes hard straight forward: the shot"],
+     [0.52114, 0.62114, 245.72972, 23.89839, 246.80515, 0, "stops"]
+    ]
+   },
+   "theta": {
+    "start": 0.0,
+    "turns": [
+     [0.25, 0.20579, 0.0, -18.85124, "turns clockwise with the push, as if to carry the puck over to the right"],
+     [0.45579, 0.04688, -18.85124, 9.80123, "turns back: the blade pushes the puck straight into the left corner"]
+    ]
+   }
+  },
+  "E-G": {
+   "status": "moving: goalie (designed)",
+   "arc": {
+    "keys": [
+     [0.0, 9.0, "covers the shot into the left corner"],
+     [0.3499, 9.0, "holds"]
+    ],
+    "moves": [
+     [0.35, 0.52, 9.0, 0.0, 44.0, 0.0, "bites on the Søren: slides to the attackers' right, which opens the left corner"]
+    ]
+   },
+   "theta": {
+    "start": 0.0
+   }
+  },
+  "W-RW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 273.4,
+    "theta_deg": 17.0,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-LW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 87.9,
+    "theta_deg": 81.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-RD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 116.2,
+    "theta_deg": -92.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-LD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 180.1,
+    "theta_deg": -60.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-C": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 249.8,
+    "theta_deg": -116.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-RW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 433.1,
+    "theta_deg": -92.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-LW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 445.6,
+    "theta_deg": -79.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-LD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 216.7,
+    "theta_deg": 178.0,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-RD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 135.5,
+    "theta_deg": -63.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-G": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 66.6,
+    "theta_deg": 15.8,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  }
+ },
+ "contacts": [
+  {
+   "id": "shot",
+   "figure": "W-C",
+   "group": -1,
+   "part": "blade, front side",
+   "phase": "shot",
+   "after": "after_shot"
+  }
+ ],
+ "expect": {
+  "goal": "E",
+  "goal_y_mm": [18.7, 26.7]
+ },
+ "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie's place, bite and timing are ASSUMED from the user's description.", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace.", "The centre stands nearer the middle of the rink than in the picture, because it faces forward with the puck on the blade from the start (the user's correction)."],
+ "events": [
+  {
+   "id": "fake",
+   "t": 0.34,
+   "why": "the centre starts as in a Søren"
+  },
+  {
+   "id": "goalie.bites",
+   "t": 0.35,
+   "why": "the goalie reads a Søren and starts to slide"
+  },
+  {
+   "id": "straight",
+   "t": 0.4558,
+   "why": "the centre stops turning and pushes the puck straight in"
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "schema": "move-spec/1",
+ "id": "pn-hjerpe",
+ "name": "Hjerpe (puck.no picture, preview)",
+ "nthf": {
+  "name": "Hjerpe",
+  "player": "Centre",
+  "level": 6
+ },
+ "trace_id": "trace.pn-hjerpe.v2",
+ "status": "proposed",
+ "kind": "designed",
+ "source_text": "Center starts with the puck out on the blade to the right of the slot, carries the puck over to the left side of the slot, and shoots into the left corner",
+ "references": ["references/combinations/puck-no-pictures/trick-hjerpe-c68b7726.png", "data/move-pictures/hjerpe.json", "data/combinations/nthf-catalogue.json", "references/coaching/bordshockeyskolan-pages-2026-10-08.json"],
+ "approved_reading": null,
+ "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24), following what the user said about the first ten clips (docs/move-previews.md). Every figure starts as the picture draws it unless its entry says otherwise; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path. Changed on 2026-12-26, after Claude read the Bordshockeyskolan lessons again for the first ten moves: the full spin before the shot is gone. The centre pushes forward while it turns, the puck goes round the tip of the blade to the left side, and the centre pushes it straight in, as Bordshockeyskolan lesson 33 describes.",
+ "window_s": [0.0, 1.2],
+ "puck": {
+  "start": {
+   "against": "W-C",
+   "local_mm": [-10.0, 26.8],
+   "why": "out on the blade: behind the back of the blade, touching it (as in moves/hjerpefinte)"
+  },
+  "start_phase": "at_rest"
+ },
+ "figures": {
+  "W-C": {
+   "status": "moving (designed)",
+   "arc": {
+    "keys": [
+     [0, 158.0, "waits with the puck out on the blade"],
+     [0.2499, 158.0, "waits with the puck out on the blade"]
+    ],
+    "moves": [
+     [0.25, 0.5406, 158.0, 0, 161.00007, 236.01297, "pushes slowly forward with the puck on the blade"],
+     [0.5406, 0.71919, 161.00007, 236.01297, 188.093, 204.16813, "pushes on while the turn finishes"],
+     [0.71919, 0.79869, 188.093, 204.16813, 240.66009, 584.72928, "pushes straight forward: the shot"],
+     [0.79869, 0.82869, 240.66009, 584.72928, 248.02768, 0, "stops"]
+    ]
+   },
+   "theta": {
+    "start": 181.0,
+    "turns": [
+     [0.25, 0.34989, 181.0, 290.99678, "turns counter-clockwise while the centre moves forward: the blade carries the puck in front of it across the slot"],
+     [0.63041, 0.29988, 290.99678, 349.8495, "the turn goes on: the blade comes round behind the puck and points to the left"]
+    ]
+   }
+  },
+  "E-G": {
+   "status": "static (designed)",
+   "static": {
+    "arc_mm": 42.0,
+    "theta_deg": 0.0,
+    "why": "covers the direct shot into the right corner and stays there"
+   }
+  },
+  "W-RW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 273.4,
+    "theta_deg": 17.0,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-LW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 87.9,
+    "theta_deg": 81.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-RD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 116.2,
+    "theta_deg": -92.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-LD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 180.1,
+    "theta_deg": -60.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-C": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 249.8,
+    "theta_deg": -116.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-RW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 433.1,
+    "theta_deg": -92.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-LW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 445.6,
+    "theta_deg": -79.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-LD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 216.7,
+    "theta_deg": 178.0,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-RD": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 135.5,
+    "theta_deg": -63.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-G": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 66.6,
+    "theta_deg": 15.8,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  }
+ },
+ "contacts": [
+  {
+   "id": "carry",
+   "figure": "W-C",
+   "group": -2,
+   "part": "blade",
+   "phase": "carry",
+   "after": "after_carry"
+  },
+  {
+   "id": "shot",
+   "figure": "W-C",
+   "group": -1,
+   "part": "blade",
+   "phase": "shot",
+   "after": "after_shot"
+  }
+ ],
+ "expect": {
+  "goal": "E",
+  "goal_y_mm": [23.1, 29.8]
+ },
+ "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie covers the right corner the whole time (ASSUMED): it is late to the other side.", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace.", "The puck starts about 60 mm further back than in the picture: the lesson starts it far back, and the push needs the room.", "The puck slides freely for about 364 ms while the blade comes round behind it; Bordshockeyskolan says that it rolls around the tip of the blade (ASSUMED equal)."],
+ "events": [
+  {
+   "id": "around",
+   "t": 0.603,
+   "why": "the puck slides on across the slot while the blade comes round behind it"
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "schema": "move-spec/1",
+ "id": "pn-senter-rokkade",
+ "name": "Senter-Rokkade (puck.no picture, preview)",
+ "nthf": {
+  "name": "Senter-Rokkade",
+  "player": "Centre",
+  "level": 6
+ },
+ "trace_id": "trace.pn-senter-rokkade.v1",
+ "status": "proposed",
+ "kind": "designed",
+ "source_text": "Pass from center to the right defenseman and on to the left defenseman, who shoots one-timed into the goal",
+ "references": ["references/combinations/puck-no-pictures/trick-senter-rokkade-9c4a9212.png", "data/move-pictures/senter-rokkade.json", "data/combinations/nthf-catalogue.json"],
+ "approved_reading": null,
+ "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24), following what the user said about the first ten clips (docs/move-previews.md). Every figure starts as the picture draws it unless its entry says otherwise; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path.",
+ "window_s": [0.0, 2.23],
+ "puck": {
+  "start": {
+   "against": "W-C",
+   "local_mm": [18.0, 26.8],
+   "why": "out on the blade: in front of the blade, touching it"
+  },
+  "start_phase": "at_rest"
+ },
+ "figures": {
+  "W-C": {
+   "status": "moving (designed)",
+   "arc": {
+    "keys": [
+     [0, 206.4, "waits in the start position of the picture"],
+     [0.33107, 206.4, "waits in the start position of the picture"]
+    ],
+    "moves": [
+     [0.33117, 0.50737, 206.4, 0, 141.9519, 0, "slides back along the slot with the pass"]
+    ]
+   },
+   "theta": {
+    "start": 190.0,
+    "turns": [
+     [0.25, 0.09897, 190.0, 186.91949, "turns to the direction of the pass"],
+     [0.34897, 0.1584, 186.91949, 179.68206, "pushes the puck back with the front of the blade"],
+     [0.55737, 0.35, 179.68206, 300.0, "turns its stick away, so it does not stop the shot"]
+    ]
+   }
+  },
+  "E-LD": {
+   "static": {
+    "arc_mm": 180.1,
+    "theta_deg": -60.5,
+    "why": "as in the puck.no picture"
+   },
+   "status": "static (designed)"
+  },
+  "W-RD": {
+   "status": "moving (designed)",
+   "arc": {
+    "keys": [
+     [0, 135.5, "waits in the start position of the picture"],
+     [0.2999, 135.5, "waits in the start position of the picture"]
+    ],
+    "moves": [
+     [0.3, 0.65, 135.5, 0, 155.40699, 0, "moves up to where the pass comes"],
+     [0.66699, 0.78914, 155.40699, 0, 117.7956, 0, "slides back with the puck"],
+     [0.80671, 1.10406, 117.7956, 0, 134.82671, 0, "moves on through the pass"]
+    ]
+   },
+   "theta": {
+    "start": -63.5,
+    "turns": [
+     [0.3, 0.35, -63.5, -114.40959, "turns its stick forward, so the back of the blade meets the pass"],
+     [0.66699, 0.12216, -114.40959, -91.28242, "turns towards the other defenseman as the puck arrives"],
+     [0.85173, 0.21922, -91.28242, -7.96235, "counter-clockwise turn: the back of the blade sends the puck across"]
+    ]
+   }
+  },
+  "W-LD": {
+   "status": "moving (designed)",
+   "arc": {
+    "keys": [
+     [0, 216.7, "waits in the start position of the picture"],
+     [0.5999, 216.7, "waits in the start position of the picture"]
+    ],
+    "moves": [
+     [0.6, 0.95, 216.7, 0, 205.7281, 0, "moves up to where the pass comes"],
+     [1.01686, 1.25068, 205.7281, 0, 194.65905, 0, "gives way: slides back as the puck arrives"],
+     [1.26189, 1.40584, 194.65905, 0, 260.61008, 0, "skates forward through the shot"]
+    ]
+   },
+   "theta": {
+    "start": 178.0,
+    "turns": [
+     [0.6, 0.35, 178.0, 149.12609, "small turn to meet the pass"],
+     [1.01686, 0.23382, 149.12609, 192.55719, "turns a little as the puck arrives"],
+     [1.25236, 0.24574, 192.55719, 133.05439, "turns on through the shot into the left corner"]
+    ]
+   }
+  },
+  "E-C": {
+   "static": {
+    "arc_mm": 200.0,
+    "theta_deg": -116.0,
+    "why": "stands about 5 cm further from its own goal than in the picture: where the picture draws it, it blocks the long shot"
+   },
+   "status": "static (designed)"
+  },
+  "E-RD": {
+   "static": {
+    "arc_mm": 116.2,
+    "theta_deg": -92.5,
+    "why": "as in the puck.no picture"
+   },
+   "status": "static (designed)"
+  },
+  "E-G": {
+   "status": "static (designed)",
+   "static": {
+    "arc_mm": 30.0,
+    "theta_deg": 0.0,
+    "why": "stands still in the middle"
+   }
+  },
+  "W-RW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 273.4,
+    "theta_deg": 17.0,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-LW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 87.9,
+    "theta_deg": 82.0,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-RW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 433.1,
+    "theta_deg": -92.0,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "E-LW": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 445.6,
+    "theta_deg": -79.5,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  },
+  "W-G": {
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 66.6,
+    "theta_deg": 15.8,
+    "why": "stands and is turned as in the puck.no picture (data/move-pictures/detected)"
+   }
+  }
+ },
+ "contacts": [
+  {
+   "id": "pass",
+   "figure": "W-C",
+   "group": -1,
+   "part": "blade, front side",
+   "phase": "pass",
+   "after": "after_pass"
+  },
+  {
+   "id": "cross",
+   "figure": "W-RD",
+   "group": 0,
+   "part": "blade, back side",
+   "phase": "cross",
+   "after": "after_cross"
+  },
+  {
+   "id": "shot",
+   "figure": "W-LD",
+   "group": -1,
+   "part": "blade, back side",
+   "phase": "shot",
+   "after": "after_shot"
+  }
+ ],
+ "expect": {
+  "goal": "E",
+  "goal_y_mm": [23.6, 29.8]
+ },
+ "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie stands still in the middle (ASSUMED).", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace.", "The opponent's centre stands about 5 cm further from its own goal than in the picture, or it would stop the shot.", "The puck starts in front of the centre's blade, where the picture has its first point."]
+}
