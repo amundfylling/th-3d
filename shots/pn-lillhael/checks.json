@@ -1,64 +1,64 @@
 {
- "trace_id": "trace.pn-lillhael.v1",
+ "trace_id": "trace.pn-lillhael.v2",
  "passed": true,
  "sampling_s": 0.00025,
- "max_puck_step_mm": 0.155,
+ "max_puck_step_mm": 0.265,
  "penetration_tolerance_mm": 0.1,
  "contact_rule": "CLAUDE.md 'Contact physics': the puck may touch figures, boards and goal but never overlap them (every 0.25 ms, whole trace, all 12 figures, boards, posts, cages; no phase exemptions)",
  "min_clearance_by_obstacle_and_phase": [
   {
    "obstacle": "E-G",
    "phase": "after_shot",
-   "min_clearance_mm": 4.8,
-   "t_at_min": 0.81975
+   "min_clearance_mm": 3.25,
+   "t_at_min": 0.54575
   },
   {
    "obstacle": "W-C",
    "phase": "after_pass",
-   "min_clearance_mm": 0.077,
-   "t_at_min": 0.63525
+   "min_clearance_mm": 0.109,
+   "t_at_min": 0.46125
   },
   {
    "obstacle": "W-C",
    "phase": "after_shot",
-   "min_clearance_mm": 0.761,
-   "t_at_min": 0.6915
+   "min_clearance_mm": 0.831,
+   "t_at_min": 0.478
   },
   {
    "obstacle": "W-C",
    "phase": "at_rest",
-   "min_clearance_mm": 0.071,
-   "t_at_min": 0.45025
+   "min_clearance_mm": 0.066,
+   "t_at_min": 0.33675
   },
   {
    "obstacle": "W-C",
    "phase": "pass",
    "min_clearance_mm": 0.05,
-   "t_at_min": 0.4505
+   "t_at_min": 0.337
   },
   {
    "obstacle": "W-C",
    "phase": "shot",
-   "min_clearance_mm": 0.05,
-   "t_at_min": 0.687
+   "min_clearance_mm": 0.083,
+   "t_at_min": 0.4735
   },
   {
    "obstacle": "goal_E_cage",
    "phase": "after_shot",
-   "min_clearance_mm": 7.993,
-   "t_at_min": 0.90525
+   "min_clearance_mm": 4.334,
+   "t_at_min": 0.58675
   },
   {
    "obstacle": "goal_E_post_pos_y",
    "phase": "after_shot",
-   "min_clearance_mm": 6.347,
-   "t_at_min": 0.91125
+   "min_clearance_mm": 2.576,
+   "t_at_min": 0.58975
   },
   {
    "obstacle": "goal_E_post_pos_y",
    "phase": "in_goal",
-   "min_clearance_mm": 27.677,
-   "t_at_min": 1.0115
+   "min_clearance_mm": 14.103,
+   "t_at_min": 0.614
   }
  ],
  "unexpected_penetrations": [],
@@ -73,21 +73,21 @@
     "contact": "pass",
     "figure": "W-C",
     "t": [
-     0.4505,
-     0.4505
+     0.337,
+     0.337
     ],
     "touches": 1,
-    "peak_impact_mm_s": 87.8
+    "peak_impact_mm_s": 82.7
    },
    {
     "contact": "shot",
     "figure": "W-C",
     "t": [
-     0.6355,
-     0.687
+     0.46125,
+     0.47375
     ],
     "touches": 2,
-    "peak_impact_mm_s": 337.8
+    "peak_impact_mm_s": 400.5
    }
   ],
   "peak_board_impact_mm_s": 0.0,
@@ -113,22 +113,22 @@
   {
    "obstacle": "W-C:stick/blade",
    "t": [
-    0.4505,
-    0.4505
+    0.337,
+    0.337
    ]
   },
   {
    "obstacle": "W-C:skate/body",
    "t": [
-    0.6355,
-    0.687
+    0.46125,
+    0.47375
    ]
   },
   {
    "obstacle": "goal_net",
    "t": [
-    1.0115,
-    1.0115
+    0.614,
+    0.62875
    ]
   }
  ],
@@ -142,41 +142,41 @@
   {
    "what": "goal_y_mm",
    "expected": [
-    19.3,
-    27.3
+    23.0,
+    29.8
    ],
-   "got": 23.32,
+   "got": 27.01,
    "passed": true
   }
  ],
  "problems": [],
  "impulses": [
   {
-   "t": 0.4505,
+   "t": 0.337,
    "figure": "W-C",
    "part": "stick/blade",
-   "impact_mm_s": 87.8,
-   "dv": 131.7
+   "impact_mm_s": 82.7,
+   "dv": 124.1
   },
   {
-   "t": 0.6355,
+   "t": 0.46125,
    "figure": "W-C",
    "part": "skate/body",
-   "impact_mm_s": 128.2,
-   "dv": 192.3
+   "impact_mm_s": 400.5,
+   "dv": 600.8
   },
   {
-   "t": 0.687,
+   "t": 0.47375,
    "figure": "W-C",
    "part": "skate/body",
-   "impact_mm_s": 337.8,
-   "dv": 506.8
+   "impact_mm_s": 375.0,
+   "dv": 562.5
   }
  ],
  "walls": [],
  "goal_line": {
   "goal": "E",
-  "crossing_y_mm": 23.32,
+  "crossing_y_mm": 27.01,
   "inside_mouth_window_y_mm": [
    -28.7,
    29.8

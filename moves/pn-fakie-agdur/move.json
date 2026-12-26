@@ -7,13 +7,13 @@
   "player": "Centre",
   "level": 6
  },
- "trace_id": "trace.pn-fakie-agdur.v1",
+ "trace_id": "trace.pn-fakie-agdur.v2",
  "status": "proposed",
  "kind": "designed",
  "source_text": "Pass from center to right wing, back to the center and into the left corner",
  "references": ["references/combinations/puck-no-pictures/trick-fakie-agdur-5400f2d4.png", "data/move-pictures/fakie-agdur.json", "data/combinations/nthf-catalogue.json"],
  "approved_reading": null,
- "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24). Every figure starts as the picture draws it; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path.",
+ "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24). Every figure starts as the picture draws it; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path. Changed on 2026-12-26 on the user's request (\"do a loop on the 10 moves we created earlier, use your judgement to improve it until you believe it is accurate\"): the goalie stands still in the middle, as the user asked for in the Lillstøvel and the Näcka.",
  "window_s": [0.0, 1.95],
  "puck": {
   "start": {
@@ -78,18 +78,11 @@
    }
   },
   "E-G": {
-   "status": "moving: goalie (designed)",
-   "arc": {
-    "keys": [
-     [0.0, 26.0, "stands as in the puck.no picture"],
-     [0.5499, 26.0, "holds"]
-    ],
-    "moves": [
-     [0.55, 0.85, 26.0, 0.0, 40.0, 0.0, "follows the puck to the attackers' right, which opens the left corner"]
-    ]
-   },
-   "theta": {
-    "start": 0.0
+   "status": "static, as in the puck.no picture",
+   "static": {
+    "arc_mm": 26.0,
+    "theta_deg": 0.0,
+    "why": "stands still in the middle, as in the puck.no picture"
    }
   },
   "W-LW": {
@@ -195,5 +188,5 @@
   "goal": "E",
   "goal_y_mm": [22.7, 29.8]
  },
- "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie's movement is ASSUMED; puck.no draws it standing still in the middle.", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace.", "The right wing receives about 65 mm further forward than in the picture: from the toe groove the centre's blade sends the puck more forward than drawn."]
+ "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie stands still in the middle, as in the picture (ASSUMED).", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace.", "The right wing receives about 65 mm further forward than in the picture: from the toe groove the centre's blade sends the puck more forward than drawn."]
 }

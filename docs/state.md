@@ -12,7 +12,9 @@
   and what changed is a table in `docs/move-previews.md`; read it before making more moves), Hjerpefinte was not marked. A second
   ten followed with the same rules (three feints, Søren, Hjerpe, Halv-Agdur and its fakie, Fakie Senterkniv, both
   Senter-Rokkades), not reviewed yet. Omvendspjass was corrected once more (trace `.v3`: the puck goes mostly to the right, the
-  centre only turns). Next: the user's view of the new clips, then the other 31 pictured moves; those shot
+  centre only turns). On 2026-12-26 the user asked to go through "the 10 moves" again and improve them by judgement: eight of the first ten
+  are quicker or play closer to the Bordshockeyskolan lessons, and Søren and Hjerpe lost their spin ("The accuracy round" in
+  `docs/move-previews.md`; not reviewed). Next: the user's view of the new clips, then the other 31 pictured moves; those shot
   off the boards wait for the engine's wall bounce.
   Feedback page: https://claude.ai/artifact/RvyffUMFNs6NXnDKhq2j75 (private to the user). `npm test` passes with all of them.
 - **Two figures, and only two (user request, 2026-12-23, `docs/players.md`):** "Use the latest players and the resculpted

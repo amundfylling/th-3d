@@ -7,14 +7,14 @@
   "player": "Centre",
   "level": 2
  },
- "trace_id": "trace.pn-hjerpefinte.v1",
+ "trace_id": "trace.pn-hjerpefinte.v2",
  "status": "proposed",
  "kind": "designed",
  "source_text": "Center starts with the puck out on the blade to the right of the slot, and shoots directly into the right corner. Only works against a goalie expecting a Hjerpe",
- "references": ["references/combinations/puck-no-pictures/trick-hjerpefinte-f9523f5c.png", "data/move-pictures/hjerpefinte.json", "data/combinations/nthf-catalogue.json"],
+ "references": ["references/combinations/puck-no-pictures/trick-hjerpefinte-f9523f5c.png", "data/move-pictures/hjerpefinte.json", "data/combinations/nthf-catalogue.json", "references/coaching/bordshockeyskolan-pages-2026-10-08.json"],
  "approved_reading": null,
- "reading": "The motion of trace.hjerpefinte.v2 (moves/hjerpefinte, reading approved by the user on 2026-10-10 and revised on 2026-10-12) with every other figure placed as in the puck.no picture. The centre starts further back than in the picture (the user's revision).",
- "window_s": [0.0, 0.85],
+ "reading": "The motion of trace.hjerpefinte.v2 (moves/hjerpefinte, reading approved by the user on 2026-10-10 and revised on 2026-10-12) with every other figure placed as in the puck.no picture. The centre starts further back than in the picture (the user's revision). Changed on 2026-12-26 on the user's request (\"do a loop on the 10 moves we created earlier, use your judgement to improve it until you believe it is accurate\"): it now starts like the Hjerpe it fakes (Bordshockeyskolan lessons 33 and 37: push the centre forward while turning the puck towards the other side), the goalie covers the shot until it bites, and only then does the centre push the puck straight in.",
+ "window_s": [0.0, 0.91],
  "puck": {
   "start": {
    "against": "W-C",
@@ -28,29 +28,32 @@
    "status": "moving (designed)",
    "arc": {
     "keys": [
-     [0.0, 184.0, "waits in the start position of the picture"],
-     [0.25, 184.0, "waits in the start position of the picture"]
+     [0, 184.0, "waits with the puck on the blade"],
+     [0.2499, 184.0, "waits with the puck on the blade"]
     ],
     "moves": [
-     [0.25, 0.35, 184.0, 0.0, 204.0, 0.0, "steps forward into the shot"]
+     [0.25, 0.47078, 184.0, 0, 203.09607, 215.88972, "starts as the Hjerpe: pushes slowly forward with the puck on the blade"],
+     [0.47078, 0.53149, 203.09607, 215.88972, 245.57176, 42.57379, "pushes hard straight forward: the shot"],
+     [0.53149, 0.63149, 245.57176, 42.57379, 247.48758, 0, "stops"]
     ]
    },
    "theta": {
     "start": 181.0,
     "turns": [
-     [0.25, 0.06, 181.0, 205.0, "counter-clockwise turn: the blade pushes the puck straight into the right corner"]
+     [0.25, 0.22078, 181.0, 199.60124, "turns counter-clockwise with the push, as if to carry the puck over to the left"],
+     [0.47078, 0.04088, 199.60124, 175.03005, "turns back: the blade pushes the puck straight into the right corner"]
     ]
    }
   },
   "E-G": {
-   "status": "moving: goalie reading the Hjerpe (designed)",
+   "status": "moving: goalie (designed)",
    "arc": {
     "keys": [
-     [0.0, 45.0, "covers the right side (y = -12 mm): the straight shot is closed"],
-     [0.22, 45.0, "holds"]
+     [0.0, 45.0, "covers the shot into the right corner"],
+     [0.3499, 45.0, "holds"]
     ],
     "moves": [
-     [0.22, 0.34, 45.0, 0.0, 5.0, 0.0, "bites on the Hjerpe threat: slides to the left post (y = +28 mm) as the centre shoots, opening the right corner"]
+     [0.35, 0.52, 45.0, 0.0, 8.0, 0.0, "bites on the Hjerpe: slides to the attackers' left, which opens the right corner"]
     ]
    },
    "theta": {
@@ -150,7 +153,24 @@
  ],
  "expect": {
   "goal": "E",
-  "goal_y_mm": [-28.7, -8.0]
+  "goal_y_mm": [-25.6, -17.6]
  },
- "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie's movement is ASSUMED; puck.no draws it standing still in the middle.", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace."]
+ "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie's movement is ASSUMED; puck.no draws it standing still in the middle.", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace."],
+ "events": [
+  {
+   "id": "fake",
+   "t": 0.34,
+   "why": "the centre starts as in a Hjerpe"
+  },
+  {
+   "id": "goalie.bites",
+   "t": 0.35,
+   "why": "the goalie reads a Hjerpe and starts to slide"
+  },
+  {
+   "id": "straight",
+   "t": 0.4708,
+   "why": "the centre stops turning and pushes the puck straight in"
+  }
+ ]
 }

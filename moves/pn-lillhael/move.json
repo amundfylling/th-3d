@@ -7,14 +7,14 @@
   "player": "Centre",
   "level": 5
  },
- "trace_id": "trace.pn-lillhael.v1",
+ "trace_id": "trace.pn-lillhael.v2",
  "status": "proposed",
  "kind": "designed",
  "source_text": "Center starts with the puck in the heel groove, passes with the blade about one centimeter out to the left, and shoots with the heel into the left corner",
  "references": ["references/combinations/puck-no-pictures/trick-lillhæl-92398556.png", "data/move-pictures/lillhael.json", "data/combinations/nthf-catalogue.json"],
  "approved_reading": null,
- "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24). Every figure starts as the picture draws it; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path.",
- "window_s": [0.0, 1.21],
+ "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24). Every figure starts as the picture draws it; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path. Changed on 2026-12-26 on the user's request (\"do a loop on the 10 moves we created earlier, use your judgement to improve it until you believe it is accurate\"): quicker (0.34 s from the first turn to the goal line instead of 0.66 s), the pass is the \"about one centimeter\" of the text, and the goalie stands still in the middle of the goal, as the user asked for in the Lillstøvel and the Näcka.",
+ "window_s": [0.0, 0.89],
  "puck": {
   "start": {
    "against": "W-C",
@@ -29,36 +29,28 @@
    "arc": {
     "keys": [
      [0, 206.4, "waits in the start position of the picture"],
-     [0.2499, 206.4, "waits in the start position of the picture"]
+     [0.35129, 206.4, "waits in the start position of the picture"]
     ],
     "moves": [
-     [0.25, 0.31404, 206.4, 0, 205.81999, 0, "slides back so the blade can meet the puck"],
-     [0.54146, 0.80398, 205.81999, 0, 231.42103, 0, "moves up behind the puck again"],
-     [0.86729, 1.05038, 231.42103, 0, 235.9764, 0, "steps forward into the shot"]
+     [0.35139, 0.44739, 206.4, 0, 208.96172, 0, "moves up a few mm behind the puck"],
+     [0.44839, 0.49861, 208.96172, 0, 228.88169, 0, "steps forward: the heel pushes the puck into the left corner"]
     ]
    },
    "theta": {
     "start": 190.5,
     "turns": [
-     [0.25, 0.26198, 190.5, 260.38516, "counter-clockwise turn: the back of the blade taps the puck about a centimetre out to the left"],
-     [0.61026, 0.19373, 260.38516, 166.07481, "turns back clockwise: the heel comes in behind the puck"],
-     [0.83367, 0.07009, 166.07481, 160.56257, "the turn goes on: the heel pushes the puck into the left corner"]
+     [0.25, 0.10009, 190.5, 255.10636, "counter-clockwise turn: the back of the blade nudges the puck out to the left"],
+     [0.41145, 0.03594, 255.10636, 227.31372, "turns back clockwise: the heel comes in behind the puck"],
+     [0.44945, 0.06572, 227.31372, 214.39391, "the turn goes on through the shot"]
     ]
    }
   },
   "E-G": {
-   "status": "moving: goalie (designed)",
-   "arc": {
-    "keys": [
-     [0.0, 26.0, "stands as in the puck.no picture"],
-     [0.3999, 26.0, "holds"]
-    ],
-    "moves": [
-     [0.4, 0.6, 26.0, 0.0, 38.0, 0.0, "guesses the Näcka (same start) and slides to the attackers' right, which opens the left corner"]
-    ]
-   },
-   "theta": {
-    "start": 0.0
+   "status": "static (designed)",
+   "static": {
+    "arc_mm": 35.0,
+    "theta_deg": 0.0,
+    "why": "stands still in the middle of the goal"
    }
   },
   "W-RW": {
@@ -162,7 +154,7 @@
  ],
  "expect": {
   "goal": "E",
-  "goal_y_mm": [19.3, 27.3]
+  "goal_y_mm": [23.0, 29.8]
  },
- "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie's movement is ASSUMED; puck.no draws it standing still in the middle.", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace."]
+ "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie stands still in the middle of the goal, 9 mm to the attackers' right of where the picture draws it (ASSUMED, from what the user said about the Lillstøvel and the Näcka).", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace."]
 }

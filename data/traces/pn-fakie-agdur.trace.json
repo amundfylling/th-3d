@@ -1,6 +1,6 @@
 {
  "schema": "shot-trace/1",
- "trace_id": "trace.pn-fakie-agdur.v1",
+ "trace_id": "trace.pn-fakie-agdur.v2",
  "status": "proposed",
  "shot": "Fakie Agdur (puck.no picture, preview)",
  "geometry_version": "0.6.0",
@@ -10,12 +10,12 @@
   "goalie_glb_sha256": "1d4e74ca12d60961542f431ec9056dfc925bbdd8a8baddec60109d46d6b0e279",
   "skater_scale_k": 1.19154,
   "goalie_scale_k": 1.14219,
-  "git_commit": "cb23a089c1ba4cb7bd3dd870207bc19f63389451"
+  "git_commit": "ec5c2be761c5b5695525327d0415c71175f115f3"
  },
  "source": {
   "move_file": "moves/pn-fakie-agdur/move.json",
-  "move_file_sha256": "09d0b1885ee0b605b30311699d9575807570a454d5e9755095347d47ec4c96b1",
-  "move_motion_sha256": "51054f178f8570eb6cccd5dadcbe3c65f3f40fdda1c63a51595b100bd3580bd9",
+  "move_file_sha256": "17e0b171d54f0635fad0bc16c86d8c779370771889950995b2e46d08c6122021",
+  "move_motion_sha256": "d59abfdaf6a5a5ef30f8bcbc78b1ea563cf4b5f3eb84439c08c55c65645919cb",
   "overrides": [],
   "kind": "designed",
   "text": "Pass from center to right wing, back to the center and into the left corner",
@@ -7346,379 +7346,13 @@
    "team": "E",
    "fixture_path_id": "path.E-G",
    "slot_length_mm": 82.8,
-   "status": "moving: goalie (designed)",
+   "status": "static, as in the puck.no picture",
    "arc_keyframes": [
     {
      "t": 0.0,
      "arc_mm": 26.0,
      "sigma_mm": null,
-     "source": "designed: stands as in the puck.no picture"
-    },
-    {
-     "t": 0.5499,
-     "arc_mm": 26.0,
-     "sigma_mm": null,
-     "source": "designed: holds"
-    },
-    {
-     "t": 0.555,
-     "arc_mm": 26.0006,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.56,
-     "arc_mm": 26.0049,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.565,
-     "arc_mm": 26.0162,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.57,
-     "arc_mm": 26.0374,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.575,
-     "arc_mm": 26.0712,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.58,
-     "arc_mm": 26.1198,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.585,
-     "arc_mm": 26.1852,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.59,
-     "arc_mm": 26.269,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.595,
-     "arc_mm": 26.3726,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.6,
-     "arc_mm": 26.4969,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.605,
-     "arc_mm": 26.6428,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.61,
-     "arc_mm": 26.8109,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.615,
-     "arc_mm": 27.0013,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.62,
-     "arc_mm": 27.2141,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.625,
-     "arc_mm": 27.4492,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.63,
-     "arc_mm": 27.7062,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.635,
-     "arc_mm": 27.9844,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.64,
-     "arc_mm": 28.2831,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.645,
-     "arc_mm": 28.6014,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.65,
-     "arc_mm": 28.9383,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.655,
-     "arc_mm": 29.2924,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.66,
-     "arc_mm": 29.6624,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.665,
-     "arc_mm": 30.0468,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.67,
-     "arc_mm": 30.4442,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.675,
-     "arc_mm": 30.8527,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.68,
-     "arc_mm": 31.2706,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.685,
-     "arc_mm": 31.6962,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.69,
-     "arc_mm": 32.1276,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.695,
-     "arc_mm": 32.5628,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.7,
-     "arc_mm": 33.0,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.705,
-     "arc_mm": 33.4372,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.71,
-     "arc_mm": 33.8724,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.715,
-     "arc_mm": 34.3038,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.72,
-     "arc_mm": 34.7294,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.725,
-     "arc_mm": 35.1473,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.73,
-     "arc_mm": 35.5558,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.735,
-     "arc_mm": 35.9532,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.74,
-     "arc_mm": 36.3376,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.745,
-     "arc_mm": 36.7076,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.75,
-     "arc_mm": 37.0617,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.755,
-     "arc_mm": 37.3986,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.76,
-     "arc_mm": 37.7169,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.765,
-     "arc_mm": 38.0156,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.77,
-     "arc_mm": 38.2938,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.775,
-     "arc_mm": 38.5508,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.78,
-     "arc_mm": 38.7859,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.785,
-     "arc_mm": 38.9987,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.79,
-     "arc_mm": 39.1891,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.795,
-     "arc_mm": 39.3572,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.8,
-     "arc_mm": 39.5031,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.805,
-     "arc_mm": 39.6274,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.81,
-     "arc_mm": 39.731,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.815,
-     "arc_mm": 39.8148,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.82,
-     "arc_mm": 39.8802,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.825,
-     "arc_mm": 39.9288,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.83,
-     "arc_mm": 39.9626,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.835,
-     "arc_mm": 39.9838,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.84,
-     "arc_mm": 39.9951,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.845,
-     "arc_mm": 39.9994,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
-    },
-    {
-     "t": 0.85,
-     "arc_mm": 40.0,
-     "sigma_mm": null,
-     "source": "designed: follows the puck to the attackers' right, which opens the left corner"
+     "source": "designed: stands still in the middle, as in the puck.no picture"
     }
    ],
    "theta_keyframes": [
@@ -7726,7 +7360,7 @@
      "t": 0.0,
      "theta_deg": 0.0,
      "sigma_deg": null,
-     "source": "designed: held"
+     "source": "designed: stands still in the middle, as in the puck.no picture"
     }
    ]
   },
@@ -31502,7 +31136,7 @@
  ],
  "limitations": [
   "No recording: timing, turn speeds and slot moves are ASSUMED.",
-  "The goalie's movement is ASSUMED; puck.no draws it standing still in the middle.",
+  "The goalie stands still in the middle, as in the picture (ASSUMED).",
   "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace.",
   "The right wing receives about 65 mm further forward than in the picture: from the toe groove the centre's blade sends the puck more forward than drawn."
  ],
@@ -31516,10 +31150,6 @@
    "W-RW": {
     "arc_mm": 273.4,
     "theta_deg": 17.0
-   },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
    },
    "puck": [
     175.8961,
@@ -31536,10 +31166,6 @@
     "arc_mm": 273.4,
     "theta_deg": 17.0
    },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     175.8961,
     -3.1
@@ -31554,10 +31180,6 @@
    "W-RW": {
     "arc_mm": 273.4,
     "theta_deg": 17.0
-   },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
    },
    "puck": [
     175.8961,
@@ -31574,10 +31196,6 @@
     "arc_mm": 273.4,
     "theta_deg": 17.0
    },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     175.8961,
     -3.1
@@ -31592,10 +31210,6 @@
    "W-RW": {
     "arc_mm": 273.4,
     "theta_deg": 17.0
-   },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
    },
    "puck": [
     175.8961,
@@ -31612,10 +31226,6 @@
     "arc_mm": 273.4,
     "theta_deg": 17.0
    },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     175.8961,
     -3.1
@@ -31630,10 +31240,6 @@
    "W-RW": {
     "arc_mm": 273.4,
     "theta_deg": 17.0
-   },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
    },
    "puck": [
     175.8961,
@@ -31650,10 +31256,6 @@
     "arc_mm": 273.4,
     "theta_deg": 17.0
    },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     175.8961,
     -3.1
@@ -31668,10 +31270,6 @@
    "W-RW": {
     "arc_mm": 273.4,
     "theta_deg": 17.0
-   },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
    },
    "puck": [
     175.8961,
@@ -31688,10 +31286,6 @@
     "arc_mm": 273.4,
     "theta_deg": 17.0
    },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     175.8961,
     -3.1
@@ -31706,10 +31300,6 @@
    "W-RW": {
     "arc_mm": 273.4,
     "theta_deg": 17.0
-   },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
    },
    "puck": [
     175.8961,
@@ -31726,10 +31316,6 @@
     "arc_mm": 273.4,
     "theta_deg": 17.0
    },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     175.8961,
     -3.1
@@ -31744,10 +31330,6 @@
    "W-RW": {
     "arc_mm": 273.4,
     "theta_deg": 17.0
-   },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
    },
    "puck": [
     175.8961,
@@ -31764,10 +31346,6 @@
     "arc_mm": 273.4,
     "theta_deg": 17.0
    },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     175.8961,
     -3.1
@@ -31782,10 +31360,6 @@
    "W-RW": {
     "arc_mm": 273.4,
     "theta_deg": 17.0
-   },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
    },
    "puck": [
     175.8961,
@@ -31802,10 +31376,6 @@
     "arc_mm": 273.4,
     "theta_deg": 17.0
    },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     175.8961,
     -3.1
@@ -31820,10 +31390,6 @@
    "W-RW": {
     "arc_mm": 273.7006,
     "theta_deg": 17.3982
-   },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
    },
    "puck": [
     175.8961,
@@ -31840,10 +31406,6 @@
     "arc_mm": 275.5093,
     "theta_deg": 19.7948
    },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     175.8961,
     -3.1
@@ -31858,10 +31420,6 @@
    "W-RW": {
     "arc_mm": 279.5935,
     "theta_deg": 25.2061
-   },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
    },
    "puck": [
     175.8961,
@@ -31878,10 +31436,6 @@
     "arc_mm": 286.0543,
     "theta_deg": 33.7663
    },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     175.8961,
     -3.1
@@ -31896,10 +31450,6 @@
    "W-RW": {
     "arc_mm": 294.4836,
     "theta_deg": 44.9347
-   },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
    },
    "puck": [
     175.8961,
@@ -31916,10 +31466,6 @@
     "arc_mm": 304.1207,
     "theta_deg": 57.7035
    },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     175.8961,
     -3.1
@@ -31934,10 +31480,6 @@
    "W-RW": {
     "arc_mm": 314.0093,
     "theta_deg": 70.8054
-   },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
    },
    "puck": [
     176.2599,
@@ -31954,10 +31496,6 @@
     "arc_mm": 323.1535,
     "theta_deg": 82.921
    },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     176.865,
     -4.2362
@@ -31972,10 +31510,6 @@
    "W-RW": {
     "arc_mm": 330.6752,
     "theta_deg": 92.887
-   },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
    },
    "puck": [
     177.2298,
@@ -31992,10 +31526,6 @@
     "arc_mm": 335.9705,
     "theta_deg": 99.903
    },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     178.3876,
     -6.1657
@@ -32010,10 +31540,6 @@
    "W-RW": {
     "arc_mm": 338.8664,
     "theta_deg": 103.7399
-   },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
    },
    "puck": [
     180.8295,
@@ -32030,10 +31556,6 @@
     "arc_mm": 339.7774,
     "theta_deg": 104.947
    },
-   "E-G": {
-    "arc_mm": 26.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     184.1415,
     -14.465
@@ -32048,10 +31570,6 @@
    "W-RW": {
     "arc_mm": 339.8174,
     "theta_deg": 105.0
-   },
-   "E-G": {
-    "arc_mm": 26.0049,
-    "theta_deg": 0.0
    },
    "puck": [
     187.932,
@@ -32068,10 +31586,6 @@
     "arc_mm": 339.8175,
     "theta_deg": 105.0
    },
-   "E-G": {
-    "arc_mm": 26.1198,
-    "theta_deg": 0.0
-   },
    "puck": [
     191.7894,
     -28.9803
@@ -32086,10 +31600,6 @@
    "W-RW": {
     "arc_mm": 339.8175,
     "theta_deg": 105.0
-   },
-   "E-G": {
-    "arc_mm": 26.4969,
-    "theta_deg": 0.0
    },
    "puck": [
     195.2959,
@@ -32106,10 +31616,6 @@
     "arc_mm": 339.8176,
     "theta_deg": 105.0
    },
-   "E-G": {
-    "arc_mm": 27.2141,
-    "theta_deg": 0.0
-   },
    "puck": [
     198.4513,
     -48.8761
@@ -32124,10 +31630,6 @@
    "W-RW": {
     "arc_mm": 339.8176,
     "theta_deg": 105.0
-   },
-   "E-G": {
-    "arc_mm": 28.2831,
-    "theta_deg": 0.0
    },
    "puck": [
     201.4977,
@@ -32144,10 +31646,6 @@
     "arc_mm": 339.8176,
     "theta_deg": 105.0
    },
-   "E-G": {
-    "arc_mm": 29.6624,
-    "theta_deg": 0.0
-   },
    "puck": [
     204.435,
     -68.3038
@@ -32162,10 +31660,6 @@
    "W-RW": {
     "arc_mm": 339.8177,
     "theta_deg": 105.0
-   },
-   "E-G": {
-    "arc_mm": 31.2706,
-    "theta_deg": 0.0
    },
    "puck": [
     207.2633,
@@ -32182,10 +31676,6 @@
     "arc_mm": 339.8177,
     "theta_deg": 105.0
    },
-   "E-G": {
-    "arc_mm": 33.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     209.9825,
     -86.3154
@@ -32200,10 +31690,6 @@
    "W-RW": {
     "arc_mm": 339.8177,
     "theta_deg": 105.0
-   },
-   "E-G": {
-    "arc_mm": 34.7294,
-    "theta_deg": 0.0
    },
    "puck": [
     212.5927,
@@ -32220,10 +31706,6 @@
     "arc_mm": 339.8177,
     "theta_deg": 105.0067
    },
-   "E-G": {
-    "arc_mm": 36.3376,
-    "theta_deg": 0.0
-   },
    "puck": [
     215.0939,
     -102.9109
@@ -32238,10 +31720,6 @@
    "W-RW": {
     "arc_mm": 339.8177,
     "theta_deg": 105.1269
-   },
-   "E-G": {
-    "arc_mm": 37.7169,
-    "theta_deg": 0.0
    },
    "puck": [
     217.486,
@@ -32258,10 +31736,6 @@
     "arc_mm": 339.8177,
     "theta_deg": 105.4847
    },
-   "E-G": {
-    "arc_mm": 38.7859,
-    "theta_deg": 0.0
-   },
    "puck": [
     219.7691,
     -118.0903
@@ -32276,10 +31750,6 @@
    "W-RW": {
     "arc_mm": 339.8177,
     "theta_deg": 106.1133
-   },
-   "E-G": {
-    "arc_mm": 39.5031,
-    "theta_deg": 0.0
    },
    "puck": [
     221.9431,
@@ -32296,10 +31766,6 @@
     "arc_mm": 339.8177,
     "theta_deg": 106.9728
    },
-   "E-G": {
-    "arc_mm": 39.8802,
-    "theta_deg": 0.0
-   },
    "puck": [
     224.0081,
     -131.8535
@@ -32314,10 +31780,6 @@
    "W-RW": {
     "arc_mm": 339.8177,
     "theta_deg": 107.9733
-   },
-   "E-G": {
-    "arc_mm": 39.9951,
-    "theta_deg": 0.0
    },
    "puck": [
     225.9641,
@@ -32334,10 +31796,6 @@
     "arc_mm": 339.8177,
     "theta_deg": 108.9978
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     227.811,
     -144.2007
@@ -32352,10 +31810,6 @@
    "W-RW": {
     "arc_mm": 339.8177,
     "theta_deg": 109.9248
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     229.5489,
@@ -32372,10 +31826,6 @@
     "arc_mm": 339.8177,
     "theta_deg": 110.6512
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     231.1778,
     -155.1317
@@ -32390,10 +31840,6 @@
    "W-RW": {
     "arc_mm": 339.8177,
     "theta_deg": 111.1149
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     232.6976,
@@ -32410,10 +31856,6 @@
     "arc_mm": 339.8178,
     "theta_deg": 111.318
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     234.1083,
     -164.6466
@@ -32428,10 +31870,6 @@
    "W-RW": {
     "arc_mm": 339.8178,
     "theta_deg": 111.349
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     235.4101,
@@ -32448,10 +31886,6 @@
     "arc_mm": 339.8178,
     "theta_deg": 111.349
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     236.6027,
     -172.7454
@@ -32466,10 +31900,6 @@
    "W-RW": {
     "arc_mm": 339.8179,
     "theta_deg": 111.349
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     237.6864,
@@ -32486,10 +31916,6 @@
     "arc_mm": 339.8179,
     "theta_deg": 111.349
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     237.5123,
     -177.8062
@@ -32504,10 +31930,6 @@
    "W-RW": {
     "arc_mm": 339.818,
     "theta_deg": 111.3442
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     236.085,
@@ -32524,10 +31946,6 @@
     "arc_mm": 339.8608,
     "theta_deg": 110.4289
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     235.0041,
     -176.8564
@@ -32542,10 +31960,6 @@
    "W-RW": {
     "arc_mm": 340.0938,
     "theta_deg": 106.3639
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     234.2697,
@@ -32562,10 +31976,6 @@
     "arc_mm": 340.6123,
     "theta_deg": 98.0073
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     232.6517,
     -172.7953
@@ -32580,10 +31990,6 @@
    "W-RW": {
     "arc_mm": 341.4416,
     "theta_deg": 85.391
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     230.4165,
@@ -32600,10 +32006,6 @@
     "arc_mm": 342.5524,
     "theta_deg": 69.4041
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     228.3232,
     -152.9185
@@ -32618,10 +32020,6 @@
    "W-RW": {
     "arc_mm": 343.8722,
     "theta_deg": 51.5424
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     226.3338,
@@ -32638,10 +32036,6 @@
     "arc_mm": 345.3027,
     "theta_deg": 33.5979
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     224.4047,
     -129.1712
@@ -32656,10 +32050,6 @@
    "W-RW": {
     "arc_mm": 346.7302,
     "theta_deg": 17.3822
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     222.5359,
@@ -32676,10 +32066,6 @@
     "arc_mm": 348.0413,
     "theta_deg": 4.41
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     220.7274,
     -106.8859
@@ -32694,10 +32080,6 @@
    "W-RW": {
     "arc_mm": 349.1391,
     "theta_deg": -4.3457
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     218.9792,
@@ -32714,10 +32096,6 @@
     "arc_mm": 349.9524,
     "theta_deg": -8.7684
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     217.2913,
     -86.0626
@@ -32732,10 +32110,6 @@
    "W-RW": {
     "arc_mm": 350.455,
     "theta_deg": -9.8865
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     215.6638,
@@ -32752,10 +32126,6 @@
     "arc_mm": 350.675,
     "theta_deg": -9.9011
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     214.0966,
     -66.7013
@@ -32770,10 +32140,6 @@
    "W-RW": {
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     212.5896,
@@ -32790,10 +32156,6 @@
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     211.143,
     -48.802
@@ -32808,10 +32170,6 @@
    "W-RW": {
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     209.7567,
@@ -32828,10 +32186,6 @@
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     208.4307,
     -32.3646
@@ -32846,10 +32200,6 @@
    "W-RW": {
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     207.165,
@@ -32866,10 +32216,6 @@
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     205.9596,
     -17.3893
@@ -32884,10 +32230,6 @@
    "W-RW": {
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     204.8146,
@@ -32904,10 +32246,6 @@
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     203.7298,
     -3.8759
@@ -32922,10 +32260,6 @@
    "W-RW": {
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     202.7054,
@@ -32942,10 +32276,6 @@
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     201.7412,
     8.1754
@@ -32960,10 +32290,6 @@
    "W-RW": {
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     200.8374,
@@ -32980,10 +32306,6 @@
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     204.5325,
     19.076
@@ -32998,10 +32320,6 @@
    "W-RW": {
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     215.5151,
@@ -33018,10 +32336,6 @@
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     231.8025,
     24.9098
@@ -33036,10 +32350,6 @@
    "W-RW": {
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     248.5308,
@@ -33056,10 +32366,6 @@
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     264.8899,
     27.4889
@@ -33074,10 +32380,6 @@
    "W-RW": {
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     280.8796,
@@ -33094,10 +32396,6 @@
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     296.5,
     29.9529
@@ -33112,10 +32410,6 @@
    "W-RW": {
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     311.751,
@@ -33132,10 +32426,6 @@
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     325.39,
     31.3
@@ -33150,10 +32440,6 @@
    "W-RW": {
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     325.39,
@@ -33170,10 +32456,6 @@
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     325.39,
     31.3
@@ -33188,10 +32470,6 @@
    "W-RW": {
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     325.39,
@@ -33208,10 +32486,6 @@
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     325.39,
     31.3
@@ -33226,10 +32500,6 @@
    "W-RW": {
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     325.39,
@@ -33246,10 +32516,6 @@
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     325.39,
     31.3
@@ -33264,10 +32530,6 @@
    "W-RW": {
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     325.39,
@@ -33284,10 +32546,6 @@
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     325.39,
     31.3
@@ -33302,10 +32560,6 @@
    "W-RW": {
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     325.39,
@@ -33322,10 +32576,6 @@
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     325.39,
     31.3
@@ -33341,10 +32591,6 @@
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
    },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
-   },
    "puck": [
     325.39,
     31.3
@@ -33359,10 +32605,6 @@
    "W-RW": {
     "arc_mm": 350.7127,
     "theta_deg": -9.9011
-   },
-   "E-G": {
-    "arc_mm": 40.0,
-    "theta_deg": 0.0
    },
    "puck": [
     325.39,

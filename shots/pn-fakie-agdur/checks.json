@@ -1,5 +1,5 @@
 {
- "trace_id": "trace.pn-fakie-agdur.v1",
+ "trace_id": "trace.pn-fakie-agdur.v2",
  "passed": true,
  "sampling_s": 0.00025,
  "max_puck_step_mm": 0.214,
@@ -9,19 +9,19 @@
   {
    "obstacle": "E-G",
    "phase": "after_return",
-   "min_clearance_mm": 15.762,
-   "t_at_min": 1.34725
+   "min_clearance_mm": 18.679,
+   "t_at_min": 1.38075
   },
   {
    "obstacle": "E-G",
    "phase": "after_shot",
-   "min_clearance_mm": 14.052,
-   "t_at_min": 1.6
+   "min_clearance_mm": 0.161,
+   "t_at_min": 1.602
   },
   {
    "obstacle": "E-G",
    "phase": "shot",
-   "min_clearance_mm": 19.857,
+   "min_clearance_mm": 10.251,
    "t_at_min": 1.57425
   },
   {

@@ -7,14 +7,14 @@
   "player": "Centre",
   "level": 6
  },
- "trace_id": "trace.pn-hjerpe.v1",
+ "trace_id": "trace.pn-hjerpe.v2",
  "status": "proposed",
  "kind": "designed",
  "source_text": "Center starts with the puck out on the blade to the right of the slot, carries the puck over to the left side of the slot, and shoots into the left corner",
- "references": ["references/combinations/puck-no-pictures/trick-hjerpe-c68b7726.png", "data/move-pictures/hjerpe.json", "data/combinations/nthf-catalogue.json"],
+ "references": ["references/combinations/puck-no-pictures/trick-hjerpe-c68b7726.png", "data/move-pictures/hjerpe.json", "data/combinations/nthf-catalogue.json", "references/coaching/bordshockeyskolan-pages-2026-10-08.json"],
  "approved_reading": null,
- "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24), following what the user said about the first ten clips (docs/move-previews.md). Every figure starts as the picture draws it unless its entry says otherwise; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path.",
- "window_s": [0.0, 1.35],
+ "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24), following what the user said about the first ten clips (docs/move-previews.md). Every figure starts as the picture draws it unless its entry says otherwise; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path. Changed on 2026-12-26, after Claude read the Bordshockeyskolan lessons again for the first ten moves: the full spin before the shot is gone. The centre pushes forward while it turns, the puck goes round the tip of the blade to the left side, and the centre pushes it straight in, as Bordshockeyskolan lesson 33 describes.",
+ "window_s": [0.0, 1.2],
  "puck": {
   "start": {
    "against": "W-C",
@@ -28,22 +28,21 @@
    "status": "moving (designed)",
    "arc": {
     "keys": [
-     [0, 167.55375, "waits in the start position of the picture"],
-     [0.2499, 167.55375, "waits in the start position of the picture"]
+     [0, 158.0, "waits with the puck out on the blade"],
+     [0.2499, 158.0, "waits with the puck out on the blade"]
     ],
     "moves": [
-     [0.25, 0.80642, 167.55375, 0, 161.41067, 0, "stays almost still while it carries the puck"],
-     [0.80692, 0.92678, 161.41067, 0, 224.29327, 0, "follows the puck up the slot while it spins"],
-     [0.99817, 1.15674, 224.29327, 0, 248.57554, 0, "small step into the shot"]
+     [0.25, 0.5406, 158.0, 0, 161.00007, 236.01297, "pushes slowly forward with the puck on the blade"],
+     [0.5406, 0.71919, 161.00007, 236.01297, 188.093, 204.16813, "pushes on while the turn finishes"],
+     [0.71919, 0.79869, 188.093, 204.16813, 240.66009, 584.72928, "pushes straight forward: the shot"],
+     [0.79869, 0.82869, 240.66009, 584.72928, 248.02768, 0, "stops"]
     ]
    },
    "theta": {
     "start": 181.0,
     "turns": [
-     [0.25, 0.3458, 181.0, 220.31674, "turns counter-clockwise: the back of the blade carries the puck in towards the slot"],
-     [0.5958, 0.21063, 220.31674, 283.05383, "the turn goes on: the blade sends the puck across to the left side"],
-     [0.80676, 0.12002, 283.05383, -19.75616, "spins around clockwise, the blade comes in behind the puck"],
-     [0.9926, 0.13665, -19.75616, -33.64087, "the spin goes on through the shot into the left corner"]
+     [0.25, 0.34989, 181.0, 290.99678, "turns counter-clockwise while the centre moves forward: the blade carries the puck in front of it across the slot"],
+     [0.63041, 0.29988, 290.99678, 349.8495, "the turn goes on: the blade comes round behind the puck and points to the left"]
     ]
    }
   },
@@ -140,8 +139,8 @@
   {
    "id": "carry",
    "figure": "W-C",
-   "group": -3,
-   "part": "blade, back side",
+   "group": -2,
+   "part": "blade",
    "phase": "carry",
    "after": "after_carry"
   },
@@ -149,14 +148,21 @@
    "id": "shot",
    "figure": "W-C",
    "group": -1,
-   "part": "blade, front side",
+   "part": "blade",
    "phase": "shot",
    "after": "after_shot"
   }
  ],
  "expect": {
   "goal": "E",
-  "goal_y_mm": [25.2, 29.8]
+  "goal_y_mm": [23.1, 29.8]
  },
- "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie covers the right corner the whole time (ASSUMED): it is late to the other side.", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace.", "The puck starts about 51 mm further back than in the picture, or the puck would be too near the goal once it has crossed the slot.", "How the centre carries the puck across, and the spin before the shot, are ASSUMED: puck.no only says that it carries the puck over and shoots."]
+ "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie covers the right corner the whole time (ASSUMED): it is late to the other side.", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace.", "The puck starts about 60 mm further back than in the picture: the lesson starts it far back, and the push needs the room.", "The puck slides freely for about 364 ms while the blade comes round behind it; Bordshockeyskolan says that it rolls around the tip of the blade (ASSUMED equal)."],
+ "events": [
+  {
+   "id": "around",
+   "t": 0.603,
+   "why": "the puck slides on across the slot while the blade comes round behind it"
+  }
+ ]
 }

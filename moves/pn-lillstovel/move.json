@@ -7,14 +7,14 @@
   "player": "Centre",
   "level": 3
  },
- "trace_id": "trace.pn-lillstovel.v2",
+ "trace_id": "trace.pn-lillstovel.v3",
  "status": "proposed",
  "kind": "designed",
  "source_text": "Center starts with the puck in the toe groove, passes with the toe a few centimeters out to the left, and shoots with the blade into the left corner. Named after the legendary Djurgården player Carl-Göran 'Lill-Stöveln' Öberg, younger brother of Hans 'Stöveln' Öberg",
- "references": ["references/combinations/puck-no-pictures/trick-lillstøvel-2c0457d4.png", "data/move-pictures/lillstovel.json", "data/combinations/nthf-catalogue.json"],
+ "references": ["references/combinations/puck-no-pictures/trick-lillstøvel-2c0457d4.png", "data/move-pictures/lillstovel.json", "data/combinations/nthf-catalogue.json", "references/coaching/bordshockeyskolan-pages-2026-10-08.json"],
  "approved_reading": null,
- "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24), changed the same day after the user's comment on the first clip: \"The goalie can stand in the middle the whole time.\" Every figure starts as the picture draws it unless its entry says otherwise; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path.",
- "window_s": [0.0, 1.05],
+ "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24), changed the same day after the user's comment on the first clip: \"The goalie can stand in the middle the whole time.\" Every figure starts as the picture draws it unless its entry says otherwise; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path. Changed on 2026-12-26 on the user's request (\"do a loop on the 10 moves we created earlier, use your judgement to improve it until you believe it is accurate\"): quicker, and the kick sends the puck less far forward (24 mm instead of 29), as Bordshockeyskolan lesson 22 describes it.",
+ "window_s": [0.0, 0.93],
  "puck": {
   "start": {
    "against": "W-C",
@@ -29,19 +29,19 @@
    "arc": {
     "keys": [
      [0, 213.9, "waits in the start position of the picture"],
-     [0.30556, 213.9, "waits in the start position of the picture"]
+     [0.31884, 213.9, "waits in the start position of the picture"]
     ],
     "moves": [
-     [0.30566, 0.5606, 213.9, 0, 234.98889, 0, "glides up the slot to get behind the puck"],
-     [0.5616, 0.61598, 234.98889, 0, 246.46767, 0, "steps forward into the shot"]
+     [0.31894, 0.48267, 213.9, 0, 237.42052, 0, "follows the puck a little up the slot"],
+     [0.49705, 0.74352, 237.42052, 0, 234.06796, 0, "settles back a few mm in the follow-through"]
     ]
    },
    "theta": {
     "start": 79.5,
     "turns": [
-     [0.25, 0.18554, 79.5, 167.50858, "counter-clockwise turn: the toe pushes the puck out to the left"],
-     [0.50693, 0.05367, 167.50858, 0.13228, "turns back clockwise: the blade comes in behind the puck"],
-     [0.6083, 0.10286, 0.13228, -58.50985, "the turn goes on through the shot into the left corner"]
+     [0.25, 0.17233, 79.5, 140.2327, "counter-clockwise turn: the free foot kicks the puck out to the left"],
+     [0.42234, 0.06033, 140.2327, -0.02424, "turns back clockwise: the blade comes in behind the puck"],
+     [0.48847, 0.12118, -0.02424, -73.20832, "the turn goes on through the shot into the left corner"]
     ]
    }
   },
@@ -154,7 +154,7 @@
  ],
  "expect": {
   "goal": "E",
-  "goal_y_mm": [24.8, 29.8]
+  "goal_y_mm": [19.6, 27.6]
  },
  "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie stands still in the middle of the goal, as the user asked. It stands 3 mm nearer the attackers' right than in the picture, so the puck passes it.", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace."]
 }

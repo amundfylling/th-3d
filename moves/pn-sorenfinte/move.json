@@ -7,14 +7,14 @@
   "player": "Centre",
   "level": 2
  },
- "trace_id": "trace.pn-sorenfinte.v2",
+ "trace_id": "trace.pn-sorenfinte.v3",
  "status": "proposed",
  "kind": "designed",
  "source_text": "Center starts with the puck out on the blade to the left of the slot and shoots directly into the left corner. Only works against a goalie expecting a Søren",
- "references": ["references/combinations/puck-no-pictures/trick-sørenfinte-748f5082.png", "data/move-pictures/sorenfinte.json", "data/combinations/nthf-catalogue.json"],
+ "references": ["references/combinations/puck-no-pictures/trick-sørenfinte-748f5082.png", "data/move-pictures/sorenfinte.json", "data/combinations/nthf-catalogue.json", "references/coaching/bordshockeyskolan-pages-2026-10-08.json"],
  "approved_reading": null,
- "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24), changed the same day after the user's comment on the first clip: \"The centre should be forward facing from the beginning. The goalie must cover the shot until it makes the move. It is tricking the goalie by faking a Søren.\" Every figure starts as the picture draws it unless its entry says otherwise; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path.",
- "window_s": [0.0, 1.02],
+ "reading": "DESIGNED by Claude from the puck.no picture and its text, as a low-resolution preview for the user to comment on (2026-12-24), changed the same day after the user's comment on the first clip: \"The centre should be forward facing from the beginning. The goalie must cover the shot until it makes the move. It is tricking the goalie by faking a Søren.\" Every figure starts as the picture draws it unless its entry says otherwise; timing, turns and slot moves are solved so the move engine sends the puck along the picture's path. Changed on 2026-12-26 on the user's request (\"do a loop on the 10 moves we created earlier, use your judgement to improve it until you believe it is accurate\"): it now starts like the Søren it fakes (Bordshockeyskolan lessons 33 and 37: push the centre forward while turning the puck towards the other side), the goalie covers the shot until it bites, and only then does the centre push the puck straight in.",
+ "window_s": [0.0, 0.9],
  "puck": {
   "start": {
    "at_mm": [144.2, 22.8],
@@ -27,20 +27,20 @@
    "status": "moving (designed)",
    "arc": {
     "keys": [
-     [0, 179.70254, "waits in the start position of the picture"],
-     [0.2499, 179.70254, "waits in the start position of the picture"]
+     [0, 186.7492, "waits with the puck on the blade"],
+     [0.2499, 186.7492, "waits with the puck on the blade"]
     ],
     "moves": [
-     [0.25, 0.36888, 179.70254, 0, 170.28714, 0, "draws back a few mm with the fake"],
-     [0.48498, 0.62606, 170.28714, 0, 241.5785, 0, "steps forward: the blade pushes the puck straight into the left corner"]
+     [0.25, 0.45579, 186.7492, 0, 200.76954, 279.37036, "starts as the Søren: pushes slowly forward with the puck on the blade"],
+     [0.45579, 0.52114, 200.76954, 279.37036, 245.72972, 23.89839, "pushes hard straight forward: the shot"],
+     [0.52114, 0.62114, 245.72972, 23.89839, 246.80515, 0, "stops"]
     ]
    },
    "theta": {
     "start": 0.0,
     "turns": [
-     [0.25, 0.11888, 0.0, -22.58745, "fakes the Søren: turns clockwise, as if to carry the puck across to the right"],
-     [0.48498, 0.09335, -22.58745, 11.67536, "turns back to face forward, the blade stays behind the puck"],
-     [0.57883, 0.12, 11.67536, 4.65014, "follows through"]
+     [0.25, 0.20579, 0.0, -18.85124, "turns clockwise with the push, as if to carry the puck over to the right"],
+     [0.45579, 0.04688, -18.85124, 9.80123, "turns back: the blade pushes the puck straight into the left corner"]
     ]
    }
   },
@@ -48,11 +48,11 @@
    "status": "moving: goalie (designed)",
    "arc": {
     "keys": [
-     [0.0, 9.0, "covers the direct shot into the left corner"],
+     [0.0, 9.0, "covers the shot into the left corner"],
      [0.3499, 9.0, "holds"]
     ],
     "moves": [
-     [0.35, 0.51, 9.0, 0.0, 42.0, 0.0, "bites on the Søren: slides to the attackers' right when the centre turns that way, which opens the left corner"]
+     [0.35, 0.52, 9.0, 0.0, 44.0, 0.0, "bites on the Søren: slides to the attackers' right, which opens the left corner"]
     ]
    },
    "theta": {
@@ -152,7 +152,24 @@
  ],
  "expect": {
   "goal": "E",
-  "goal_y_mm": [21.2, 29.2]
+  "goal_y_mm": [18.7, 26.7]
  },
- "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie's place, bite and timing are ASSUMED from the user's description.", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace.", "The centre stands nearer the middle of the rink than in the picture, because it faces forward with the puck on the blade from the start (the user's correction)."]
+ "limitations": ["No recording: timing, turn speeds and slot moves are ASSUMED.", "The goalie's place, bite and timing are ASSUMED from the user's description.", "Not tuned for robustness (no --robustness run): a preview for feedback, not a finished trace.", "The centre stands nearer the middle of the rink than in the picture, because it faces forward with the puck on the blade from the start (the user's correction)."],
+ "events": [
+  {
+   "id": "fake",
+   "t": 0.34,
+   "why": "the centre starts as in a Søren"
+  },
+  {
+   "id": "goalie.bites",
+   "t": 0.35,
+   "why": "the goalie reads a Søren and starts to slide"
+  },
+  {
+   "id": "straight",
+   "t": 0.4558,
+   "why": "the centre stops turning and pushes the puck straight in"
+  }
+ ]
 }
