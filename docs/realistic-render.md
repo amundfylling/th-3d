@@ -1,7 +1,10 @@
 # Realistic look (Blender path tracing)
 
 User request, 2026-12-25: "find ways to significantly improve the look of the animations. It should look really realistic. Use my
-computer for rendering". PROPOSED until the user has judged it.
+computer for rendering".
+
+**Not chosen.** The user judged the finished Hjerpefinte on 2026-12-26: "I think it is better with how it was and making it super fast".
+The WebGL look stays the default. Do not use this one unless the user asks for it.
 
 `--look realistic` draws the 3D scene of any analysis video with Blender's path tracer (Cycles) instead of WebGL. Only the
 picture changes. The trace, the timeline, the camera, the captions and every check of docs/video-workflow.md stay the same.
