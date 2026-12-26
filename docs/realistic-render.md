@@ -55,6 +55,13 @@ Blender's "Khronos PBR Neutral" transform, which keeps the kit colours closer to
 
 `assets/realistic/make_ice_maps.py` makes the two ice textures (needs numpy and OpenCV).
 
+## First full video
+
+Hjerpefinte, 2026-12-26, on the user's MacBook Air (M1, on the charger): 807 frames, 1920x1080, 30 fps, 64 samples. 328 different
+pictures took 3 h 54 min (about 43 s each; the captions and the encoding 24 s). Every picture passed the pose and camera check (largest pose
+difference 0.00003, camera 0.00007 mm). Looked at: a contact sheet of every 27th frame and four full-size frames. The change from frame to
+frame was measured over the whole video: still parts do not change, and the largest changes are in the same camera moves as in the old look.
+
 ## Limits
 
 - The smoothed slot edges and the goal pegs are drawn only. Contact checks still use the traced geometry, so the puck can pass where
